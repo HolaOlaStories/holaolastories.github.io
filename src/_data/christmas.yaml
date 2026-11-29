@@ -70,14 +70,14 @@ episodes:
       published: "2026-11-20"
       cover: "/img/covers/swieta26_pl.webp"
       credits: "Tekst: Jakub Leśniak. Czyta: Ola Stalmach."
-    # Premiera EN 27.11.2026, 15:00. apple: numer odcinka z ?i=, gdy Apple pokaże odcinek (do tego czasu pokaz EN).
+    # Premiera EN 27.11.2026, 15:00.
     en:
       title: "Kayo and the Missing Santa"
       summary: "On the night before Christmas Eve a snowstorm rolls in over Kayo's icy island. In the morning an unusual reindeer called Radek comes to the penguins with worrying news: Santa is missing, and without him reindeer can't fly. Kayo and Radek set off on the back of Hugo the whale to find him."
       duration: "14:19"
       youtube: "OC-OY7Xy3YE"
       spotify: "0dNgcjuzIdq30HFtvQUS29"
-      apple: ""
+      apple: "1000804404721"
       published: "2026-11-27"
       cover: "/img/covers/swieta26_en.webp"
       credits: "Written by Jakub Leśniak. Narrated with a clone of Ola Stalmach's voice."
