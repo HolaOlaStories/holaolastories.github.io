@@ -2,14 +2,20 @@
 (function () {
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Karta odcinka najbliżej nagłówka (ta, którą gość właśnie ogląda). Brak, gdy na ekranie nie ma żadnej karty.
+  // Karta najbliżej nagłówka (ta, którą gość właśnie ogląda). Brak, gdy na ekranie nie ma żadnej karty.
   function currentEpisode() {
     var top = document.querySelector(".top");
     var line = top ? top.getBoundingClientRect().bottom : 0;
     var best = null, bestDist = Infinity;
-    // Tylko karty odcinków serii (#ep1...#ep5). Karta bajki świątecznej nie daje kotwicy w innym języku.
-    document.querySelectorAll("article.ep[id^='ep']").forEach(function (el) {
-      if (!/^ep\d+$/.test(el.id)) return;
+    // Na samej górze strony (gość jeszcze nie przewijał) bez kotwicy, chyba że weszedł z kotwicą karty.
+    if (window.scrollY < 8) {
+      var h = location.hash.slice(1), el = h && document.getElementById(h);
+      return el && el.matches("article.ep[id^='ep'], article.clip[id]") ? el : null;
+    }
+    // Karty odcinków serii (#ep1...#ep5) i karty fragmentów na /edu/ (#hugo, #pyton...): kotwice są takie same
+    // we wszystkich językach. Karta bajki świątecznej nie daje kotwicy w innym języku.
+    document.querySelectorAll("article.ep[id^='ep'], article.clip[id]").forEach(function (el) {
+      if (el.classList.contains("ep") && !/^ep\d+$/.test(el.id)) return;
       var r = el.getBoundingClientRect();
       if (r.bottom <= line + 48 || r.top >= window.innerHeight) return;
       var dist = Math.abs(r.top - line);

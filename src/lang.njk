@@ -44,7 +44,7 @@ eleventyExcludeFromCollections: true
 </script>
 </head>
 <body>
-{%- set brandHref = "#top" -%}{%- set skipHref = "#odcinki" -%}{%- set seasonal = false -%}
+{%- set brandHref = "#top" -%}{%- set skipHref = "#odcinki" -%}{%- set sub = "" -%}
 {% include "top.njk" %}
 {%- set xp = christmas.pages[lang] -%}
 {%- if xp and site.built <= xp.bannerUntil %}
@@ -118,7 +118,8 @@ eleventyExcludeFromCollections: true
           {% for s in t.bilingualSteps %}<li>{{ s }}</li>
           {% endfor %}
         </ol>
-        <p>{{ t.factsNote }}</p>
+        <p>{{ t.factsNote }}</p>{% if edu.entries and edu.pages[lang] %}
+        <p><a class="btn btn--secondary" href="{{ edu.slug }}/{{ site.indexFile }}">{{ edu.pages[lang].entryButton }}</a></p>{% endif %}
       </div>
       <div class="names">
         <p class="names__note">{{ t.namesNote }}</p>
@@ -149,7 +150,8 @@ eleventyExcludeFromCollections: true
     <div class="wrap">
       <div class="contact__box">
         <h2 id="ct-h">{{ t.contactHeading }}</h2>
-        <p>{{ t.contactText }}</p>
+        <p>{{ t.contactText }}</p>{% if edu.entries and edu.pages[lang] %}
+        <p>{{ edu.pages[lang].entryContact }} <a href="{{ edu.slug }}/{{ site.indexFile }}">{{ edu.pages[lang].entryButton }}</a></p>{% endif %}
         <p class="contact__mail"><a href="mailto:{{ site.email }}" id="mail">{{ site.email }}</a>
           <button type="button" class="copy" id="copy-mail" data-copy="{{ site.email }}" data-done="{{ t.copied }}">{{ t.copyEmail }}</button></p>
       </div>

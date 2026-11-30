@@ -1,0 +1,72 @@
+---
+permalink: "/{{ edu.slug }}/index.html"
+eleventyExcludeFromCollections: true
+---
+{#- Krótki adres /edu/: wybór języka podstrony z fragmentami, jak strona startowa. Teksty: shortAddress w edu.yaml. -#}
+{%- set root = "../" -%}
+{%- set chooserSub = "edu" -%}
+{%- set note = edu.shortAddress.note -%}
+{%- set eduLangs = site.langs | withPage(edu.pages) -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ edu.shortAddress.title }}</title>
+<meta name="description" content="{{ edu.shortAddress.description }}">
+{% if site.noindex %}<meta name="robots" content="noindex">
+{% endif %}<link rel="canonical" href="{{ site.url }}/{{ edu.slug }}/">
+{% for code in eduLangs %}<link rel="alternate" hreflang="{{ i18n[code].htmlLang }}" href="{{ site.url }}/{{ code }}/{{ edu.slug }}/">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ edu.slug }}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ edu.shortAddress.title.split(' | ')[0] }}">
+<meta property="og:description" content="{{ edu.shortAddress.description }}">
+<meta property="og:url" content="{{ site.url }}/{{ edu.slug }}/">
+<meta property="og:image" content="{{ site.url }}/img/og-kajo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ i18n.en.heroAlt }}">
+<meta property="og:locale" content="{{ i18n.en.ogLocale }}">
+{% for code in eduLangs %}{% if code != "en" %}<meta property="og:locale:alternate" content="{{ i18n[code].ogLocale }}">
+{% endif %}{% endfor %}<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2E3F58">
+<link rel="icon" href="{{ '/img/favicon-64.png' | rel(root) }}" type="image/png">
+<link rel="apple-touch-icon" href="{{ '/img/apple-touch-icon.png' | rel(root) }}">
+<script>
+/* /edu/ to wybór języka. Przenosi od razu tylko wtedy, gdy:
+   - gość wybrał już język (hoLang): /<język>/edu/, z kotwicą karty, jeśli była;
+   - adres ma kotwicę karty (/edu/#hugo): język przeglądarki, a gdy go nie obsługujemy, angielski.
+   Bez zapisanego wyboru i bez kotwicy (tak wchodzą roboty) zostaje wybór języka. Kotwice z listy order w edu.yaml. */
+(function () {
+  var L = {{ eduLangs | dump | safe }}, O = {{ edu.order | dump | safe }};
+  function go() {
+    var c = null, h = location.hash, card = h.length > 1 && O.indexOf(h.slice(1)) >= 0;
+    try { c = localStorage.getItem("hoLang"); } catch (e) {}
+    if (L.indexOf(c) < 0) {
+      if (!card) return;
+      c = null;
+      var n = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < n.length && !c; i++) {
+        var p = String(n[i] || "").slice(0, 2).toLowerCase();
+        if (L.indexOf(p) >= 0) c = p;
+      }
+    }
+    if (L.indexOf(c) < 0) c = "{{ site.defaultLang }}";
+    location.replace("../" + c + "/{{ edu.slug }}/{{ site.indexFile }}" + (card ? h : ""));
+  }
+  go();
+  window.addEventListener("hashchange", go);
+})();
+</script>
+<script type="application/ld+json">
+{{ "" | jsonld({ site: site, i18n: i18n, shows: shows, episodes: episodes }) | safe }}
+</script>
+<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | rel(root) }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | rel(root) }}">
+</head>
+<body>
+{% include "chooser.njk" %}
+<script src="{{ '/assets/js/site.js' | rel(root) }}" defer></script>
+</body>
+</html>

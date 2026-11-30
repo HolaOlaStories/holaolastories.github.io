@@ -20,6 +20,10 @@ eleventyExcludeFromCollections: true
   var L = {{ site.langs | dump | safe }};
   var m = new RegExp("^/(?:(" + L.join("|") + ")/)?ep(\\d+)(?:\\.html)?/?$", "i").exec(location.pathname);
   if (m) { location.replace("/" + (m[1] ? m[1].toLowerCase() + "/" : "") + "#ep" + Number(m[2])); return; }
+  /* Karta fragmentu bez krzyżyka (/pl/edu/hugo, /edu/pyton) przenosi na kotwicę: /pl/edu/#hugo, /edu/#pyton. */
+  var E = {{ edu.order | dump | safe }}, EL = {{ site.langs | withPage(edu.pages) | dump | safe }};
+  var f = new RegExp("^/(?:(" + EL.join("|") + ")/)?{{ edu.slug }}/(" + E.join("|") + ")(?:\\.html)?/?$", "i").exec(location.pathname);
+  if (f) { location.replace("/" + (f[1] ? f[1].toLowerCase() + "/" : "") + "{{ edu.slug }}/#" + f[2].toLowerCase()); return; }
   /* Strona świąteczna bez końcowego ukośnika albo w innej pisowni: /pl/swieta, /pl/święta. */
   var S = {
     {%- for code, xp in christmas.pages %}

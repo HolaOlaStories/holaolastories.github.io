@@ -52,6 +52,42 @@ export default function (eleventyConfig) {
     return json.replace(/</g, "\\u003c");
   });
 
+  // Podstrony w innych językach: ścieżka po kodzie języka dla przełącznika i stopki.
+  // sub: "" (strona języka), "christmas" (strona świąteczna), "edu" (fragmenty w kilku językach).
+  // Gdy w danym języku takiej podstrony nie ma, link prowadzi na stronę języka.
+  eleventyConfig.addFilter("subPath", (code, sub, christmas, edu) => {
+    if (sub === "christmas" && christmas.pages[code]) return christmas.pages[code].slug + "/";
+    if (sub === "edu" && edu.pages[code]) return edu.slug + "/";
+    return "";
+  });
+
+  // Element listy o danym id (odcinek z episodes.yaml, fragment z fragmenty.json).
+  eleventyConfig.addFilter("byId", (list, id) => list.find((x) => x.id === id));
+
+  // /edu/: odcinki, z których pochodzą fragmenty (w kolejności numerów), dostępne w języku strony.
+  eleventyConfig.addFilter("eduEpisodes", (episodes, edu, lang) => {
+    const used = new Set(edu.order.map((id) => edu.fragments[id].episode));
+    return episodes.filter((e) => used.has(e.number) && e[lang]).sort((a, b) => a.number - b.number);
+  });
+
+  // /edu/: linki "Cały odcinek" dla odcinka n w języku nagrania code.
+  eleventyConfig.addFilter("eduWhole", (n, code, d) => eduWhole(n, code, d));
+
+  // /edu/: dane kart dla edu.js (teksty, czasy słów, linki), jako JSON w <script type="application/json">.
+  eleventyConfig.addFilter("eduData", (lang, d) => JSON.stringify(eduData(lang, d)).replace(/</g, "\\u003c"));
+
+  // Zamienia pierwsze wystąpienie każdego słowa z mapy na link (np. "Spotify", "Thalia"). Tekst jest escapowany.
+  eleventyConfig.addFilter("linkWords", (text, map) => {
+    let s = String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    for (const [w, href] of Object.entries(map)) {
+      s = s.replace(new RegExp("(^|[^\\p{L}])(" + w + ")(?=[^\\p{L}]|$)", "u"), '$1<a href="' + href + '" target="_blank" rel="noopener">$2</a>');
+    }
+    return s;
+  });
+
+  // Dane strukturalne podstrony /<język>/edu/.
+  eleventyConfig.addFilter("jsonldEdu", (lang, d) => JSON.stringify(jsonldEdu(lang, d), null, 1).replace(/</g, "\\u003c"));
+
   return {
     dir: {
       input: "src",
@@ -234,6 +270,105 @@ function jsonldSeasonal(lang, { site, i18n, shows, christmas }) {
       node.translationOfWork = epRef(ep, ORIGINAL);
     }
     graph.push(node);
+  }
+  return base;
+}
+
+// ---------- Podstrona /<język>/edu/: fragmenty bajek w kilku językach ----------
+// Teksty strony i karty: src/_data/edu.yaml. Teksty bajki, czasy słów i długości nagrań: src/_data/fragmenty.json.
+
+// Linki "Cały odcinek" odcinka n w języku code, jako pary [napis, adres].
+// Niemiecki: odcinki są audiobookami (Hörbuch) w Spotify; Folge, której jeszcze nie ma, prowadzi do fallbackFolge.
+function eduWhole(n, code, { edu, episodes, shows }) {
+  if (code === "de") {
+    const folge = edu.german.spotify[n] ? n : edu.german.fallbackFolge;
+    return [[edu.german.label.replace("{n}", folge), edu.german.spotify[folge]]];
+  }
+  const ep = episodes.find((e) => e.number === n);
+  const v = ep && ep[code];
+  if (!v) return [];
+  const show = shows[code];
+  return [
+    ["YouTube", "https://www.youtube.com/watch?v=" + v.youtube],
+    ["Spotify", "https://open.spotify.com/episode/" + v.spotify],
+    ["Apple Podcasts", "https://podcasts.apple.com/us/podcast/id" + show.apple + "?i=" + v.apple],
+  ];
+}
+
+function eduData(lang, d) {
+  const { edu, fragmenty } = d;
+  const page = edu.pages[lang];
+  const clips = {};
+  const eps = [];
+  for (const id of edu.order) {
+    const f = fragmenty.fragments.find((x) => x.id === id);
+    const ep = edu.fragments[id].episode;
+    if (!eps.includes(ep)) eps.push(ep);
+    const t = {};
+    for (const l of edu.audioLangs) {
+      const a = f.audio[l];
+      t[l] = { w: a.words.map((x) => x.w), s: a.words.map((x) => x.s) };
+    }
+    clips[id] = { ep, cue: f.cue_od_okrzyku_s || null, t };
+  }
+  const whole = {};
+  for (const n of eps.sort((a, b) => a - b)) {
+    whole[n] = {};
+    for (const l of edu.audioLangs) whole[n][l] = eduWhole(n, l, d);
+  }
+  return {
+    lang,
+    lead: fragmenty.highlight_lead_s,
+    langs: edu.audioLangs,
+    names: edu.audioLangNames,
+    second: edu.secondDefault[lang],
+    seq: page.seq,
+    error: page.audioError,
+    clips,
+    whole,
+  };
+}
+
+// 4.24 -> "PT4.24S"
+function isoSeconds(s) {
+  return "PT" + Math.round(s * 100) / 100 + "S";
+}
+
+// Organization, WebSite, WebPage i fragmenty jako AudioObject (nagranie w języku strony, z tekstem).
+function jsonldEdu(lang, d) {
+  const { site, i18n, shows, edu, fragmenty } = d;
+  const base = jsonld("", { site, i18n, shows, episodes: [] });
+  const graph = base["@graph"];
+  const u = site.url;
+  const t = i18n[lang];
+  const page = edu.pages[lang];
+  const pageUrl = u + "/" + lang + "/" + edu.slug + "/";
+  graph.push({
+    "@type": "WebPage",
+    "@id": pageUrl + "#webpage",
+    url: pageUrl,
+    name: page.metaTitle,
+    description: page.metaDescription,
+    inLanguage: t.htmlLang,
+    isPartOf: { "@id": u + "/#website" },
+    primaryImageOfPage: { "@type": "ImageObject", url: u + "/img/og-kajo.jpg", width: 1200, height: 630 },
+    hasPart: edu.order.map((id) => ({ "@id": pageUrl + "#" + id })),
+  });
+  for (const id of edu.order) {
+    const f = fragmenty.fragments.find((x) => x.id === id);
+    const a = f.audio[lang];
+    const ep = u + "/" + lang + "/#ep" + edu.fragments[id].episode;
+    graph.push({
+      "@type": "AudioObject",
+      "@id": pageUrl + "#" + id,
+      name: edu.fragments[id].title[lang],
+      contentUrl: u + "/assets/audio/fragmenty/" + a.file,
+      encodingFormat: "audio/mpeg",
+      duration: isoSeconds(a.duration_s),
+      inLanguage: t.htmlLang,
+      transcript: f.text[lang],
+      isPartOf: { "@type": "PodcastEpisode", "@id": ep, url: ep },
+    });
   }
   return base;
 }

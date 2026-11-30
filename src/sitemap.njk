@@ -23,4 +23,18 @@ eleventyExcludeFromCollections: true
     {%- endif %}{% endfor %}
   </url>
 {%- endfor %}
+{#- /edu/ i /<język>/edu/ dopiero przy edu.entries: true (drugie wgranie, patrz edu.yaml). #}
+{%- if edu.entries %}
+{%- set eduLangs = site.langs | withPage(edu.pages) %}
+{%- for path in [""].concat(eduLangs) %}
+  <url>
+    <loc>{{ site.url }}/{% if path %}{{ path }}/{% endif %}{{ edu.slug }}/</loc>
+    <lastmod>{{ site.built }}</lastmod>
+    {%- for alt in eduLangs %}
+    <xhtml:link rel="alternate" hreflang="{{ i18n[alt].htmlLang }}" href="{{ site.url }}/{{ alt }}/{{ edu.slug }}/"/>
+    {%- endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ edu.slug }}/"/>
+  </url>
+{%- endfor %}
+{%- endif %}
 </urlset>

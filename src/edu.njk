@@ -1,0 +1,140 @@
+---
+pagination:
+  data: edu.pages
+  size: 1
+  alias: lang
+permalink: "/{{ lang }}/{{ edu.slug }}/index.html"
+eleventyExcludeFromCollections: true
+---
+{#- Podstrona "Jedna bajka, kilka języków": krótkie fragmenty bajek w kilku językach, z podświetlanym tekstem.
+    Teksty strony i karty: src/_data/edu.yaml. Teksty bajki, czasy słów, długości nagrań: src/_data/fragmenty.json.
+    Nagrania: src/assets/audio/fragmenty/<id>-<język>.mp3. Odtwarzanie i podświetlanie: src/assets/js/edu.js. -#}
+{%- set t = i18n[lang] -%}
+{%- set page = edu.pages[lang] -%}
+{%- set show = shows[lang] -%}
+{%- set root = "../../" -%}
+{%- set langRoot = "../" -%}
+{%- set pageUrl = site.url + "/" + lang + "/" + edu.slug + "/" -%}
+{%- set audioBase = '/assets/audio/fragmenty/' | rel(root) -%}
+{%- set eduLangs = site.langs | withPage(edu.pages) -%}
+<!doctype html>
+<html lang="{{ t.htmlLang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.metaTitle }}</title>
+<meta name="description" content="{{ page.metaDescription }}">
+{% if site.noindex %}<meta name="robots" content="noindex">
+{% endif %}<link rel="canonical" href="{{ pageUrl }}">
+{% for code in eduLangs %}<link rel="alternate" hreflang="{{ i18n[code].htmlLang }}" href="{{ site.url }}/{{ code }}/{{ edu.slug }}/">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ edu.slug }}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ page.metaTitle.split(' | ')[0] }}">
+<meta property="og:description" content="{{ page.metaDescription }}">
+<meta property="og:url" content="{{ pageUrl }}">
+<meta property="og:image" content="{{ site.url }}/img/og-kajo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ t.heroAlt }}">
+<meta property="og:locale" content="{{ t.ogLocale }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2E3F58">
+<link rel="icon" href="{{ '/img/favicon-64.png' | rel(root) }}" type="image/png">
+<link rel="apple-touch-icon" href="{{ '/img/apple-touch-icon.png' | rel(root) }}">
+<link rel="preload" href="{{ '/assets/fonts/baloo-2-latin-800-normal.woff2' | rel(root) }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | rel(root) }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | rel(root) }}">
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">
+{{ lang | jsonldEdu({ site: site, i18n: i18n, shows: shows, edu: edu, fragmenty: fragmenty }) | safe }}
+</script>
+</head>
+<body>
+{%- set brandHref = langRoot + site.indexFile -%}{%- set skipHref = "#fragmenty" -%}{%- set sub = "edu" -%}
+{% include "top.njk" %}
+
+<main id="top" class="edu" data-audio="{{ audioBase }}">
+  <section class="edu-intro">
+    <div class="wrap">
+      <p class="eyebrow">{{ page.eyebrow }}</p>
+      <h1 class="edu__h">{{ page.heading }}</h1>
+      <p class="lead">{{ page.lead }}</p>
+    </div>
+  </section>
+
+  <section class="edu-listen" aria-labelledby="listen-h">
+    <div class="wrap">
+      <h2 id="listen-h">{{ page.listenHeading }}</h2>
+      <p class="section-note">{{ page.listenHint }}</p>
+      <div class="clips" id="fragmenty">
+        {%- for id in edu.order %}{% set fr = edu.fragments[id] %}{% set f = fragmenty.fragments | byId(id) %}{% set a = f.audio[lang] %}
+        <article class="clip" id="{{ id }}" aria-labelledby="{{ id }}-t">
+          <div class="clip__head">
+            <h3 class="clip__title" id="{{ id }}-t">{{ fr.title[lang] }}</h3>
+            <p class="clip__meta"><span class="pill">{{ t.episode }} {{ fr.episode }}</span>{% if fr.long %}<span class="pill pill--soft">{{ page.long }}</span>{% endif %}</p>
+          </div>
+          <div class="clip__controls">
+            <div class="clip__langs">
+              {% for l in edu.audioLangs %}
+              <div class="clip__lang"><button type="button" class="clip__btn" data-l="{{ l }}" lang="{{ l }}" aria-pressed="false">{{ edu.audioLangNames[l] }}</button>{% if edu.voiceLabels %}<span class="clip__voice">{{ page.voiceHuman if edu.audioVoice[l] == "human" else page.voiceClone }}</span>{% endif %}</div>
+              {% endfor %}
+            </div>
+            {% if f.cue_od_okrzyku_s %}
+            <div class="clip__starts">
+              <button type="button" class="clip__start" data-from="start">{{ page.fromStart }}</button>
+              <button type="button" class="clip__start" data-from="cue">{{ page.fromShout }}</button>
+            </div>
+            {% endif %}
+            <button type="button" class="clip__seq" aria-pressed="false">{{ page.seq | replace("{lang}", edu.audioLangNames[edu.secondDefault[lang]]) }}</button>
+          </div>
+          <noscript><p class="clip__files">{% for l in edu.audioLangs %}{% if not loop.first %} · {% endif %}<a href="{{ audioBase }}{{ f.audio[l].file }}" lang="{{ l }}">{{ edu.audioLangNames[l] }}</a>{% endfor %}</p></noscript>
+          <div class="clip__text"><p class="clip__p" lang="{{ lang }}"><span class="clip__lname">{{ edu.audioLangNames[lang] }}</span>{% for w in a.words %}{% if not loop.first %} {% endif %}<span class="w">{{ w.w }}</span>{% endfor %}</p></div>
+          <p class="clip__alert" role="alert"></p>
+          <div class="clip__words"><p class="clip__label">{{ page.wordsLabel }}</p>
+            <ul>{% for row in fr.words %}<li>{% for w in row %}{% if not loop.first %} · {% endif %}<span lang="{{ edu.audioLangs[loop.index0] }}">{{ w }}</span>{% endfor %}</li>{% endfor %}</ul></div>
+          <p class="clip__whole"><span class="clip__label">{{ page.wholeEpisode }}</span>
+            <span class="clip__links" lang="{{ lang }}">{% for x in fr.episode | eduWhole(lang, { edu: edu, episodes: episodes, shows: shows }) %}<a href="{{ x[1] }}" target="_blank" rel="noopener">{{ x[0] }}</a>{% endfor %}</span></p>
+        </article>
+        {%- endfor %}
+      </div>
+      <p class="voice edu-voice">{{ t.voice }}</p>
+    </div>
+  </section>
+
+  <section class="edu-ideas" aria-labelledby="ideas-h">
+    <div class="wrap">
+      <h2 id="ideas-h">{{ page.ideasHeading }}</h2>
+      <p class="section-note">{{ page.ideasIntro }}</p>
+      <div class="ideas">
+        {% for idea in page.ideas %}
+        <div class="idea">
+          <h3 class="idea__h">{{ idea.title }}</h3>
+          <p>{{ idea.text }}</p>
+          <p class="idea__clips">{% for c in idea.clips %}<a href="#{{ c }}">{{ edu.fragments[c].title[lang] }}</a>{% endfor %}</p>
+        </div>
+        {% endfor %}
+      </div>
+      <p class="edu-outro">{{ page.ideasOutro }}</p>
+    </div>
+  </section>
+
+  <section class="edu-episodes" aria-labelledby="eps-h">
+    <div class="wrap">
+      <h2 id="eps-h">{{ page.episodesHeading }}</h2>
+      <p class="section-note">{{ page.episodesText }}</p>
+      <ul class="edu-eps">
+        {% for ep in episodes | eduEpisodes(edu, lang) %}
+        <li><a href="{{ langRoot }}{{ site.indexFile }}#ep{{ ep.number }}">{{ t.episodeLong }} {{ ep.number }}: {{ ep[lang].title }}</a></li>
+        {% endfor %}
+      </ul>
+      <p class="edu-german">{{ page.episodesGerman | linkWords({ "Spotify": edu.german.spotify[1], "Thalia": edu.german.thaliaFolge1, "Thalii": edu.german.thaliaFolge1 }) | safe }}</p>
+    </div>
+  </section>
+</main>
+
+<script type="application/json" id="edu-data">{{ lang | eduData({ edu: edu, fragmenty: fragmenty, episodes: episodes, shows: shows }) | safe }}</script>
+{% include "foot.njk" %}
+<script src="{{ '/assets/js/edu.js' | rel(root) }}" defer></script>
+</body>
+</html>
