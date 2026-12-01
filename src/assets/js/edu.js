@@ -25,6 +25,13 @@
   var cur = null;       // { card, l, seq, queue, paras, from }
   var timer = null, raf = null, lit = null;
   var lastLang = {};    // ostatnio wybrany język na karcie (start "od okrzyku")
+  var startMode = {};   // karta pytona: "start" albo "cue", wybór zostaje do zmiany (Jakub, 1.12)
+
+  // Sekunda startu w języku l: przy wybranym "Od okrzyku" miejsce okrzyku w tym języku, inaczej początek.
+  function fromFor(card, l) {
+    var cue = D.clips[card.id].cue;
+    return startMode[card.id] === "cue" && cue && cue[l] ? cue[l] : 0;
+  }
 
   function seqLabel(l) { return D.seq.replace("{lang}", D.names[l]); }
 
@@ -180,7 +187,7 @@
       timer = setTimeout(function () {
         setNow(c.paras, next);
         setLinks(c.card, next);
-        start(c.card, next, 0, true, c.queue, c.paras);
+        start(c.card, next, fromFor(c.card, next), true, c.queue, c.paras);
       }, GAP);
       return;
     }
@@ -210,7 +217,7 @@
         lastLang[card.id] = l;
         var paras = render(card, [l], l);
         setLinks(card, l);
-        start(card, l, 0, false, [], paras);
+        start(card, l, fromFor(card, l), false, [], paras);
       });
     });
 
@@ -218,17 +225,18 @@
       if (cur && cur.card === card && cur.seq) { stop(); return; }
       var paras = render(card, [PAGE, second], PAGE);
       setLinks(card, PAGE);
-      start(card, PAGE, 0, true, [second], paras);
+      start(card, PAGE, fromFor(card, PAGE), true, [second], paras);
     });
 
-    Array.prototype.forEach.call(el.querySelectorAll(".clip__start"), function (b) {
+    var starts = Array.prototype.slice.call(el.querySelectorAll(".clip__start"));
+    starts.forEach(function (b) {
       b.addEventListener("click", function () {
+        startMode[card.id] = b.getAttribute("data-from");
+        starts.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
         var l = lastLang[card.id] || PAGE;
-        var cue = D.clips[card.id].cue;
-        var from = b.getAttribute("data-from") === "cue" && cue ? cue[l] : 0;
         var paras = render(card, [l], l);
         setLinks(card, l);
-        start(card, l, from, false, [], paras);
+        start(card, l, fromFor(card, l), false, [], paras);
       });
     });
   });

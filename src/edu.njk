@@ -82,8 +82,8 @@ eleventyExcludeFromCollections: true
             </div>
             {% if f.cue_od_okrzyku_s %}
             <div class="clip__starts">
-              <button type="button" class="clip__start" data-from="start">{{ page.fromStart }}</button>
-              <button type="button" class="clip__start" data-from="cue">{{ page.fromShout }}</button>
+              <button type="button" class="clip__start" data-from="start" aria-pressed="true">{{ page.fromStart }}</button>
+              <button type="button" class="clip__start" data-from="cue" aria-pressed="false">{{ page.fromShout }}</button>
             </div>
             {% endif %}
             <button type="button" class="clip__seq" aria-pressed="false">{{ page.seq | replace("{lang}", edu.audioLangNames[edu.secondDefault[lang]]) }}</button>
