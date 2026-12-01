@@ -11,8 +11,8 @@ slug: "edu"
 
 # Wejścia na podstronę: przycisk i zdanie na stronie języka, link w stopce, wpisy w mapie strony.
 # false = miękki start: strony /edu/ działają pod swoimi adresami, ale nic do nich jeszcze nie prowadzi.
-# Drugie wgranie (po odsłuchu 18 nagrań hi/de i teście pytona na telefonach): true, potem zgłoszenie w Google i Bing.
-entries: false
+# Pierwsze wgranie 30.11 z false (miękki start). 1.12 po odsłuchu nagrań hi/de i teście pytona na telefonach: true.
+entries: true
 
 # Języki nagrań i kolejność przycisków. Nazwy w swoich językach, jak w przełączniku strony.
 audioLangs: ["pl", "en", "es", "hi", "de"]
