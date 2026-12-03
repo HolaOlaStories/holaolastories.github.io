@@ -12,7 +12,7 @@
       <ul>
         <li><a href="https://www.youtube.com/{{ show.youtube }}" target="_blank" rel="noopener">YouTube {{ show.youtube }}</a></li>
         <li><a href="https://open.spotify.com/show/{{ show.spotify }}" target="_blank" rel="noopener">Spotify</a></li>
-        <li><a href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}" target="_blank" rel="noopener">Apple Podcasts</a></li>
+        {% if show.apple %}<li><a href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}" target="_blank" rel="noopener">Apple Podcasts</a></li>{% endif %}
       </ul>
     </div>
     <div>

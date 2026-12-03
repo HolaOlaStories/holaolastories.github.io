@@ -1,0 +1,63 @@
+# Feste Texte, Deutsch. Entwurf 2.12.2026 (czat promocyjny), Freigabe Jakub.
+# Gleiche Schlüssel wie en.yaml. Am Ende Schlüssel nur für /de/ (Hörbuch-Karten).
+langName: "Deutsch"
+htmlLang: "de"
+ogLocale: "de_DE"
+brand: "HolaOla Geschichten"
+metaTitle: "Kajo der Pinguin: Hörgeschichten für Kinder | HolaOla Geschichten"
+metaDescription: "Ruhige Hörgeschichten über einen kleinen Pinguin, der Tieren in aller Welt begegnet. Die Weihnachtsfolge ist kostenlos, Folgen 1 bis 4 gibt es als Hörbücher."
+skipLink: "Zu den Folgen"
+switcherLabel: "Sprache der Seite"
+newTab: "öffnet in einem neuen Tab"
+
+eyebrow: "Hörgeschichten für Kinder"
+heroName: "Kajo"
+series: "Kajo der Pinguin"
+slogan: "Kleiner Pinguin. Große Welt."
+lead: "Kajo ist ein kleiner Pinguin von einer Insel aus Eis, ganz unten auf der Welt. Mit dem Wal Hugo reist er um die Welt, trifft Tiere und lernt von jedem etwas. Am Ende jeder Folge gibt es echtes Tierwissen über Kajos neuen Freund und die Tiere, die in seiner Nähe leben."
+listen: "Anhören"
+seriesOn: "Weihnachtsfolge kostenlos hören"
+heroAlt: "Kajo der Pinguin steht auf dem Eis unter einem Polarlicht"
+
+startHeading: "Mit Folge 1 anfangen"
+startNote: "Hier beginnt Kajos Reise. Die Folgen 1 bis 4 gibt es auf Deutsch als Hörbücher."
+moreHeading: "Weitere Folgen"
+episode: "Folge"
+episodeLong: "Folge"
+minutes: "Min."
+coverAlt: "Cover"
+otherLangs: "Dieselbe Geschichte in anderen Sprachen"
+listenOn: "Anhören bei:"
+epMissing: "Folge {n} gibt es auf dieser Seite noch nicht. Die verfügbaren Folgen stehen unten."
+
+bilingualHeading: "Eine Geschichte, viele Sprachen"
+bilingualIntro: "Kajos Geschichten gibt es in mehreren Sprachen, weitere Folgen und Sprachfassungen kommen dazu. Jede Fassung erzählt dieselbe Geschichte, mit derselben Zahl und Reihenfolge der Absätze wie das Original. Die Übersetzungen halten sich an den Sinn des Originals und klingen trotzdem natürlich. Musik und Geräusche begleiten in jeder Sprache dieselben Szenen. Das kann Kindern helfen, bekannte Ereignisse mit Wörtern und Sätzen in der anderen Sprache zu verbinden."
+bilingualStepsIntro: "So kann man hören:"
+bilingualSteps:
+  - "Zuerst die ganze Folge in der Sprache, die das Kind besser versteht, damit es der Geschichte folgen kann."
+  - "Dann dieselbe Folge in der anderen Sprache, am nächsten Tag oder bei einer Autofahrt."
+  - "In den Tagen danach dieselbe Folge noch einmal in der weniger vertrauten Sprache, oder nur eine ausgewählte Szene."
+namesNote: "Vergleichen Sie, wie Kajos Name in der anderen Sprache geschrieben und ausgesprochen wird."
+factsNote: "Das Tierwissen am Ende der Folge ist eine Gelegenheit, das Wort für das Tier in Ihren beiden Sprachen zu vergleichen, zum Beispiel Wal - wieloryb."
+
+creatorsHeading: "Wer Kajos Geschichten macht"
+creators:
+  - "Ich heiße Jakub Leśniak. Ich schreibe die Geschichten von Kajo, und Ola Stalmach erzählt sie. Kajos Geschichte begann als Gute-Nacht-Geschichte für unseren Sohn Kajetan, an langen Abenden auf fernen Inseln in Thailand."
+  - "Ich bin Architekt und Musiker, Ola ist Ingenieurin. Beruflich gestalten wir Szenen und visuelle Effekte für Filme und Architekturprojekte. Kajos Geschichten sind aus unserer Leidenschaft entstanden, aus unserer Liebe zu Kindern und aus dem Wunsch, etwas zu schaffen, das sie fesselt, anregt und ihnen etwas beibringt. Unser Sohn hört viele Hörgeschichten, und wir sehen, wie gut sie seiner Entwicklung und seiner Fantasie tun."
+  - "Wir sind viel gereist, durch Asien, Südamerika und Europa, und reisen bis heute. Wir haben in Tschechien und Spanien gelebt, jetzt leben wir in Polen. Diese Erfahrungen helfen uns, Eltern besser zu verstehen, deren Kinder mit mehreren Sprachen aufwachsen."
+voice: "Ola Stalmach liest die polnischen Folgen selbst. Für die anderen Sprachfassungen verwenden wir ihr lizenziertes Stimmmodell. Die Geschichten schreibt Jakub Leśniak."
+friendsAlt: "Kajo und seine Freunde aus der Reihe auf dem Rücken des Wals Hugo unter einem Sternenhimmel: ein Koala, ein Elefant, eine Giraffe, ein Schneeaffe, ein Eisbär und eine Katze. Darüber fliegen ein Papagei und ein Storch."
+
+contactHeading: "Für Eltern, Schulen und Bibliotheken"
+contactText: "Teilen Sie die Links gern mit Eltern, Lehrkräften und Bibliotheken. Wenn Sie mit mehrsprachigen Kindern arbeiten oder über Geschichten für Kinder schreiben, melden Sie sich bei uns."
+copyEmail: "E-Mail-Adresse kopieren"
+copied: "Kopiert"
+
+footerListen: "Kajo der Pinguin auf"
+footerLangs: "Andere Sprachen"
+
+# Nur /de/: Karten der Hörbücher (Folge 1-4) und Knopf im Kopfbereich.
+audiobookPill: "Hörbuch"
+buyOn: "Als Hörbuch bei:"
+moreStores: "Auch bei Apple Books, Google Play und in weiteren Hörbuch-Shops."
+listenSeason: "Weihnachtsfolge anhören"

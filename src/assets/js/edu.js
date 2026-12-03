@@ -82,10 +82,12 @@
     card.links.textContent = "";
     card.links.lang = l;
     list.forEach(function (x) {
-      var a = document.createElement("a");
-      a.href = x[1];
-      a.target = "_blank";
-      a.rel = "noopener";
+      var a = document.createElement(x[1] ? "a" : "span");
+      if (x[1]) {
+        a.href = x[1];
+        a.target = "_blank";
+        a.rel = "noopener";
+      }
       a.textContent = x[0];
       card.links.appendChild(a);
     });

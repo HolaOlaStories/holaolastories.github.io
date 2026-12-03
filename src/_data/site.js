@@ -9,7 +9,7 @@ export default {
   email: "hello@holaolastories.com",
   year: 2026,
   // Kolejność języków w przełączniku i na stronie startowej.
-  langs: ["pl", "en", "es", "hi"],
+  langs: ["pl", "en", "es", "hi", "de"],
   defaultLang: "en",
   // noindex tylko przy NOINDEX="1". Domyślnie (także bez zmiennej) strona jest indeksowana.
   noindex: process.env.NOINDEX === "1",

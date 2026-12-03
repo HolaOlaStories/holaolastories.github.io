@@ -4,8 +4,8 @@ eleventyExcludeFromCollections: true
 ---
 {%- set root = "" -%}
 {%- set title = "Kayo the Penguin: audio stories in " + site.langs.length + " languages | " + site.name -%}
-{#- Opis po rundzie Codex 11.11.2026. Zakres odcinków i nazwy języków wpisane ręcznie: zmienić przy nowym odcinku albo języku. -#}
-{%- set description = "Calm audio stories for kids about a little penguin who meets animals around the world. Episodes 1-5 are available in Polish, English, Spanish and Hindi." -%}
+{#- Opis z HANDOFF DE 2.12.2026. Nazwy języków wpisane ręcznie: zmienić przy nowym języku. -#}
+{%- set description = "Calm audio stories for kids about a little penguin who meets animals around the world. In Polish, English, Spanish and Hindi, and as audiobooks in German." -%}
 <!doctype html>
 <html lang="en">
 <head>
@@ -36,9 +36,11 @@ eleventyExcludeFromCollections: true
 /* Strona startowa holaolastories.com to wybór języka. Przenosi od razu tylko wtedy, gdy:
    - gość wybrał już język (przełącznik albo ten ekran zapisuje go jako hoLang), albo
    - adres ma kotwicę odcinka (#ep3): wtedy zapisany wybór, potem język przeglądarki, inaczej angielski.
-   Bez zapisanego wyboru i bez kotwicy (tak wchodzi Googlebot) zostaje wybór języka. */
+   Bez zapisanego wyboru i bez kotwicy (tak wchodzi Googlebot) zostaje wybór języka.
+   Kotwica odcinka, którego karty nie ma w wybranym języku (np. #ep5 po niemiecku), prowadzi na angielski. */
 (function () {
-  var L = {{ site.langs | dump | safe }}, c = null, h = location.hash, ep = /^#ep\d+$/.test(h);
+  var L = {{ site.langs | dump | safe }}, E = {{ site.langs | epMap(episodes, audiobooks) | dump | safe }};
+  var c = null, h = location.hash, ep = /^#ep\d+$/.test(h);
   try { c = localStorage.getItem("hoLang"); } catch (e) {}
   if (L.indexOf(c) < 0) {
     if (!ep) return;
@@ -50,6 +52,7 @@ eleventyExcludeFromCollections: true
     }
   }
   if (L.indexOf(c) < 0) c = "{{ site.defaultLang }}";
+  if (ep && E[c].indexOf(+h.slice(3)) < 0) c = "{{ site.defaultLang }}";
   location.replace(c + "/{{ site.indexFile }}" + (ep ? h : ""));
 })();
 </script>

@@ -37,6 +37,10 @@ pages:
     firstTimeLink: "Zacznij od odcinka 1 →"
     image: "/img/og-swieta26-pl.jpg"
     imageAlt: "Pingwinek Kajo i renifer Radek na grzbiecie wieloryba Huga, w tle pingwiny przy saniach Mikołaja"
+    # Dłuższy opis pod kartą (HANDOFF SEO, punkt F; Jakub 2.12).
+    more:
+      - "Dalej robi się zabawnie. Pingwiny same zaprzęgają się do sań i trzymają liny w dziobach, aż wszyscy przewracają się jak kostki domina. Kajo wpada na lepszy pomysł. Potem razem z Radkiem płynie na grzbiecie Huga, po drodze spotykają foki i albatrosa, aż trafiają na Wyspę Morsów. Tam ktoś w czerwonym płaszczu jest pewien, że jest morsem."
+      - "Bajka trwa około 15 minut. Pasuje na mikołajkowy poranek, na drogę do dziadków i na grudniowy wieczór."
   # Teksty EN: claude/HANDOFF_Strona_WWW_Swieta_EN_2026-11-26.md. Pasek od premiery EN 27.11.
   en:
     slug: "christmas"
@@ -57,6 +61,36 @@ pages:
     firstTimeLink: "Start with Episode 1 →"
     image: "/img/og-swieta26-en.jpg"
     imageAlt: "Kayo the Penguin and Radek the reindeer on the back of Hugo the whale, with penguins by Santa's sleigh behind them"
+    # Longer description under the card (HANDOFF SEO, point F; names checked against the EN script v4).
+    more:
+      - "Then it gets funny. The penguins harness themselves to the sleigh and hold the ropes in their beaks, until everyone topples over like dominoes. Kayo has a better idea. Later he and Radek ride on Hugo's back, meet seals and an albatross on the way, and reach Walrus Island. There, someone in a red coat is quite sure he is a walrus."
+      - "The story is about 14 minutes long. Good for a December morning, a car ride to see family, or Christmas Eve."
+  # Teksty DE: claude/HANDOFF_Strona_WWW_DE_2026-12-02.md. Pasek od premiery DE 2.12.
+  de:
+    slug: "weihnachten"
+    aliases: []
+    bannerFrom: "2026-12-02"
+    bannerUntil: "2027-01-06"
+    banner: "Zu Weihnachten: Kajo und der vermisste Weihnachtsmann. Anhören"
+    bannerEyebrow: "Zu Weihnachten"
+    bannerTitle: "Kajo und der vermisste Weihnachtsmann"
+    bannerCta: "Anhören →"
+    bannerImages:
+      - "/img/swieta26-pasek-a.webp"
+      - "/img/swieta26-pasek-b.webp"
+    metaTitle: "Weihnachtsgeschichte für Kinder: Kajo und der vermisste Weihnachtsmann"
+    metaDescription: "Eine Weihnachtsgeschichte zum Hören: ein Schneesturm, das Rentier Radek und ein vermisster Weihnachtsmann. 15 Minuten, kostenlos auf YouTube und Spotify."
+    eyebrow: "Zu Weihnachten"
+    heading: "Eine Weihnachtsgeschichte mit Kajo dem Pinguin"
+    pill: "Weihnachten"
+    firstTimeQ: "Neu bei Kajo?"
+    firstTimeLink: "Folge 1 als Hörbuch →"
+    image: "/img/og-swieta26-de.jpg"
+    imageAlt: "Kajo der Pinguin und das Rentier Radek auf dem Rücken des Wals Hugo, dahinter Pinguine am Schlitten des Weihnachtsmanns"
+    # Dłuższy opis pod kartą (jak punkt F w HANDOFF SEO). Bez zakończenia i bez Walross-Insel, jak opisy DE na YouTube i w Spotify.
+    more:
+      - "Der Schlitten des Weihnachtsmanns steckt im Schnee fest. Die Pinguine spannen sich selbst davor und halten die Seile in den Schnäbeln, bis alle übereinander purzeln wie Dominosteine. Dann hat Kajo eine bessere Idee. Auf dem Weg begegnen Kajo und Radek Robben und einem Albatros."
+      - "Die Geschichte dauert etwa 15 Minuten. Sie passt zum Nikolausmorgen, zur Autofahrt zu den Großeltern und zu einem ruhigen Abend im Dezember."
 
 episodes:
   - id: "mikolaj"
@@ -81,3 +115,14 @@ episodes:
       published: "2026-11-27"
       cover: "/img/covers/swieta26_en.webp"
       credits: "Written by Jakub Leśniak. Narrated with a clone of Ola Stalmach's voice."
+    # Premiera DE 2.12.2026 (YouTube @HolaOlaGeschichten, Spotify).
+    de:
+      title: "Kajo und der vermisste Weihnachtsmann"
+      summary: "In der Nacht vor Heiligabend zieht ein Schneesturm über Kajos Insel aus Eis. Am Morgen kommt ein ungewöhnliches Rentier namens Radek zu den Pinguinen, mit einer beunruhigenden Nachricht: Der Weihnachtsmann ist verschwunden, und ohne ihn können die Rentiere nicht fliegen. Kajo und Radek machen sich auf dem Rücken des Wals Hugo auf die Suche."
+      duration: "14:40"
+      youtube: "PAVjD27BoAA"
+      spotify: "3k22ZJigpyTkBJZkOnrdZ5"
+      apple: ""            # numer odcinka Apple dopisać, gdy Jakub opublikuje pokaz DE w Apple Podcasts Connect
+      published: "2026-12-02"
+      cover: "/img/covers/swieta26_de.webp"
+      credits: "Geschrieben von Jakub Leśniak. Erzählt mit dem lizenzierten Stimmmodell von Ola Stalmach."

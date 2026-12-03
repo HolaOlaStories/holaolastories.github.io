@@ -47,7 +47,7 @@ eleventyExcludeFromCollections: true
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | rel(root) }}">
 <script>document.documentElement.classList.add("js");</script>
 <script type="application/ld+json">
-{{ lang | jsonldEdu({ site: site, i18n: i18n, shows: shows, edu: edu, fragmenty: fragmenty }) | safe }}
+{{ lang | jsonldEdu({ site: site, i18n: i18n, shows: shows, edu: edu, fragmenty: fragmenty, audiobooks: audiobooks }) | safe }}
 </script>
 </head>
 <body>
@@ -94,7 +94,7 @@ eleventyExcludeFromCollections: true
           <div class="clip__words"><p class="clip__label">{{ page.wordsLabel }}</p>
             <ul>{% for row in fr.words %}<li>{% for w in row %}{% if not loop.first %} · {% endif %}<span lang="{{ edu.audioLangs[loop.index0] }}">{{ w }}</span>{% endfor %}</li>{% endfor %}</ul></div>
           <p class="clip__whole"><span class="clip__label">{{ page.wholeEpisode }}</span>
-            <span class="clip__links" lang="{{ lang }}">{% for x in fr.episode | eduWhole(lang, { edu: edu, episodes: episodes, shows: shows }) %}<a href="{{ x[1] }}" target="_blank" rel="noopener">{{ x[0] }}</a>{% endfor %}</span></p>
+            <span class="clip__links" lang="{{ lang }}">{% for x in fr.episode | eduWhole(lang, { edu: edu, episodes: episodes, shows: shows }) %}{% if x[1] %}<a href="{{ x[1] }}" target="_blank" rel="noopener">{{ x[0] }}</a>{% else %}<span>{{ x[0] }}</span>{% endif %}{% endfor %}</span></p>
         </article>
         {%- endfor %}
       </div>
@@ -124,9 +124,11 @@ eleventyExcludeFromCollections: true
       <h2 id="eps-h">{{ page.episodesHeading }}</h2>
       <p class="section-note">{{ page.episodesText }}</p>
       <ul class="edu-eps">
-        {% for ep in episodes | eduEpisodes(edu, lang) %}
+        {% if audiobooks[lang] %}{% for b in audiobooks[lang] %}
+        <li><a href="{{ langRoot }}{{ site.indexFile }}#ep{{ b.number }}">{{ t.episodeLong }} {{ b.number }}: {{ b.title }}</a></li>
+        {% endfor %}{% else %}{% for ep in episodes | eduEpisodes(edu, lang) %}
         <li><a href="{{ langRoot }}{{ site.indexFile }}#ep{{ ep.number }}">{{ t.episodeLong }} {{ ep.number }}: {{ ep[lang].title }}</a></li>
-        {% endfor %}
+        {% endfor %}{% endif %}
       </ul>
       <p class="edu-german">{{ page.episodesGerman | linkWords({ "Spotify": edu.german.spotify[1], "Thalia": edu.german.thaliaFolge1, "Thalii": edu.german.thaliaFolge1 }) | safe }}</p>
     </div>

@@ -76,10 +76,10 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   border-bottom: 1px solid var(--line);
 }
 .top__row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; padding-block: 8px; }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); min-width: 0; }
-.brand img { width: 40px; height: 40px; border-radius: 50%; flex: none; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); min-width: 0; flex: none; }
+.brand img { width: 40px; height: 40px; max-width: none; border-radius: 50%; flex: none; }
 .brand__name { font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; white-space: nowrap; }
-@media (max-width: 560px) { .brand__name { display: none; } }
+@media (max-width: 720px) { .brand__name { display: none; } } /* od 2.12 pięć języków w przełączniku */
 .langs ul { display: flex; gap: 8px; list-style: none; margin: 0; padding: 4px; background: var(--surface-2); border-radius: 999px; }
 .langs a {
   display: flex; align-items: center; min-height: 44px; padding: 0 11px; border-radius: 999px; text-decoration: none;
@@ -87,8 +87,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 }
 .langs a:hover { background: var(--blue-soft); }
 .langs a[aria-current="page"] { background: var(--blue); color: var(--blue-ink); }
-@media (max-width: 400px) { .langs ul { padding: 3px; } .langs a { padding: 0 8px; font-size: 0.8125rem; } }
-@media (max-width: 349px) { .langs ul { gap: 4px; } .langs a { padding: 0 6px; } }
+/* Pięć języków (od 2.12 z de): na węższych ekranach mniejsze odstępy, żeby przełącznik i logo mieściły się od 320 px. */
+@media (max-width: 520px) { .top__row { gap: 8px; } .langs ul { gap: 2px; padding: 3px; } .langs a { padding: 0 7px; font-size: 0.8125rem; } }
+@media (max-width: 389px) { .langs ul { gap: 0; padding: 2px; } .langs a { padding: 0 4px; font-size: 0.75rem; } }
 
 /* Pasek sezonowy pod nagłówkiem (np. święta). Przewija się ze stroną, nie jest przyklejony.
    Czerwień Mikołaja, płatki śniegu i drobny śnieg w tle, po bokach dwa kafelki z grafiką odcinka. */
@@ -211,6 +212,9 @@ section { padding-block: 40px; }
 }
 .ep__time { font-variant-numeric: tabular-nums; }
 .ep__title { font-size: 1.375rem; color: var(--ink); }
+/* Długie niemieckie słowa (Weihnachtsmann) w wąskiej kolumnie karty: dzielenie wyrazów, a gdy go nie ma, łamanie. */
+.ep__title, .xmas__h, .season__title { overflow-wrap: anywhere; }
+.ep__title:lang(de), .xmas__h:lang(de), .season__title:lang(de) { hyphens: auto; }
 .ep__summary { grid-area: summary; max-width: 62ch; }
 .ep__listen { grid-area: listen; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .ep__listen-label { flex-basis: 100%; font-size: 0.875rem; font-weight: 700; color: var(--ink-soft); }
@@ -360,6 +364,8 @@ section { padding-block: 40px; }
 @media (max-width: 759px) {
   .ep.ep--special { grid-template-areas: "cover head" "listen listen" "summary summary" "credits credits" "langs langs"; }
 }
+.ep__summary--more { display: grid; gap: 10px; }
+.ep__stores-more { flex-basis: 100%; font-size: 0.875rem; color: var(--ink-soft); }
 .ep__credits { grid-area: credits; font-size: 0.9375rem; color: var(--ink-soft); margin-top: -6px; }
 .xmas__more { display: grid; gap: 12px; margin-top: 24px; max-width: 760px; }
 .xmas__first { font-weight: 600; }

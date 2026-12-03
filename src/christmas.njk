@@ -64,7 +64,7 @@ eleventyExcludeFromCollections: true
         <p class="series-links"><span class="series-links__label">{{ t.seriesOn }}:</span>
           <a href="https://www.youtube.com/{{ show.youtube }}" target="_blank" rel="noopener">YouTube</a>
           <a href="https://open.spotify.com/show/{{ show.spotify }}" target="_blank" rel="noopener">Spotify</a>
-          <a href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}" target="_blank" rel="noopener">Apple Podcasts</a>
+          {% if show.apple %}<a href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}" target="_blank" rel="noopener">Apple Podcasts</a>{% endif %}
         </p>
       </div>
     </div>

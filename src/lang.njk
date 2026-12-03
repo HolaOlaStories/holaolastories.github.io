@@ -6,11 +6,13 @@ pagination:
 permalink: "/{{ lang }}/index.html"
 eleventyExcludeFromCollections: true
 ---
-{%- from "links.njk" import listen, card -%}
+{%- from "links.njk" import listen, card, book -%}
 {%- set t = i18n[lang] -%}
 {%- set show = shows[lang] -%}
 {%- set root = "../" -%}
 {%- set eps = episodes | inLang(lang) -%}
+{#- Języki bez darmowych odcinków podcastu (dziś de): karty Hörbuchów z audiobooks.yaml zamiast odcinków. -#}
+{%- set books = audiobooks[lang] or [] -%}
 <!doctype html>
 <html lang="{{ t.htmlLang }}">
 <head>
@@ -40,7 +42,7 @@ eleventyExcludeFromCollections: true
 <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | rel(root) }}">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | rel(root) }}">
 <script type="application/ld+json">
-{{ lang | jsonld({ site: site, i18n: i18n, shows: shows, episodes: episodes }) | safe }}
+{{ lang | jsonld({ site: site, i18n: i18n, shows: shows, episodes: episodes, audiobooks: audiobooks }) | safe }}
 </script>
 </head>
 <body>
@@ -68,11 +70,16 @@ eleventyExcludeFromCollections: true
         <p class="slogan">{{ t.slogan }}</p>
         <p class="lead">{{ t.lead }}</p>
         <div class="hero__actions">
+          {#- W sezonie (pasek świąteczny) główny przycisk tam, gdzie jest darmowy odcinek, jeśli język ma napis listenSeason (de). Po bannerUntil wraca do #ep1 przy najbliższym wgraniu. -#}
+          {%- if t.listenSeason and xp and site.built <= xp.bannerUntil %}
+          <a class="btn btn--primary" href="{{ xp.slug }}/{{ site.indexFile }}"><svg aria-hidden="true" focusable="false"><use href="#i-play"></use></svg>{{ t.listenSeason }}</a>
+          {%- else %}
           <a class="btn btn--primary" href="#ep1"><svg aria-hidden="true" focusable="false"><use href="#i-play"></use></svg>{{ t.listen }}</a>
+          {%- endif %}
           <p class="series-links"><span class="series-links__label">{{ t.seriesOn }}:</span>
             <a href="https://www.youtube.com/{{ show.youtube }}" target="_blank" rel="noopener">YouTube</a>
             <a href="https://open.spotify.com/show/{{ show.spotify }}" target="_blank" rel="noopener">Spotify</a>
-            <a href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}" target="_blank" rel="noopener">Apple Podcasts</a>
+            {% if show.apple %}<a href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}" target="_blank" rel="noopener">Apple Podcasts</a>{% endif %}
           </p>
         </div>
       </div>
@@ -84,7 +91,27 @@ eleventyExcludeFromCollections: true
 
   <div id="odcinki">
   <div class="wrap"><p class="ep-missing" id="ep-missing" role="status" data-text="{{ t.epMissing }}" hidden></p></div>
-  {% if eps.length %}
+  {% if books.length %}
+  <section class="start" aria-labelledby="start-h">
+    <div class="wrap">
+      <h2 id="start-h">{{ t.startHeading }}</h2>
+      <p class="section-note">{{ t.startNote }}</p>
+      {{ book(books[0], episodes | byNumber(books[0].number), lang, t, i18n, shows, site, root, true) }}
+    </div>
+  </section>
+  {% if books.length > 1 %}
+  <section class="more" aria-labelledby="more-h">
+    <div class="wrap">
+      <h2 id="more-h">{{ t.moreHeading }}</h2>
+      <div class="grid">
+        {% for b in books %}{% if not loop.first %}
+        {{ book(b, episodes | byNumber(b.number), lang, t, i18n, shows, site, root, false) }}
+        {% endif %}{% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+  {% elif eps.length %}
   <section class="start" aria-labelledby="start-h">
     <div class="wrap">
       <h2 id="start-h">{{ t.startHeading }}</h2>
@@ -94,7 +121,7 @@ eleventyExcludeFromCollections: true
   </section>
   {% endif %}
 
-  {% if eps.length > 1 %}
+  {% if not books.length and eps.length > 1 %}
   <section class="more" aria-labelledby="more-h">
     <div class="wrap">
       <h2 id="more-h">{{ t.moreHeading }}</h2>

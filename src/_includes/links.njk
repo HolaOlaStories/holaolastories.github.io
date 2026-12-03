@@ -1,9 +1,12 @@
 {#- Przyciski do serwisów dla jednej wersji językowej odcinka.
-    Bez numeru odcinka (przed premierą) przycisk prowadzi do kanału albo pokazu w tym języku. -#}
+    Bez numeru odcinka (przed premierą) przycisk prowadzi do kanału albo pokazu w tym języku.
+    Apple Podcasts tylko wtedy, gdy pokaz w tym języku ma numer (show.apple); pokaz DE czeka na publikację. -#}
 {% macro listen(v, show, t, langName, small) -%}
 <a class="pbtn{% if small %} pbtn--sm{% endif %}" href="{% if v.youtube %}https://www.youtube.com/watch?v={{ v.youtube }}{% else %}https://www.youtube.com/{{ show.youtube }}{% endif %}" target="_blank" rel="noopener" aria-label="{{ v.title }}{% if langName %} ({{ langName }}){% endif %}: YouTube, {{ t.newTab }}"><svg aria-hidden="true" focusable="false"><use href="#i-video"></use></svg>YouTube</a>
 <a class="pbtn{% if small %} pbtn--sm{% endif %}" href="{% if v.spotify %}https://open.spotify.com/episode/{{ v.spotify }}{% else %}https://open.spotify.com/show/{{ show.spotify }}{% endif %}" target="_blank" rel="noopener" aria-label="{{ v.title }}{% if langName %} ({{ langName }}){% endif %}: Spotify, {{ t.newTab }}"><svg aria-hidden="true" focusable="false"><use href="#i-audio"></use></svg>Spotify</a>
+{%- if show.apple %}
 <a class="pbtn{% if small %} pbtn--sm{% endif %}" href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}{% if v.apple %}?i={{ v.apple }}{% endif %}" target="_blank" rel="noopener" aria-label="{{ v.title }}{% if langName %} ({{ langName }}){% endif %}: Apple Podcasts, {{ t.newTab }}"><svg aria-hidden="true" focusable="false"><use href="#i-audio"></use></svg>{% if small %}Apple{% else %}Apple Podcasts{% endif %}</a>
+{%- endif %}
 {%- endmacro %}
 
 {#- Karta odcinka. Kotwica #epN jest taka sama we wszystkich językach. -#}
@@ -35,9 +38,45 @@
 </article>
 {%- endmacro %}
 
+{#- Karta Hörbucha (/de/, dane z audiobooks.yaml): ten sam układ co card(), zamiast serwisów podcastu przyciski sklepów.
+    Kotwica #epN jak w innych językach. Wersje w innych językach: darmowe odcinki z episodes.yaml o tym samym numerze,
+    lista zawsze zwinięta. Okładka 360 albo 720 px (srcset) według szerokości w CSS. -#}
+{% macro book(b, ep, lang, t, i18n, shows, site, root, featured) -%}
+<article class="ep ep--book{% if featured %} ep--featured{% endif %}" id="ep{{ b.number }}" aria-labelledby="ep{{ b.number }}-title">
+  <img class="ep__cover" src="{{ b.cover | rel(root) }}" srcset="{{ b.cover | replace('.webp', '-360.webp') | rel(root) }} 360w, {{ b.cover | rel(root) }} 720w" sizes="{% if featured %}(min-width: 760px) 340px, 112px{% else %}(min-width: 900px) 136px, 112px{% endif %}" width="720" height="720" alt="{{ t.coverAlt }}: {{ b.title }}" {% if featured %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+  <div class="ep__head">
+    <p class="ep__meta"><span class="pill">{{ t.episode }} {{ b.number }}</span><span class="pill pill--soft">{{ t.audiobookPill }}</span><span class="ep__time">{{ b.duration | minutes }} {{ t.minutes }}</span></p>
+    <h3 class="ep__title" id="ep{{ b.number }}-title">{{ b.title }}</h3>
+  </div>
+  <p class="ep__summary">{{ b.summary }}</p>
+  <div class="ep__listen"><p class="ep__listen-label">{{ t.buyOn }}</p>
+    {%- for s in b.stores %}
+<a class="pbtn" href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ b.title }}: {{ s.name }}, {{ t.newTab }}"><svg aria-hidden="true" focusable="false"><use href="#i-audio"></use></svg>{{ s.name }}</a>
+    {%- endfor %}
+    {%- if b.moreStores %}
+<p class="ep__stores-more">{{ t.moreStores }}</p>{% endif %}</div>
+  {% set others = (ep | otherLangs(lang, site.langs)) if ep else [] %}
+  {% if others.length %}
+  <details class="ep__langs">
+    <summary><span class="ep__langs-h">{{ t.otherLangs }}</span>
+      <span class="ep__langs-list">{% for code in others %}<span lang="{{ i18n[code].htmlLang }}">{{ i18n[code].langName }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</span></summary>
+    <ul>
+      {% for code in others %}
+      <li>
+        <p class="lrow"><span class="lname" lang="{{ i18n[code].htmlLang }}">{{ i18n[code].langName }}</span> <span class="ltitle" lang="{{ i18n[code].htmlLang }}">{{ ep[code].title }}</span></p>
+        <div class="lbtns">{{ listen(ep[code], shows[code], t, i18n[code].langName, true) }}</div>
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
+  {% endif %}
+</article>
+{%- endmacro %}
+
 
 {#- Karta bajki ze strony świątecznej: ten sam układ co karty 2-5, etykieta zamiast numeru, tytuł jako h2.
     Wersje w innych językach tylko tam, gdzie jest strona świąteczna w tym języku. -#}
+{#- xp.more: dodatkowe akapity pod opisem (HANDOFF SEO, punkt F); wtedy opis to blok z kilkoma akapitami. -#}
 {% macro special(ep, lang, t, xp, i18n, shows, site, root, pages) -%}
 {% set v = ep[lang] %}
 <article class="ep ep--special" id="{{ ep.id }}" aria-labelledby="{{ ep.id }}-title">
@@ -46,7 +85,7 @@
     <p class="ep__meta"><span class="pill">{{ xp.pill }}</span><span class="ep__time">{{ v.duration | minutes }} {{ t.minutes }}</span></p>
     <h2 class="ep__title" id="{{ ep.id }}-title">{{ v.title }}</h2>
   </div>
-  <p class="ep__summary">{{ v.summary }}</p>
+  {% if xp.more %}<div class="ep__summary ep__summary--more"><p>{{ v.summary }}</p>{% for p in xp.more %}<p>{{ p }}</p>{% endfor %}</div>{% else %}<p class="ep__summary">{{ v.summary }}</p>{% endif %}
   {% if v.credits %}<p class="ep__credits">{{ v.credits }}</p>{% endif %}
   <div class="ep__listen"><p class="ep__listen-label">{{ t.listenOn }}</p>{{ listen(v, shows[lang], t, "", false) }}</div>
   {% set others = ep | otherLangs(lang, site.langs) | withPage(pages) %}

@@ -63,6 +63,12 @@ export default function (eleventyConfig) {
 
   // Element listy o danym id (odcinek z episodes.yaml, fragment z fragmenty.json).
   eleventyConfig.addFilter("byId", (list, id) => list.find((x) => x.id === id));
+  eleventyConfig.addFilter("byNumber", (list, n) => list.find((x) => x.number === n));
+
+  // Numery odcinków, które mają kartę na stronie danego języka: odcinki podcastu albo Hörbuchy (de).
+  // Strona startowa przenosi #epN tylko do języka, który ma tę kartę.
+  eleventyConfig.addFilter("epMap", (langs, episodes, audiobooks) =>
+    Object.fromEntries(langs.map((c) => [c, (audiobooks && audiobooks[c] ? audiobooks[c] : episodes.filter((e) => e[c])).map((e) => e.number)])));
 
   // /edu/: odcinki, z których pochodzą fragmenty (w kolejności numerów), dostępne w języku strony.
   eleventyConfig.addFilter("eduEpisodes", (episodes, edu, lang) => {
@@ -111,7 +117,7 @@ function isoDuration(d) {
   return "PT" + m + "M" + (s || 0) + "S";
 }
 
-function jsonld(lang, { site, i18n, shows, episodes }) {
+function jsonld(lang, { site, i18n, shows, episodes, audiobooks }) {
   const u = site.url;
   const brands = site.langs.map((c) => i18n[c].brand);
   const org = {
@@ -171,7 +177,7 @@ function jsonld(lang, { site, i18n, shows, episodes }) {
     publisher: { "@id": u + "/#organization" },
     sameAs: [
       "https://open.spotify.com/show/" + show.spotify,
-      "https://podcasts.apple.com/us/podcast/id" + show.apple,
+      ...(show.apple ? ["https://podcasts.apple.com/us/podcast/id" + show.apple] : []),
       "https://www.youtube.com/" + show.youtube,
     ],
   };
@@ -199,7 +205,7 @@ function jsonld(lang, { site, i18n, shows, episodes }) {
       sameAs: [
         "https://www.youtube.com/watch?v=" + v.youtube,
         "https://open.spotify.com/episode/" + v.spotify,
-        "https://podcasts.apple.com/us/podcast/id" + show.apple + "?i=" + v.apple,
+        ...(show.apple ? ["https://podcasts.apple.com/us/podcast/id" + show.apple + "?i=" + v.apple] : []),
       ],
     });
     if (lang === ORIGINAL) {
@@ -208,6 +214,31 @@ function jsonld(lang, { site, i18n, shows, episodes }) {
     } else if (ep[ORIGINAL]) {
       node.translationOfWork = epRef(ep, ORIGINAL);
     }
+    graph.push(node);
+  }
+
+  // Hörbuchy (de): płatne audiobooki w sklepach, nie odcinki podcastu. Bez offers (ceny ustalają sklepy).
+  for (const b of (audiobooks && audiobooks[lang]) || []) {
+    const node = {
+      "@type": "Audiobook",
+      "@id": page + "#ep" + b.number,
+      url: page + "#ep" + b.number,
+      name: b.title,
+      description: b.summary,
+      inLanguage: t.htmlLang,
+      duration: isoDuration(b.duration),
+      image: u + b.cover,
+      author: AUTHOR,
+      publisher: { "@id": u + "/#organization" },
+    };
+    if (b.isbn) node.isbn = b.isbn;
+    Object.assign(node, {
+      isAccessibleForFree: false,
+      isPartOf: { "@id": page + "#series" },
+      sameAs: b.stores.map((s) => s.url),
+    });
+    const ep = episodes.find((e) => e.number === b.number && e[ORIGINAL]);
+    if (ep) node.translationOfWork = epRef(ep, ORIGINAL);
     graph.push(node);
   }
   return { "@context": "https://schema.org", "@graph": graph };
@@ -281,8 +312,10 @@ function jsonldSeasonal(lang, { site, i18n, shows, christmas }) {
 // Niemiecki: odcinki są audiobookami (Hörbuch) w Spotify; Folge, której jeszcze nie ma, prowadzi do fallbackFolge.
 function eduWhole(n, code, { edu, episodes, shows }) {
   if (code === "de") {
-    const folge = edu.german.spotify[n] ? n : edu.german.fallbackFolge;
-    return [[edu.german.label.replace("{n}", folge), edu.german.spotify[folge]]];
+    // Bez niemieckiej Folge n: zdanie bez linku (href null) i link do Folge 1, żeby "Cały odcinek" nie udawał odcinka n.
+    if (edu.german.spotify[n]) return [[edu.german.label.replace("{n}", n), edu.german.spotify[n]]];
+    const f = edu.german.fallbackFolge;
+    return [[edu.german.missing.replace("{n}", n), null], [edu.german.label.replace("{n}", f), edu.german.spotify[f]]];
   }
   const ep = episodes.find((e) => e.number === n);
   const v = ep && ep[code];
@@ -291,7 +324,7 @@ function eduWhole(n, code, { edu, episodes, shows }) {
   return [
     ["YouTube", "https://www.youtube.com/watch?v=" + v.youtube],
     ["Spotify", "https://open.spotify.com/episode/" + v.spotify],
-    ["Apple Podcasts", "https://podcasts.apple.com/us/podcast/id" + show.apple + "?i=" + v.apple],
+    ...(show.apple ? [["Apple Podcasts", "https://podcasts.apple.com/us/podcast/id" + show.apple + "?i=" + v.apple]] : []),
   ];
 }
 
@@ -336,8 +369,9 @@ function isoSeconds(s) {
 
 // Organization, WebSite, WebPage i fragmenty jako AudioObject (nagranie w języku strony, z tekstem).
 function jsonldEdu(lang, d) {
-  const { site, i18n, shows, edu, fragmenty } = d;
+  const { site, i18n, shows, edu, fragmenty, audiobooks } = d;
   const base = jsonld("", { site, i18n, shows, episodes: [] });
+  const books = (audiobooks && audiobooks[lang]) || null;
   const graph = base["@graph"];
   const u = site.url;
   const t = i18n[lang];
@@ -357,7 +391,10 @@ function jsonldEdu(lang, d) {
   for (const id of edu.order) {
     const f = fragmenty.fragments.find((x) => x.id === id);
     const a = f.audio[lang];
-    const ep = u + "/" + lang + "/#ep" + edu.fragments[id].episode;
+    const n = edu.fragments[id].episode;
+    const ep = u + "/" + lang + "/#ep" + n;
+    // de: na /de/ są Hörbuchy (Folge 1-4); fragment z odcinka, którego tam nie ma, nie dostaje isPartOf.
+    const part = books ? (books.some((b) => b.number === n) ? { "@type": "Audiobook", "@id": ep, url: ep } : undefined) : { "@type": "PodcastEpisode", "@id": ep, url: ep };
     graph.push({
       "@type": "AudioObject",
       "@id": pageUrl + "#" + id,
@@ -367,7 +404,7 @@ function jsonldEdu(lang, d) {
       duration: isoSeconds(a.duration_s),
       inLanguage: t.htmlLang,
       transcript: f.text[lang],
-      isPartOf: { "@type": "PodcastEpisode", "@id": ep, url: ep },
+      isPartOf: part,
     });
   }
   return base;

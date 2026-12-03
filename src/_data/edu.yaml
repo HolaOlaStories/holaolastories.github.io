@@ -39,6 +39,7 @@ secondDefault:
   en: "es"
   es: "en"
   hi: "en"
+  de: "pl"   # Jakub 2.12: polski (rodziny polsko-niemieckie)
 
 # Kolejność kart na stronie (id = kotwica karty i początek nazwy pliku MP3: hugo-pl.mp3).
 order: ["haslo", "hugo", "wschod", "zart", "piasek", "przepraszam", "przyjaciele", "refren", "pyton"]
@@ -52,6 +53,7 @@ fragments:
       en: "The series tagline"
       es: "El lema de la serie"
       hi: "सीरीज़ का नारा"
+      de: "Das Motto der Reihe"
     words:
       - ["mały", "little", "pequeño", "नन्हा", "kleiner"]
       - ["wielki", "big", "gran", "बड़ी", "große"]
@@ -63,6 +65,7 @@ fragments:
       en: "Kayo meets Hugo the whale"
       es: "Kaio conoce a la ballena Hugo"
       hi: "कायो की व्हेल हूगो से मुलाक़ात"
+      de: "Kajo trifft den Wal Hugo"
     words:
       - ["mały", "small", "pequeño", "छोटे", "klein"]
       - ["duży", "big", "grande", "बड़े", "groß"]
@@ -74,6 +77,7 @@ fragments:
       en: "Sunrise"
       es: "El amanecer"
       hi: "सूर्योदय"
+      de: "Sonnenaufgang"
     words:
       - ["różowe", "pink", "rosa", "गुलाबी", "rosa"]
       - ["pomarańczowe", "orange", "naranja", "नारंगी", "orange"]
@@ -86,6 +90,7 @@ fragments:
       en: "Teddy's joke"
       es: "El chiste de Lalo"
       hi: "ताद्ज़िक का चुटकुला"
+      de: "Lalos Witz"
     words:
       - ["słoń", "elephant", "elefante", "हाथी", "Elefant"]
       - ["karty", "cards", "cartas", "ताश", "Karten"]
@@ -97,6 +102,7 @@ fragments:
       en: "Hot sand"
       es: "La arena caliente"
       hi: "गर्म रेत"
+      de: "Heißer Sand"
     words:
       - ["piasek", "sand", "arena", "रेत", "Sand"]
       - ["gorący", "hot", "caliente", "गर्म", "heiß"]
@@ -108,6 +114,7 @@ fragments:
       en: "I'm sorry"
       es: "Lo siento"
       hi: "माफ़ करना"
+      de: "Tut mir leid"
     words:
       - ["przepraszam", "I'm sorry", "lo siento", "माफ़ करना", "tut mir leid"]
       - ["nic nie szkodzi", "it's all right", "está bien", "कोई बात नहीं", "schon gut"]
@@ -119,6 +126,7 @@ fragments:
       en: "Four friends"
       es: "Cuatro amigos"
       hi: "चार दोस्त"
+      de: "Vier Freunde"
     words:
       - ["wieloryb", "whale", "ballena", "व्हेल", "Wal"]
       - ["słoń", "elephant", "elefante", "हाथी", "Elefant"]
@@ -131,6 +139,7 @@ fragments:
       en: "You come back wiser"
       es: "Vuelves más sabio"
       hi: "तुम लौटते हो..."
+      de: "Du kommst klüger zurück"
     words:
       - ["mądrzejszy", "wiser", "más sabio", "समझदार", "klüger"]
       - ["wracasz", "you come back", "vuelves", "लौटते हो", "du kommst zurück"]
@@ -142,6 +151,7 @@ fragments:
       en: "Kayo and the python"
       es: "Kaio y la pitón"
       hi: "कायो और अजगर"
+      de: "Kajo und die Riesenschlange"
     words:
       - ["pyton", "python", "pitón", "अजगर", "Riesenschlange"]
       - ["uwaga", "watch out", "cuidado", "सावधान", "passt auf"]
@@ -159,9 +169,10 @@ german:
     3: "https://open.spotify.com/show/4SmKIZLhTklgXJikHhr2HT"
     4: "https://open.spotify.com/show/4hmGWr21fiDVSNJxMFaBMZ"
   fallbackFolge: 1
+  missing: "Folge {n} gibt es auf Deutsch noch nicht."
   thaliaFolge1: "https://www.thalia.de/shop/home/artikeldetails/A1081968810"
 
-# Teksty strony w czterech językach strony. {lang} w seq = nazwa drugiego języka z audioLangNames.
+# Teksty strony w pięciu językach strony. {lang} w seq = nazwa drugiego języka z audioLangNames.
 pages:
   pl:
     metaTitle: "Jedna bajka, kilka języków: fragmenty do słuchania | HolaOla Bajki"
@@ -319,9 +330,49 @@ pages:
     entryButton: "छोटे अंश सुनें और तुलना करें"
     entryContact: "कक्षा और गतिविधियों के लिए कहानियों के छोटे अंश कई भाषाओं में उपलब्ध हैं।"
     entryFooter: "कई भाषाओं में छोटे अंश"
+  # Teksty DE: claude/HANDOFF_Strona_WWW_DE_2026-12-02.md (czat promocyjny, 2.12).
+  de:
+    metaTitle: "Eine Geschichte, mehrere Sprachen | HolaOla Geschichten"
+    metaDescription: "Kurze Ausschnitte aus Kajos Geschichten auf Deutsch, Polnisch, Englisch, Spanisch und Hindi. Wählen Sie eine Sprache und lesen Sie beim Hören mit."
+    eyebrow: "Für Eltern und Lehrkräfte"
+    heading: "Eine Geschichte, mehrere Sprachen"
+    lead: "Wählen Sie einen Ausschnitt und die Sprache, die Sie hören möchten. Unter den Sprachknöpfen können Sie mitlesen: Das Wort, das gerade zu hören ist, wird hervorgehoben. Die meisten Ausschnitte sind kurz und lassen sich leicht wiederholen. Die Szene mit der Riesenschlange ist länger."
+    listenHeading: "Hören und vergleichen"
+    listenHint: "Wählen Sie dieselbe Sprache erneut, um die Wiedergabe anzuhalten. Mit \"Der Reihe nach\" hören Sie den Ausschnitt zuerst auf Deutsch und dann in der zweiten angezeigten Sprache."
+    seq: "Der Reihe nach: Deutsch, dann {lang}"
+    long: "eine längere Szene"
+    fromStart: "Von Anfang an"
+    fromShout: "Kurz vor \"PASST AUF!\""
+    wordsLabel: "Wörter:"
+    wholeEpisode: "Die ganze Folge:"
+    voiceHuman: "gelesen von Ola Stalmach"
+    voiceClone: "Stimmmodell von Ola Stalmach"
+    audioError: "Die Aufnahme konnte nicht geladen werden. Bitte prüfen Sie die Internetverbindung und versuchen Sie es noch einmal."
+    ideasHeading: "Ideen für die Klasse und für zu Hause"
+    ideasIntro: "Probieren Sie eine dieser Übungen mit zwei beliebigen Sprachen aus. Jede dauert 5 bis 10 Minuten."
+    ideas:
+      - title: "Tiere heraushören"
+        clips: ["przyjaciele"]
+        text: "Spielen Sie \"Vier Freunde\" in der Sprache ab, die die Kinder weniger gut kennen, und bitten Sie sie, sich zu melden, sobald sie den Namen eines Tieres hören. Dann spielen Sie denselben Ausschnitt in der Sprache, die sie besser verstehen, und prüfen gemeinsam: Wal, Elefant, Giraffe, Koala."
+      - title: "Sich vorstellen wie Kajo"
+        clips: ["hugo"]
+        text: "In diesem Ausschnitt sagen Hugo und Kajo ihre Namen. Hören Sie beide Fassungen, dann stellt sich jedes Kind mit dem Satz aus der anderen Sprache vor: \"Jestem...\", \"I'm...\" oder \"Soy...\"."
+      - title: "Rufe und Geräusche"
+        clips: ["piasek", "wschod", "pyton"]
+        text: "Vergleichen Sie die Geräusche im heißen Sand (\"Au!\" und \"Ow!\"), beim Sonnenaufgang (\"platsch\" und \"splash\") und als die Riesenschlange vom Ast fällt (\"Plumps!\" und \"Splat!\"). In der Szene mit der Riesenschlange startet der Knopf \"Kurz vor PASST AUF!\" direkt vor Kajos Warnung, so können alle mitrufen."
+      - title: "Gleicher Witz, andere Pointe"
+        clips: ["zart"]
+        text: "Die Frage ist in jeder Sprache gleich, die Antwort nicht. Auf Polnisch und Englisch spielt der Elefant nicht Karten, weil er zu viel trompetet, auf Spanisch, weil er mit dem Rüssel schummelt. Auf Deutsch frisst er alle Blätter auf: Ein Blatt kann am Baum wachsen, aber auch eine Spielkarte sein. Auf Hindi ist es ähnlich: Der Elefant frisst alle Spielkarten auf, und das Wort für Karte bedeutet auch Blatt. Für ältere Kinder ein gutes Beispiel dafür, dass man Witze nicht Wort für Wort übersetzt. Der Witzbold heißt auf Deutsch und Spanisch Lalo, auf Polnisch und Hindi Tadzik und auf Englisch Teddy."
+    ideasOutro: "Ein Ausschnitt ist eine Einladung zur ganzen Geschichte. Zu Hause können Sie zuerst die ganze Folge in der Sprache hören, die Ihr Kind besser versteht, und danach in der anderen. Die Links stehen unten."
+    episodesHeading: "Ganze Folgen"
+    episodesText: "Die Ausschnitte stammen aus den ersten fünf Folgen. Jede Folge dauert 16 bis 22 Minuten."
+    episodesGerman: "Auf Deutsch gibt es die Folgen 1 bis 4 als Hörbücher, zum Beispiel bei Spotify und Thalia. Auf Polnisch, Englisch, Spanisch und Hindi sind sie kostenlos auf YouTube, Spotify und Apple Podcasts."
+    entryButton: "Kurze Ausschnitte hören und vergleichen"
+    entryContact: "Für den Unterricht und die Vorlesestunde gibt es kurze Ausschnitte aus den Geschichten in mehreren Sprachen."
+    entryFooter: "Ausschnitte in mehreren Sprachen"
 
 # Krótki adres /edu/ (wybór języka, jak strona startowa). Tytuł i opis po angielsku, jak na stronie startowej.
 shortAddress:
   title: "One story, several languages: short story clips | HolaOla Stories"
   description: "Short clips from the Kayo the Penguin stories in Polish, English, Spanish, Hindi and German. Choose the language of the page."
-  note: "Fragmenty bajek w kilku językach. Story clips in several languages. Fragmentos de cuentos en varios idiomas. कहानियों के छोटे अंश कई भाषाओं में।"
+  note: "Fragmenty bajek w kilku językach. Story clips in several languages. Fragmentos de cuentos en varios idiomas. कहानियों के छोटे अंश कई भाषाओं में। Ausschnitte aus Geschichten in mehreren Sprachen."

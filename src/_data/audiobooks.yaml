@@ -1,0 +1,59 @@
+# Niemieckie Folgen jako audiobooki (tolino media). Stan 2.12.2026, czat promocyjny.
+# To nie są odcinki podcastu: karta /de/ ma przyciski sklepów zamiast YouTube, odcinka Spotify i Apple Podcasts.
+# Numer = numer odcinka w episodes.yaml (ta sama kotwica #epN, te same wersje w innych językach).
+# Folge 5 "Kajo und der Affe Miko" dopisać, gdy będzie w sklepach (2.12: "In Prüfung" w tolino, okładki DE brak).
+# Źródła linków: de_config.json (hoerbuch), kontrola sklepów 12.10 i 24.11 (Notion), Thalia 29.10, Spotify 24.11.
+# duration: długość nagrania DE (mm:ss), tak jak w episodes.yaml.
+de:
+  - number: 1
+    title: "Kajo und der Wal Hugo"
+    summary: "Der Wal Hugo ist im ganzen Meer zu Hause. Eines Morgens schwimmt Kajo weiter hinaus als je zuvor und trifft ihn. Hugo zeigt dem kleinen Pinguin, wie groß die Welt hinter dem Horizont ist, und macht ihm Mut, sie zu entdecken."
+    duration: "21:41"
+    cover: "/img/covers/s01e01_de.webp"
+    isbn: "9783695621620"
+    stores:
+      - name: "Spotify"
+        url: "https://open.spotify.com/show/4HGPWK8VDeNdf6FO5P296a"
+      - name: "Thalia"
+        url: "https://www.thalia.de/shop/home/artikeldetails/A1081968810"
+      - name: "Apple Books"
+        url: "https://books.apple.com/de/audiobook/kajo-und-der-wal-hugo/id6819293908"
+      - name: "Google Play"
+        url: "https://play.google.com/store/audiobooks/details/Jakub_Lesniak_Kajo_und_der_Wal_Hugo_Kajo_der_Pingu?id=AQAAAECGvwX_kM"
+      - name: "Hugendubel"
+        url: "https://www.hugendubel.de/de/hoerbuch_download/jakub_lesniak-kajo_und_der_wal_hugo-54873500-produkt-details.html"
+      - name: "Kobo"
+        url: "https://www.kobo.com/de/de/audiobook/kajo-und-der-wal-hugo"
+  - number: 2
+    title: "Kajo und der Elefant Ed"
+    summary: "Im indischen Dschungel trifft Kajo den Elefanten Ed, der niemals vergisst. Kajo rettet ein Elefantenkind vor einer Riesenschlange und merkt, dass auf der Welt alles miteinander verbunden ist."
+    duration: "17:33"
+    cover: "/img/covers/s01e02_de.webp"
+    stores:
+      - name: "Spotify"
+        url: "https://open.spotify.com/show/57JJ4dFUn2NTESxGDpwLf1"
+      - name: "Thalia"
+        url: "https://www.thalia.de/shop/home/artikeldetails/A1082171726"
+    moreStores: true
+  - number: 3
+    title: "Kajo und die Giraffe Zuza"
+    summary: "In der afrikanischen Savanne trifft Kajo die Giraffe Zuza, die weiter sieht als alle anderen. Sie zeigt ihm, dass für jeden etwas anderes genau richtig ist."
+    duration: "18:13"
+    cover: "/img/covers/s01e03_de.webp"
+    stores:
+      - name: "Spotify"
+        url: "https://open.spotify.com/show/4SmKIZLhTklgXJikHhr2HT"
+      - name: "Thalia"
+        url: "https://www.thalia.de/shop/home/artikeldetails/A1082171727"
+    moreStores: true
+  - number: 4
+    title: "Kajo und der Koala Kiki"
+    summary: "In einem Eukalyptusbaum in Australien trifft Kajo auf Kiki. Sie hat es überhaupt nicht eilig. Als Kajo sich zu ihr setzt und wartet, entdeckt er Dinge, die ihm vorher nie aufgefallen sind."
+    duration: "19:48"
+    cover: "/img/covers/s01e04_de.webp"
+    stores:
+      - name: "Spotify"
+        url: "https://open.spotify.com/show/4hmGWr21fiDVSNJxMFaBMZ"
+      - name: "Thalia"
+        url: "https://www.thalia.de/shop/home/artikeldetails/A1082171729"
+    moreStores: true
