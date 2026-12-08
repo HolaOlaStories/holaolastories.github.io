@@ -13,6 +13,8 @@ eyebrow: "Bajki do słuchania"
 heroName: "Kajo"
 series: "Pingwinek Kajo"
 slogan: "Mały pingwinek. Wielki świat."
+# Zdanie pod hasłem (fraza rodzica na początku). {count} = shows.pl.count.
+summary: "Bajki do słuchania dla dzieci po polsku, angielsku, hiszpańsku, niemiecku i w hindi. Wszystkich {count} polskich odcinków posłuchasz na YouTube, Spotify i w Apple Podcasts."
 lead: "Kajo to mały pingwinek z lodowej wyspy na krańcu świata. Podróżuje z wielorybem Hugo, poznaje nowe zwierzęta i od każdego czegoś się uczy. Każdy odcinek kończy się ciekawostkami o nowym przyjacielu i o zwierzętach, które mieszkają obok niego."
 listen: "Posłuchaj"
 seriesOn: "Cała seria"

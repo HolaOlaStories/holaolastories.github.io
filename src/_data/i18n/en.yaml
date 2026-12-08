@@ -13,6 +13,8 @@ eyebrow: "Audio stories for kids"
 heroName: "Kayo"
 series: "Kayo the Penguin"
 slogan: "Little penguin. Big world."
+# Zdanie pod hasłem (fraza rodzica na początku). {count} = shows.en.count.
+summary: "Calm audio stories for kids with real animal facts, in English, Polish, Spanish, German and Hindi. All {count} English episodes are free on YouTube, Spotify and Apple Podcasts."
 lead: "Kayo is a little penguin from an icy island at the bottom of the world. On his travels with Hugo the whale, he meets animals and learns something from each of them. Every episode ends with fun facts about Kayo's new friend and the animals that live nearby."
 listen: "Listen"
 seriesOn: "The whole series"

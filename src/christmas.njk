@@ -54,6 +54,7 @@ eleventyExcludeFromCollections: true
     <div class="wrap">
       <p class="eyebrow">{{ xp.eyebrow }}</p>
       <h1 class="xmas__h">{{ xp.heading }}</h1>
+      <p class="summary summary--xmas">{{ xp.summary | replace("{count}", show.count) }}</p>
       <div class="xmas__list" id="odcinki">
         {% for ep in christmas.episodes %}{% if ep[lang] %}
         {{ special(ep, lang, t, xp, i18n, shows, site, root, christmas.pages) }}

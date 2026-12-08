@@ -1,21 +1,27 @@
 # Kanały i pokazy serii w każdym języku (odczytane z platform 31.10.2026).
+# count: liczba regularnych odcinków w pokazie (bez świątecznego), stoi w zdaniu pod H1 na /xx/ i na stronie świątecznej.
+# Podnieść przy każdym nowym odcinku w danym języku. Polskie zdanie ("Wszystkich N polskich odcinków") pasuje do 5-21.
 pl:
   youtube: "@HolaOlaBajki"
   spotify: "0345WR5Ead3JkQSlW7ervu"
   apple: "6804694086"
+  count: 10            # 8.12.2026, API Apple
 en:
   youtube: "@HolaOlaTales"
   spotify: "0345WWA7tU8TLTBmVvwVVl"
   apple: "6804473819"
+  count: 5            # 8.12.2026, API Apple
 es:
   youtube: "@HolaOlaCuentos"
   spotify: "0345WEcuAnW8hCoajvBl4x"
   apple: "6804473861"
+  count: 5            # 8.12.2026, API Apple
 hi:
   youtube: "@HolaOlaKahaniyan"
   spotify: "0346kLeDeH6mOK2aOaXWUp"
   apple: "6804474732"
+  count: 5            # 8.12.2026, API Apple
 de:
   youtube: "@HolaOlaGeschichten"
   spotify: "7A2fwNaMjwOQLUHUYx3xCL"
-  apple: ""     # 6842148931 wpisać dopiero, gdy pokaz w Apple Podcasts Connect będzie opublikowany (2.12: Draft)
+  apple: "6842148931"   # opublikowany 3.12.2026

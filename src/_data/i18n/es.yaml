@@ -13,6 +13,8 @@ eyebrow: "Cuentos para escuchar"
 heroName: "Kaio"
 series: "Kaio el Pingüino"
 slogan: "Pequeño pingüino. Gran mundo."
+# Zdanie pod hasłem (fraza rodzica na początku). {count} = shows.es.count.
+summary: "Cuentos en audio tranquilos para niños, en español, inglés, polaco, alemán e hindi. Escucha gratis los {count} episodios en español en YouTube, Spotify y Apple Podcasts."
 lead: "Kaio es un pingüinito de una isla helada en un rincón lejano del mundo. En sus viajes con la ballena Hugo conoce a otros animales y aprende algo de cada uno. Cada episodio termina con datos curiosos sobre su nuevo amigo y sobre los animales que viven a su alrededor."
 listen: "Escuchar"
 seriesOn: "Toda la serie"

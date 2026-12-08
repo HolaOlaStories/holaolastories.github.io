@@ -68,6 +68,7 @@ eleventyExcludeFromCollections: true
         <p class="eyebrow">{{ t.eyebrow }}</p>
         <h1 class="wordmark">{{ t.series }}</h1>
         <p class="slogan">{{ t.slogan }}</p>
+        <p class="summary">{{ t.summary | replace("{count}", show.count) }}</p>
         <p class="lead">{{ t.lead }}</p>
         <div class="hero__actions">
           {#- W sezonie (pasek świąteczny) główny przycisk tam, gdzie jest darmowy odcinek, jeśli język ma napis listenSeason (de). Po bannerUntil wraca do #ep1 przy najbliższym wgraniu. -#}

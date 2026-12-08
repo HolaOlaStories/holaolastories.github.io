@@ -32,6 +32,8 @@ pages:
     metaDescription: "Świąteczna bajka do słuchania dla dzieci. Burza śnieżna, renifer Radek i zaginiony Mikołaj. Około 15 minut, czyta Ola Stalmach."
     eyebrow: "Na Mikołajki i święta"
     heading: "Bajka świąteczna z Pingwinkiem Kajo"
+    # zdanie pod H1; {count} = shows.pl.count
+    summary: "Świąteczna bajka do słuchania dla dzieci, około 15 minut, za darmo na YouTube, Spotify i w Apple Podcasts, także po angielsku i niemiecku. Poza nią seria ma {count} polskich odcinków."
     pill: "Na święta"
     firstTimeQ: "Pierwszy raz u Kaja?"
     firstTimeLink: "Zacznij od odcinka 1 →"
@@ -56,6 +58,8 @@ pages:
     metaDescription: "A Christmas audio story for kids. A snowstorm, Radek the reindeer and a missing Santa. About 14 minutes. The same story is also in Polish."
     eyebrow: "For Christmas"
     heading: "A Christmas story with Kayo the Penguin"
+    # zdanie pod H1; {count} = shows.en.count
+    summary: "A Christmas audio story for kids, about 14 minutes long and free on YouTube, Spotify and Apple Podcasts, also in Polish and German. Kayo has {count} more episodes in English."
     pill: "Christmas"
     firstTimeQ: "New to Kayo?"
     firstTimeLink: "Start with Episode 1 →"
@@ -82,6 +86,8 @@ pages:
     metaDescription: "Eine Weihnachtsgeschichte zum Hören: ein Schneesturm, das Rentier Radek und ein vermisster Weihnachtsmann. 15 Minuten, kostenlos auf YouTube und Spotify."
     eyebrow: "Zu Weihnachten"
     heading: "Eine Weihnachtsgeschichte mit Kajo dem Pinguin"
+    # zdanie pod H1; "vier Hörbüchern" wpisane
+    summary: "Weihnachtsgeschichte für Kinder zum Hören mit Kajo. Das Extra zu den vier Hörbüchern dauert rund 15 Minuten. Gratis auf YouTube, Spotify und Apple Podcasts. Auch auf Polnisch und Englisch."
     pill: "Weihnachten"
     firstTimeQ: "Neu bei Kajo?"
     firstTimeLink: "Folge 1 als Hörbuch →"
@@ -122,7 +128,7 @@ episodes:
       duration: "14:40"
       youtube: "PAVjD27BoAA"
       spotify: "3k22ZJigpyTkBJZkOnrdZ5"
-      apple: ""            # numer odcinka Apple dopisać, gdy Jakub opublikuje pokaz DE w Apple Podcasts Connect
+      apple: "1000805322419"
       published: "2026-12-02"
       cover: "/img/covers/swieta26_de.webp"
       credits: "Geschrieben von Jakub Leśniak. Erzählt mit dem lizenzierten Stimmmodell von Ola Stalmach."
