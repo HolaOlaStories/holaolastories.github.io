@@ -98,7 +98,7 @@ pages:
       - "Der Schlitten des Weihnachtsmanns steckt im Schnee fest. Die Pinguine spannen sich selbst davor und halten die Seile in den Schnäbeln, bis alle übereinander purzeln wie Dominosteine. Dann hat Kajo eine bessere Idee. Auf dem Weg begegnen Kajo und Radek Robben und einem Albatros."
       - "Die Geschichte dauert etwa 15 Minuten. Sie passt zum Nikolausmorgen, zur Autofahrt zu den Großeltern und zu einem ruhigen Abend im Dezember."
 
-  # Teksty HI: claude/HANDOFF_Strona_WWW_Swieta_HI_2026-12-08.md (czat promocyjny). Zdania pod H1 (summary) jeszcze nie ma: akapit się nie pokazuje.
+  # Teksty HI: claude/HANDOFF_Strona_WWW_Swieta_HI_2026-12-08.md (czat promocyjny). Zdanie pod H1: HANDOFF_Strona_WWW_Zdania_H1, sekcja 6 (9.12).
   hi:
     slug: "christmas"
     aliases: []
@@ -115,6 +115,8 @@ pages:
     metaDescription: "बच्चों के लिए क्रिसमस की ऑडियो कहानी: बर्फ़ीला तूफ़ान, रेनडियर रादेक और लापता सांता। लगभग 16 मिनट, YouTube और Spotify पर मुफ़्त।"
     eyebrow: "क्रिसमस के लिए"
     heading: "कायो पेंगुइन के साथ क्रिसमस की कहानी"
+    # zdanie pod H1; {count} = shows.hi.count
+    summary: "बच्चों के लिए क्रिसमस की ऑडियो कहानी हिंदी में लगभग 16 मिनट की है। YouTube, Spotify और Apple Podcasts पर मुफ़्त सुनिए। यह अंग्रेज़ी, पोलिश और जर्मन में भी है। हिंदी में कायो के {count} और एपिसोड हैं।"
     pill: "क्रिसमस"
     firstTimeQ: "पहली बार यहाँ?"
     firstTimeLink: "एपिसोड 1 से शुरू करें →"
