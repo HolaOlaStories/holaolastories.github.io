@@ -1,0 +1,957 @@
+# Pełne teksty odcinków 1-5 po polsku i w hindi, do stron odcinków.
+# Czat widoczności, 9.12.2026. HANDOFF: claude/HANDOFF_Strona_WWW_Pelne_Teksty_PL_HI_2026-12-09.md
+# Źródło: ostateczne skrypty (PL: RecordedScripts w Google Docs, z których czytała Ola; HI: HINDI_version),
+# te same co napisy YouTube w Scripts\YT_Napisy. Bez napisów końcowych, uwag dla lektorki i znaczników dźwięku.
+# Cudzysłowy proste, bez długich myślników. texts.<lang>.<n> = lista akapitów, każdy do osobnego <p>.
+# labels.hi do sprawdzenia przez Codexa przed wgraniem; teksty HI to skrypty nagrań, bez zmian.
+labels:
+  pl:
+    heading: Cała bajka do czytania
+    note: Tekst odcinka, taki jak w nagraniu.
+    toggle: Pokaż cały tekst
+  hi:
+    heading: पूरी कहानी पढ़िए
+    note: एपिसोड का पूरा पाठ, जैसा रिकॉर्डिंग में है।
+    toggle: पूरा पाठ दिखाएँ
+texts:
+  pl:
+    1:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, pierwsza przygoda.
+    - To jest Kajo. Kajo to mały pingwinek. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy. A Kajo jest szczęśliwy bardzo często.
+    - Kajo mieszka na lodowej wyspie. Daleko, daleko na południu świata. Tak daleko, że nie ma tam żadnych ludzi. Są tylko pingwiny, śnieg, lód i morze.
+    - Wyspa Kaja jest biała i błyszcząca. Kiedy świeci na nią słońce, lśni jak diament. Dookoła jest morze. Wielkie, niebieskie morze. I niebo. Wielkie, niebieskie niebo. Czasem trudno powiedzieć, gdzie kończy się morze, a gdzie zaczyna niebo.
+    - Kajo mieszka tam z mamą, tatą, babcią Różą i dziadkiem Stefanem. I z mnóstwem, mnóstwem innych pingwinów. Na wyspie jest ich tak dużo, że kiedy stoją razem, z daleka wygląda to jak wielki czarno-biały dywan.
+    - Codziennie rano, kiedy słońce wychodzi zza morza, wszystkie pingwiny stają na brzegu. Stoją w rzędzie, prosto jak żołnierzyki, i patrzą na wschód słońca. Niebo robi się najpierw różowe. Potem pomarańczowe. Potem złote. A kiedy pierwszy promień słońca dotyka wody, plusk! plusk! plusk! wszystkie pingwiny skaczą do morza, żeby złapać śniadanie.
+    - To jest ulubiony moment dnia Kaja.
+    - Kajo lubi ryby. Najbardziej lubi te srebrne, małe, szybkie. Trzeba za nimi gonić pod wodą, w lewo, w prawo, w lewo, w prawo, zanim się je złapie. Tata Kaja potrafi złapać pięć ryb naraz. Babcia Róża mówi, że to przechwałki. Kajo potrafi złapać jedną. Ale za to najsmaczniejszą.
+    - Po śniadaniu pingwiny wracają na brzeg. Suszą piórka. Rozmawiają. Drzemią. Tata opowiada żarty, z których śmieje się tylko tata. Mama rozmawia z ciocią Heleną o pogodzie. Dziadek Stefan siedzi na swojej ulubionej skale i mówi, że kiedyś to morze było zimniejsze.
+    - A Kajo?
+    - Kajo nie drzemie. Kajo nie słucha żartów taty. Kajo stoi na brzegu i patrzy.
+    - Kajo patrzy dalej niż inni.
+    - Daleko, za falami, jest linia. Taka cienka, prosta linia, gdzie morze spotyka niebo. Mama mówi, że to horyzont.
+    - Mamo, co jest za horyzontem? pyta Kajo. Morze, mówi mama. A za morzem? Więcej morza, mówi mama i poprawia piórka. A za tym morzem? Kajo, jedz rybę. Stygnie.
+    - Ryby nie stygną, bo są zimne. Ale Kajo nic nie mówi. Tylko patrzy na horyzont.
+    - Bo Kajo myśli, że tam jest coś więcej. Coś, czego jeszcze nikt na wyspie nie widział.
+    - Pewnego ranka Kajo obudził się wcześniej niż wszyscy. Nawet wcześniej niż dziadek Stefan. A dziadek Stefan wstaje bardzo wcześnie.
+    - Słońce jeszcze spało za horyzontem. Niebo było ciemnofioletowe z jednej strony i bladoniebieskie z drugiej. Było cicho. Tak cicho, że Kajo słyszał, jak morze oddycha. Bo morze oddycha. Fale wchodzą na brzeg, wdech. Fale wracają, wydech.
+    - Kajo popatrzył na śpiące pingwiny. Na mamę. Na tatę. Na babcię Różę, która chrapała cieniutko.
+    - Potem popatrzył na horyzont.
+    - Dzisiaj popłynę dalej niż kiedykolwiek, pomyślał.
+    - I cicho, na czubkach płetw, podszedł do brzegu.
+    - Woda była zimna. Ale pingwinom to nie przeszkadza. Pingwiny lubią zimną wodę. Kajo wsunął się do morza bez dźwięku. I popłynął.
+    - Płynął i płynął. Machał swoimi małymi skrzydełkami tak szybko, jak umiał. Mijał znajome miejsca. Dużą skałę, na której śpią foki. Lodową górę, która wygląda jak nos. Potem popłynął dalej. Tam, gdzie jeszcze nigdy nie był.
+    - Wyspa robiła się coraz mniejsza za nim. Najpierw nie widział już pingwinów. Potem nie widział skał. Potem wyspa była jak biała kropka. A potem... zniknęła.
+    - Kajo zatrzymał się. Rozejrzał się. Dookoła było morze. Tylko morze. Żadnej wyspy. Żadnej skały. Żadnego pingwina. Tylko Kajo, morze i niebo.
+    - Było cicho. Bardzo cicho. Kajo poczuł się trochę mały. Właściwie to poczuł się bardzo mały.
+    - Może powinienem wrócić, pomyślał. Ale gdzie jest "wrócić"? Wszystko wyglądało tak samo.
+    - Serce Kaja zabiło szybciej.
+    - I wtedy, usłyszał coś.
+    - Taki niski, głęboki dźwięk. Jak gdyby morze zagrało na największym bębnie świata. BUUUUUMMM. Woda zadrżała.
+    - Kajo zadrżał też. Ale nie ze strachu. Z ciekawości.
+    - I wtedy zobaczył coś ogromnego.
+    - Prosto przed nim, z głębiny, powoli wyłaniał się cień. Najpierw był jak ciemna plama pod wodą. Potem rósł. I rósł. I rósł.
+    - To było wielkie. Większe niż lodowa góra. Większe niż cała ulubiona skała dziadka Stefana. Większe niż cokolwiek, co Kajo widział w życiu.
+    - Było ciemnoszare i gładkie. I poruszało się powoli, jakby miało cały czas świata.
+    - To był wieloryb.
+    - Cześć! zawołał Kajo. Jestem Kajo!
+    - Wieloryb nie odpowiedział. Płynął dalej, powoli i spokojnie, jakby Kaja w ogóle nie było.
+    - Halo! Jestem tu! Na dole! krzyknął Kajo głośniej.
+    - Wieloryb nawet nie spojrzał. Może nie słyszał. A może miał ważniejsze sprawy.
+    - Kajo spróbował płynąć obok niego. Ale wieloryb był taki ogromny, a Kajo taki malutki. Obok płetwy wieloryba Kajo wyglądał jak mrówka obok autobusu. Tylko że Kajo nie wiedział, co to autobus. Ale gdyby wiedział, pomyślałby dokładnie to.
+    - Wieloryb zrobił jeden, leniwy ruch ogonem, i Kajo zakręciło jak liść na wietrze. Raz, dwa, trzy obroty.
+    - Ooo-ooo-ooo! powiedział Kajo, kręcąc się w kółko w wodzie.
+    - Kiedy przestał się kręcić, wieloryb był już dalej.
+    - Ale Kajo się nie poddał. Bo Kajo był bardzo ciekawy. A ciekawskich pingwinków nie da się tak łatwo zniechęcić.
+    - Popłynął za wielorybem. Machał skrzydełkami ile sił. Wieloryb płynął powoli, ale powoli dla wieloryba to szybko dla pingwinka.
+    - I wtedy wieloryb zaczął się wynurzać. Jego ogromny grzbiet wyłaniał się z wody jak wyspa. A na samej górze, dziura. Taka okrągła, duża dziura.
+    - Kajo nie wiedział, co to jest.
+    - Podpłynął bliżej. Pochylił główkę. Zajrzał do dziury.
+    - I wtedy
+    - PFFFFFFUUUUUUUUUUU!
+    - Wieloryb wypuścił powietrze. Ogromny słup wody i pary wystrzelił w niebo.
+    - I Kajo razem z nim!
+    - ŁOOOOOOOO! krzyczał Kajo, lecąc wysoko, wysoko w górę na słupie wody.
+    - Leciał wyżej niż foki, wyżej niż lodowe góry, wyżej niż mewy! Przez chwilę widział wszystko, morze jak wielką, niebieską mapę. Gdzieś daleko, białą kropkę swojej wyspy.
+    - A potem, zaczął spadać.
+    - PLUSK!
+    - Wpadł do wody jak mała czarno-biała bomba. Zanurzył się głęboko. Potem wypłynął na powierzchnię, dysząc i mrugając.
+    - I zobaczył oko.
+    - Jedno wielkie, ciemne, mądre oko. Wieloryb patrzył prosto na niego. Z bardzo bliska.
+    - 'Było w tym oku coś ciepłego. Coś, co mówiło: widzę cię.'
+    - Ty jesteś bardzo mały, powiedział wieloryb niskim, głębokim głosem. Takim głosem, który czujesz w brzuchu, zanim usłyszysz go uszami.
+    - A ty jesteś bardzo duży, powiedział Kajo.
+    - To prawda, powiedział wieloryb. Jestem Hugo.
+    - A ja jestem Kajo! powiedział Kajo. I zamachał skrzydełkami, bo tak robił, kiedy się cieszył. Mieszkam tam, na wyspie. Tej białej. A ty? Gdzie mieszkasz?
+    - Hugo milczał przez chwilę. Wieloryby nie spieszą się z odpowiedziami.
+    - Ja mieszkam wszędzie, powiedział w końcu Hugo. Morze jest moim domem. Całe morze.
+    - Kajo pomyślał, że to jest najwspanialsza rzecz, jaką kiedykolwiek słyszał.
+    - Wszędzie? szepnął Kajo. Widziałeś wszystko?
+    - Widziałem dużo, powiedział Hugo. Ciepłe morza, gdzie woda jest jak zielona herbata. I zimne morza, gdzie pod wodą wiszą kryształowe sople. Widziałem rafy koralowe, które wyglądają jak podwodne ogrody, różowe, fioletowe, żółte. Widziałem ciemne głębiny, gdzie żyją ryby ze światełkami na głowie. Widziałem wyspy z palmami i wyspy z pingwinami.
+    - Wyspy z palmami? Kajo nie wiedział, co to palmy. Ale brzmiało wspaniale. Co to są palmy?
+    - Takie wysokie drzewa, powiedział Hugo. Rosną na ciepłych wyspach. Mają brązowy, długi pień i na samej górze wielkie, zielone liście. Jak parasolki.
+    - Parasolki na drzewach?
+    - I na tych wyspach, ciągnął Hugo, jest piasek. Taki drobny, miękki piasek. Nie lód i śnieg. Piasek. I jest ciepło. Tak ciepło, że nie trzeba się tulić do innych pingwinów, żeby nie zmarznąć.
+    - Nie trzeba się tulić? Kajo aż otworzył dziób ze zdumienia. Na wyspie Kaja tulenie się to była sprawa życia i śmierci.
+    - Hugo uśmiechnął się. Wieloryby uśmiechają się powoli i szeroko. Kiedy wieloryb się uśmiecha, to jest jak wschód słońca na jego twarzy.
+    - Chodź, powiedział Hugo. Pokażę ci coś.
+    - I Hugo zabrał Kaja na mały rejs.
+    - Płynęli razem przez morze. Hugo płynął powoli, żeby Kajo nadążał. Czasem Kajo stawał na grzbiecie Hugoa i jechał jak na statku. Hugo nie miał nic przeciwko. Właściwie to było miłe. Dawno nikt na nim nie stał.
+    - Hugo pokazał Kajowi lodową górę, która miała kształt zamku. Z wieżami i bramą. I nawet czymś, co wyglądało jak flaga, ale to był tylko sopel.
+    - Widzisz ten zamek? powiedział Hugo. Za sto lat go tu nie będzie. Lód się zmienia. Nic nie zostaje takie samo.
+    - Potem Hugo zanurkował lekko i zawołał Kaja pod wodę.
+    - Patrz, powiedział.
+    - I Kajo zobaczył rybki, które świeciły. Naprawdę świeciły! Niebieskim i zielonym światłem. Pływały w ciemnej wodzie jak żywe gwiazdki.
+    - Dlaczego świecą? zapytał Kajo, bo musiał natychmiast wiedzieć.
+    - Bo w głębinach jest ciemno, powiedział Hugo. Więc noszą własne światło ze sobą. Sprytne, prawda?
+    - Kajo pomyślał, że to najsprytniejsza rzecz na świecie.
+    - Potem Hugo zabrał go na samą granicę. Na miejsce, gdzie morze zmieniało kolor. Z jednej strony było ciemnoniebieskie. Zimne. Znajome. Z drugiej, zielone. I nawet powietrze było inne. Cieplejsze.
+    - Dlaczego zmienia kolor? zapytał Kajo.
+    - Bo tam jest cieplej, powiedział Hugo. Tam zaczyna się inny świat. Tam żyją inne zwierzęta. Inne ryby. Inne ptaki. Tam jest wszystko, o czym jeszcze nie wiesz.
+    - Kajo stał na grzbiecie Hugoa i patrzył na zielone morze. Czuł na twarzy cieplejszy wiatr. Chciał popłynąć dalej. Bardzo, bardzo chciał.
+    - 'Ale wtedy pomyślał o mamie. Która pewnie stoi na brzegu i wypatruje. I o tacie. Który pewnie udaje, że się nie martwi, ale się martwi. I o babci Róży, która na pewno powiedziałaby: a nie mówiłam, ten mały zawsze miał za dużo pomysłów. I o śniadaniu. Bo pingwinki, nawet te ciekawskie, potrzebują jeść.'
+    - Muszę wracać, powiedział Kajo cicho.
+    - Wiem, powiedział Hugo.
+    - Przez chwilę milczeli. Morze szumiało spokojnie.
+    - Hugo? Tak? Wrócisz tu kiedyś? Ja pływam wszędzie, powiedział Hugo. Ale zawsze wracam. Morze jest okrągłe. Wszystko wraca. Ja też wrócę, powiedział Kajo. I kiedyś popłynę na drugą stronę. Tam, gdzie jest zielone morze.
+    - Hugo popatrzył na Kaja długo. Swoim wielkim, mądrym okiem.
+    - Wierzę ci, mały pingwinku, powiedział.
+    - To do zobaczenia, duży wielorybie! powiedział Kajo.
+    - Do zobaczenia, Kajo, powiedział Hugo.
+    - I Kajo zeskoczył z grzbietu Hugoa do morza.
+    - I Kajo popłynął z powrotem.
+    - Teraz wiedział, w którą stronę płynąć. Hugo pokazał mu, jak rozpoznać kierunek po słońcu. Słońce wstaje z jednej strony, zachodzi z drugiej. Prosto jak droga do domu.
+    - Płynął i płynął. Machał skrzydełkami.
+    - I nagle, zobaczył białą kropkę na morzu. Kropka rosła. I rosła. To była jego wyspa! Biała i błyszcząca. I pingwiny stojące na brzegu.
+    - A na samym końcu stała mama.
+    - Kajo! zawołała mama. Gdzie byłeś?! Martwiłam się! Tata stał obok i robił taką minę, jakby chciał powiedzieć coś surowego, ale nie mógł, bo był zbyt szczęśliwy, że Kajo wrócił. Płynąłem daleko, mamo, powiedział Kajo. I spotkałem wieloryba. Ma na imię Hugo. I mieszka wszędzie!
+    - Mama popatrzyła na Kaja. Wszędzie? powiedziała. Wszędzie, powiedział Kajo. Pokazał mi zamek z lodu. I rybki, które świecą. I miejsce, gdzie morze zmienia kolor!
+    - Tata podrapał się po głowie. Morze zmienia kolor? powiedział. Tak! Bo tam jest cieplej. I rosną tam parasolki na drzewach!
+    - Babcia Róża popatrzyła na dziadka Stefana. Dziadek Stefan popatrzył na babcię Różę. Ten mały ma za dużo wyobraźni, powiedziała babcia. Albo za mało lęku, powiedział dziadek. Ale uśmiechnął się.
+    - Mama przytuliła Kaja. Ale na razie mieszkasz tutaj, powiedziała. I dobrze, bo śniadanie czeka. Mogę zjeść podwójną porcję? zapytał Kajo. Pływanie do wieloryba to ciężka praca. Możesz zjeść nawet potrójną, powiedziała mama. Ale potem nigdzie nie płyniesz.
+    - Kajo zjadł tego dnia więcej ryb niż kiedykolwiek. Potem leżał na ciepłej skale i patrzył na chmury. Jedna chmura wyglądała jak wieloryb.
+    - Wieczorem, kiedy inne pingwiny już spały, Kajo stał na brzegu. Morze było ciemne i spokojne. Gwiazdy odbijały się w wodzie. Gdzieś tam, daleko, płynął Hugo. Może właśnie mijał rafę koralową. Może patrzył na wyspę z palmami.
+    - Kajo uśmiechnął się.
+    - Nie wiedział jeszcze, kiedy popłynie dalej. Ale wiedział, że popłynie. Bo tam, za horyzontem, jest cały świat. I czeka na niego.
+    - Kajo był szczęśliwy. Miał nowego przyjaciela. I miał cały świat do odkrycia.
+    - A teraz, zanim pójdziesz spać, Kajo chciałby ci opowiedzieć kilka ciekawostek o swoim nowym przyjacielu Hugou.
+    - Czy wiesz, że wieloryby to największe zwierzęta na całej Ziemi? Płetwal błękitny, taki jak Hugo, może mieć trzydzieści metrów długości. Tyle, co trzy autobusy ustawione jeden za drugim! A waży tyle, co dwadzieścia pięć słoni!
+    - Czy wiesz, że wieloryby oddychają powietrzem, tak jak ty? Dlatego muszą wypływać na powierzchnię. I kiedy wypuszczają powietrze przez dziurę na grzbiecie, tę samą, przez którą Kajo poleciał w górę, robi się taki wielki słup pary i wody, który widać z daleka!
+    - Czy wiesz, że wieloryby śpiewają? Naprawdę! Wieloryby wydają dźwięki, które są jak piosenki. I te piosenki słychać pod wodą na setki kilometrów. Kiedy Hugo mówił do Kaja takim głębokim głosem, to tak właśnie brzmi wieloryb.
+    - A czy wiesz, że wieloryby mają najlepszych przyjaciół? Płynie sobie wieloryb przez morze i spotyka innego wieloryba, i pływają razem, bo się lubią. Zupełnie jak Kajo i Hugo.
+    - I jeszcze jedno. Czy wiesz, że wieloryby żyją bardzo, bardzo długo? Niektóre nawet dwieście lat! Więc Hugo mógłby pamiętać czasy, kiedy prababcia twojej prababci była mała. To jest naprawdę stary wieloryb!
+    - To był pierwszy odcinek przygód Pingwinka Kaja.
+    - Kajo spotkał wieloryba Hugoa i zobaczył, że za horyzontem jest cały wielki świat. Ale to dopiero początek.
+    - W następnym odcinku Kajo pozna kogoś wyjątkowego. Kogoś bardzo, bardzo dużego. Z nogami jak kolumny i nosem tak długim, że sięga ziemi. Kogoś, kto nigdy, przenigdy nie zapomina. Ale o tym następnym razem.
+    - Dobranoc, mały odkrywco.
+    2:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, przygoda w dżungli.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy znajdującej się daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma przyjaciela. Wieloryba Hugo. Hugo mieszka wszędzie, bo morze jest jego domem. I to właśnie Hugo zabrał Kaja w podróż.
+    - Płynęli przez zielone morze. Hugo płynął powoli, a Kajo stał na jego grzbiecie jak kapitan na statku.
+    - Tam, powiedział Hugo i skinął wielkim łbem w stronę lądu.
+    - Kajo zobaczył plażę. Ale to nie była plaża jak na jego wyspie. Nie było lodu. Nie było śniegu. Był piasek. Złoty, miękki piasek. I drzewa z brązowym pniem i wielkimi zielonymi liśćmi na samej górze.
+    - To są te parasolki na drzewach? zapytał Kajo.
+    - Palmy, powiedział Hugo.
+    - Idź, powiedział Hugo. Ja poczekam. Jestem za duży na plażę.
+    - A co tam jest? Kajo patrzył na ścianę drzew za palmami.
+    - Nie wiem, powiedział Hugo. Nigdy tam nie byłem. Jestem wielorybem. My nie chodzimy po lądzie.
+    - I Hugo uśmiechnął się tym swoim wielkim, powolnym uśmiechem.
+    - Ale ty możesz, dodał.
+    - Kajo zeskoczył z grzbietu Huga i wylądował na piasku.
+    - I natychmiast poczuł coś dziwnego.
+    - Piasek był ciepły! Pod stopami! Na wyspie Kaja wszystko było zimne. A tu piasek był ciepły jak przytulenie.
+    - Kajo stanął na jednej nóżce. Potem na drugiej. Potem znowu na pierwszej. Nie mógł się zdecydować, która nóżka ma mieć ciepło.
+    - To było bardzo trudne pytanie. I Kajo nigdy na nie nie odpowiedział, bo nagle zobaczył coś za palmami. Coś zielonego. Gęstego. Ciemnego.
+    - Dżunglę.
+    - Z bliska dżungla wyglądała jak zielona ściana. Liście, gałęzie, pnącza, kwiaty, wszystko splątane i gęste. I pełne dźwięków.
+    - Na wyspie Kaja było cicho. Szum morza i krzyk mew, to wszystko. A tutaj? Ptaki ćwierkały, coś szeleściło w liściach, coś brzęczało przy uchu Kaja. I zapachy. Tysiąc zapachów naraz. Kajo stał na granicy dżungli i wąchał. Na wyspie pachniało rybami a tutaj pachniało wszystkim.
+    - I wtedy zobaczył ścieżkę. Wąziutką ścieżkę.
+    - Ścieżka jest wąska, pomyślał Kajo. Skoro jest taka wąska, to żadne duże zwierzę nie mogłoby się na niej zmieścić. A skoro żadne duże się nie zmieści, to jest bezpiecznie.
+    - To było bardzo logiczne rozumowanie. I bardzo, bardzo błędne. Ale Kajo tego jeszcze nie wiedział.
+    - Wszedł na ścieżkę. Szedł coraz głębiej. Ścieżka kręciła się to w lewo, to w prawo. Nad głową wisiał baldachim z liści. Po obu stronach rosły paprocie wielkości Kaja. To było jak spacer w zaczarowanym ogrodzie.
+    - I wtedy ptaki umilkły. Wszystkie naraz. Zrobiło się cicho. Cicho jak przed burzą.
+    - TRZASK.
+    - Gdzieś daleko złamała się gałąź. Potem kolejna.
+    - TRZASK. TRZASK. TRZASK.
+    - Ziemia zaczęła drżeć. Drzewa kołysały się. Coś szło. Coś ogromnego. I szło prosto na Kaja.
+    - Kajo przełknął ślinę. Ta ścieżka miała być za wąska na duże zwierzęta, pomyślał.
+    - I wtedy zobaczył je. Najpierw dwie ogromne, szare kolumny. Dopiero po chwili zrozumiał, że to nogi.
+    - Przed nim stał słoń. Nie, SŁOŃ. Tak wielki, że Kajo musiał odchylić głowę do samego tyłu, żeby zobaczyć jego uszy. A uszy były ogromne. Jak dwa wielkie koce.
+    - A za nim, kolejne słonie. Całe stado. Duże i małe. Jeden słonik był tak mały, że szedł przy mamie i trzymał ją trąbą za ogon.
+    - Ścieżka, która miała być za wąska na duże zwierzęta, była idealna na stado słoni. Słonie po prostu szły, a dżungla usuwała im się z drogi.
+    - Kajo stał na środku ścieżki. Mały, czarno-biały pingwinek przed ogromnym, szarym słoniem. Jak kamyczek przed górą.
+    - Wielki słoń podniósł trąbę i powąchał powietrze. Potem pochylił łeb i popatrzył na Kaja.
+    - I wtedy Kajo zobaczył coś kątem oka. Tuż nad ścieżką. Coś ogromnego, zwiniętego. Na początku wyglądało jak gałąź. Ale gałęzie się nie ruszają.
+    - To był pyton. Wielki, gruby, zielono-brązowy pyton. Zwinięty jak lina. I czekał.
+    - Kajo patrzył to na pytona, to na słonie. Pyton patrzył na słonie. Słonie nie widziały pytona.
+    - I Kajo zrozumiał. Pyton czekał na małego słonika.
+    - Kajo nie myślał. Kajo zrobił to, co czuł.
+    - UWAGA! wrzasnął najgłośniej, jak umiał. NA DRZEWIE! PATRZCIE NA DRZEWO!
+    - I zamachał skrzydełkami jak szalony.
+    - Wielki słoń spojrzał w górę. Zobaczył pytona. Podniósł trąbę wysoko w niebo, i zatrąbił. To był najgłośniejszy dźwięk, jaki Kajo słyszał w życiu. A potem zatrąbiły inne słonie. Wszystkie naraz. Dżungla zadrżała. Liście pospadały z drzew.
+    - A pyton? Spadł z gałęzi jak mokry sznurek. Plask! Zobaczył siedem wściekłych słoni, i zniknął w gęstwinie w jedną sekundę. Nigdy w życiu żaden pyton nie uciekał tak szybko.
+    - Wielki słoń odwrócił się do Kaja. Powoli. Delikatnie. Pochylił wielki łeb. Jego oko, ciemne, ciepłe, mądre, było na wysokości Kaja.
+    - Ty, powiedział głębokim głosem, właśnie uratowałeś mojego wnuka.
+    - Ja... ja tylko krzyknąłem, powiedział Kajo.
+    - A twój krzyk uratował mu życie. Jestem Edward. Ale mów mi Ed.
+    - Ed wyciągnął trąbę i delikatnie dotknął nią Kaja na głowie. Jakby go głaskał.
+    - A ty? zapytał Ed. Nigdy nie widziałem czegoś takiego jak ty. Jesteś czarno-biały. I mały. I masz dziwne skrzydełka.
+    - Jestem Kajo. Jestem pingwinkiem. Mieszkam na lodowej wyspie, daleko stąd.
+    - Jak się tu dostałeś?
+    - Na grzbiecie mojego przyjaciela Hugo. Hugo jest wielorybem. Mieszka wszędzie.
+    - Ed zamrugał wielkimi oczami.
+    - Wieloryb, który mieszka wszędzie, i pingwinek, który ratuje słonie, powiedział Ed. To jest najdziwniejszy dzień w mojej dżungli od stu lat.
+    - I Ed zaśmiał się. Kiedy słoń się śmieje, brzmi to jak grzmot. Ale ciepły grzmot. Taki, po którym jest tęcza.
+    - Wsiadaj, powiedział Ed.
+    - I Ed pochylił się, wyciągnął trąbę i delikatnie podniósł Kaja i posadził go sobie na głowie.
+    - Kajo siedział na głowie słonia! Widział całą dżunglę z góry! Wierzchołki drzew, kolorowe ptaki, motyle wielkości talerzy!
+    - Trzymaj się, powiedział Ed.
+    - I stado ruszyło. Na samym końcu szedł słoń, który się przedstawił jako Tadzik.
+    - Chcesz usłyszeć kawał? powiedział Tadzik.
+    - Tadzik, nie teraz, powiedział Ed.
+    - Dlaczego słoń nie gra w karty?
+    - Tadzik...
+    - Bo za bardzo trąbi!
+    - Tadzik zaśmiał się sam z siebie tak głośno, że ptaki uciekły z drzew. Kajo zaśmiał się. Tadzik był jak tata Kaja, opowiadał żarty, z których śmiał się tylko on.
+    - Szli dalej. Las bambusowy. Słonie łamały bambusy trąbami, trzask! i żuły z zadowoleniem. Ed podał Kajowi kawałek.
+    - Wolę ryby, powiedział Kajo szczerze.
+    - My nie jemy ryb, powiedział Ed. Jemy bambusy, trawę i korę drzew.
+    - Korę drzew?! To jakbym jadł lód na mojej wyspie!
+    - Ed zaśmiał się swoim ciepłym grzmotem.
+    - Z daleka zobaczyli, wodospad. Wielki, ogromny wodospad. Woda spadała z takiej wysokości, że szczyt chował się we mgle. A na dole było jezioro zielone jak szmaragd.
+    - To jest Serce Dżungli, powiedział Ed.
+    - I wtedy Kajo zobaczył rybki w jeziorze! Srebrne, małe, szybkie! Takie same jak na jego wyspie!
+    - Plusk! Kajo skoczył do wody i zaczął gonić rybki, w lewo, w prawo, dokładnie jak w domu!
+    - On je ryby, powiedział Tadzik z przerażeniem. Surowe!
+    - On jest pingwinkiem, Tadzik, powiedział Ed.
+    - Ja bym wolał bambusa, powiedział Tadzik.
+    - Kajo wynurzył się z trzecią rybką.
+    - A ja bym nie wolał bambusa.
+    - I wszyscy się zaśmiali. Nawet mały słonik, który nie rozumiał dlaczego, ale śmiał się, bo wszyscy się śmiali. A kiedy wszyscy się śmieją, świat jest w porządku.
+    - Ed opowiedział Kajowi, że słonie rozmawiają dźwiękami tak niskimi, że ludzie ich nie słyszą. Stawiają stopy na ziemi i słuchają.
+    - Jak wieloryby! powiedział Kajo. Hugo mówi takim głębokim głosem, że czujesz go w brzuchu!
+    - Morze niesie słowa wielorybów, a ziemia niesie słowa słoni, powiedział Kajo. To prawie to samo!
+    - Bo wszyscy żyjemy na tej samej planecie, powiedział Ed. I wszystko jest ze sobą połączone.
+    - Słońce zaczęło zachodzić. Światełka świetlików migały między drzewami jak małe, latające gwiazdki.
+    - Co to? zapytał Kajo.
+    - Świetliki, powiedział Ed. Małe owady, które świecą.
+    - Kajo pomyślał o rybkach, które świecą w głębinach morza. Wszystko świeci, pomyślał. Pod wodą i na lądzie.
+    - Na plaży czekał Hugo. Ed pochylił się i delikatnie postawił Kaja na piasku.
+    - Kajo, powiedział Ed, jesteś najdzielniejszym pingwinkiem, jakiego spotkałem.
+    - Jestem jedynym pingwinkiem, jakiego spotkałeś, powiedział Kajo.
+    - To prawda, powiedział Ed. Ale i tak najdzielniejszym.
+    - Mały słonik podszedł i dotknął Kaja trąbą na brzuchu. Delikatnie. Jak "dziękuję" bez słów.
+    - Słonie nigdy nie zapominają, powiedział Ed. To jest nasza supermoc. Gdziekolwiek popłyniesz, my cię będziemy pamiętać.
+    - Kajo wskoczył do morza i wdrapał się na grzbiet Huga.
+    - Hugo, powiedział Kajo, dżungla jest najpiękniejszym miejscem na świecie! Są tam drzewa jak parasole, bambusy, wodospad i świetliki! I słonie! Takie wielkie! I jedzą drzewa! I rozmawiają przez ziemię!
+    - A co ci się najbardziej podobało?
+    - Kajo pomyślał chwilę.
+    - Że wszystko jest ze sobą połączone, powiedział. Morze, ziemia, niebo. Wieloryby, słonie, pingwinki. Wszystko.
+    - Hugo uśmiechnął się swoim wielkim, powolnym uśmiechem.
+    - Mądrzejszy wracasz, niż wyjechałeś, powiedział.
+    - I popłynęli w noc. Za nimi, na plaży, siedem słoni stało w rzędzie i patrzyło na morze.
+    - Ed podniósł trąbę i zatrąbił, cicho, łagodnie, jak pożegnanie.
+    - Kajo machał skrzydełkami, dopóki ich widział. A potem machał jeszcze trochę. Na wszelki wypadek.
+    - A teraz, Kajo chciałby ci opowiedzieć kilka ciekawostek o swoim nowym przyjacielu Edzie.
+    - Czy wiesz, że słonie naprawdę nigdy nie zapominają? Mają niesamowitą pamięć i potrafią pamiętać miejsca, ludzi i inne słonie nawet po wielu, wielu latach. Babcia słonica pamięta drogę do wodopoju, przy którym była ostatni raz dwadzieścia lat temu!
+    - Czy wiesz, że słonie rozmawiają ze sobą dźwiękami tak niskimi, że ludzie ich nie słyszą? Stawiają stopy na ziemi i czują wibracje, tak rozmawiają na odległość nawet dziesięciu kilometrów! To tak, jakbyś mógł rozmawiać z przyjacielem, który jest w innym mieście!
+    - Czy wiesz, że trąba słonia ma ponad czterdzieści tysięcy mięśni? Cały twój organizm ma około sześciuset. Trąba może podnieść całe drzewo, ale też pojedynczy orzeszek. Jest mocna jak dźwig i delikatna jak palec.
+    - I jeszcze jedno. Kiedy mały słonik się urodzi, cała rodzina przychodzi go przywitać. Dotykają go trąbami i wydają radosne dźwięki. Bo dla słoni rodzina jest najważniejsza na świecie. Zupełnie jak dla pingwinków.
+    - To był drugi odcinek przygód Pingwinka Kaja. Kajo spotkał słonia Eda i jego rodzinę, uratował małego słonika przed pytonem i zjadł śniadanie w bambusowym lesie.
+    - Ale to nie koniec podróży.
+    - W następnym odcinku Kajo trafi w miejsce, gdzie jest tak gorąco, że nawet kamienie się nagrzewają. Spotka tam kogoś z bardzo, bardzo długą szyją. Kogoś, kto widzi dalej niż ktokolwiek.
+    - Ale o tym następnym razem.
+    - Dobranoc, mały odkrywco.
+    3:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, przygoda na sawannie.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma już dwóch przyjaciół. Huga, wieloryba, który mieszka wszędzie. I Eda, słonia z dżungli, który nigdy nie zapomina.
+    - A dzisiaj Hugo płynął wzdłuż wybrzeża wielkiego lądu. Powiedział, że ten ląd nazywa się Afryka.
+    - Afryka, powtórzył Kajo. Słowo brzmiało okrągło i ciepło. Jak owoc.
+    - Tam, powiedział Hugo i skinął wielkim łbem w stronę brzegu.
+    - Za plażą nie było dżungli. Było coś zupełnie innego. Wielka, płaska przestrzeń. Żółta i brązowa. Ciągnęła się aż po horyzont. Tu i tam stały drzewa. Samotnie. Jak parasole rozstawione na ogromnym boisku.
+    - Sawanna, powiedział Hugo. Mieszkają tam najdziwniejsze zwierzęta na świecie.
+    - Kajo zeskoczył z grzbietu Huga i wylądował na piasku.
+    - Piasek był gorący. Nie ciepły. GORĄCY!
+    - Oj! Oj! Oj! Kajo skakał z nóżki na nóżkę. Hugo! Ten piasek gryzie!
+    - Uważaj na siebie, mały pingwinku, powiedział Hugo. Pingwinki nie są stworzone do gorąca.
+    - Dam radę! powiedział Kajo, wciąż skacząc z nóżki na nóżkę.
+    - To było bardzo mocne postanowienie. I trwało dokładnie trzy minuty.
+    - Bo czarny frak Kaja zbierał słońce jak gąbka wodę. A na sawannie nie było morza, żeby się ochłodzić. Nie było lodu. Nie było nawet kałuży.
+    - Muszę znaleźć cień, pomyślał Kajo.
+    - I wtedy zobaczył drzewa. Kilka grubych pni stało tuż obok siebie pod wielkim drzewem z szeroką koroną. Między nimi był piękny, chłodny cień.
+    - Kajo podbiegł. Oparł się plecami o jeden z pni. Zamknął oczy. Odetchnął.
+    - Ahhh, powiedział.
+    - Pień był ciepły. I gładki. I dziwnie miękki jak na drzewo.
+    - Ale Kajo nie myślał o tym. Siedział w cieniu, patrzył na sawannę i oddychał. W oddali widział stado zwierząt w czarno-białe paski. Jak pingwinki, ale z nogami jak patyki i grzywą jak szczotka.
+    - Było mu dobrze. Spokojnie.
+    - I wtedy pień, o który się opierał, poruszył się!
+    - Kajo zamarł.
+    - Pnie drzew się nie ruszają. To jest jedna z tych rzeczy, które Kajo wiedział na pewno. Lód jest zimny. Ryby są mokre. A drzewa się nie ruszają.
+    - Ale ten pień właśnie się poruszył. W górę!
+    - Kajo popatrzył w lewo. Pień obok też się ruszał. I pień po prawej. Wszystkie cztery pnie ruszyły się naraz.
+    - Bo to nie były pnie.
+    - To były nogi.
+    - CZTERY OGROMNE NOGI!
+    - Kajo podniósł głowę. Patrzył w górę. Nogi łączyły się z ciałem. Ciało było brązowe. W plamy. Jak puzzle. A z ciała wyrastała szyja. Długa. Bardzo długa. Tak długa, że Kajo musiał patrzeć w górę, w górę, w górę... i jeszcze wyżej... żeby zobaczyć głowę.
+    - A na samej górze, mała, delikatna głowa z wielkimi, brązowymi oczami.
+    - I ta głowa jadła liście z czubka drzewa. Z CZUBKA DRZEWA. Stamtąd, gdzie nie sięga nikt.
+    - To nie było drzewo z kilkoma pniami.
+    - To była żyrafa.
+    - A Kajo właśnie siedział między jej nogami.
+    - Żyrafa popatrzyła w dół. To trwało chwilę. Bo szyja była naprawdę długa.
+    - Wielkie, brązowe oczy z najdłuższymi rzęsami, jakie Kajo widział w życiu.
+    - Nigdy nie widziałam czegoś tak małego i tak czarno-białego, powiedziała żyrafa. Miała cichy głos. Łagodny. Jak szept wiatru w trawie.
+    - A ja nigdy nie siedziałem pod czymś tak wysokim, powiedział Kajo. Myślałem, że jesteś drzewem.
+    - Żyrafa się roześmiała. Kiedy żyrafa się śmieje, jej szyja kołysze się lekko, jak wielkie wahadło zegara.
+    - Jestem Zuza, powiedziała. A ja jestem Kajo. Jestem pingwinkiem.
+    - Zuza przechyliła głowę. Popatrzyła na Kaja od stóp do czubka głowy. I z powrotem.
+    - Pingwinkiem? powiedziała. Wyglądasz jak kelner na balu.
+    - Kajo popatrzył na siebie. Czarny frak. Biały brzuszek. No faktycznie, trochę jak kelner.
+    - Kajo, zapytała Zuza, dlaczego jesteś taki gorący?
+    - Bo mój frak zbiera słońce, powiedział Kajo. Na mojej wyspie jest zimno. Tam frak jest w sam raz. Ale tutaj...
+    - Tutaj jest w sam raz dla mnie, powiedziała Zuza. Każdy ma swoje "w sam raz".
+    - Kajo chciał o to zapytać. Co to znaczy "w sam raz"? Każdy ma inne?
+    - Ale nie zdążył.
+    - Bo wtedy sawanna krzyknęła.
+    - RYYYK!
+    - Dźwięk był tak wielki, że powietrze zadrżało. Ptaki zerwały się z drzew. Stado zebr podniosło głowy. Wszystkie naraz.
+    - RYYYK!
+    - Kajo nigdy nie słyszał czegoś takiego. To było głębokie. Niskie. Jakby ziemia otworzyła usta i warknęła.
+    - Lew, powiedziała Zuza. I w jej wielkich, spokojnych oczach po raz pierwszy pojawił się strach.
+    - A potem wszystko się zaczęło.
+    - Zebry ruszyły pierwsze. ŁUBUDU-ŁUBUDU-ŁUBUDU, kopyta uderzały w suchą ziemię jak bębny. Stado bawołów pobiegło za nimi, ciężkie, szerokie, podnoszące tumany brązowego kurzu. Antylopy przeskakiwały przez trawę jak sprężyny. Ptaki krzyczały nad głowami.
+    - Cała sawanna uciekała. W jedną stronę. Naraz.
+    - A Kajo stał między nogami żyrafy i nie wiedział, co robić.
+    - Wskakuj! krzyknęła Zuza. Na głowę! TERAZ!
+    - Zuza pochyliła szyję w dół. Szybko. Kajo złapał się jej uszu, wdrapał na czubek głowy i usiadł między różkami.
+    - I wtedy Zuza się wyprostowała.
+    - Kajo pojechał w górę jak windą. Szybko. Bardzo szybko.
+    - A potem Zuza zaczęła biec.
+    - Kajo nigdy w życiu nie jechał tak szybko. I tak wysoko. Trzymał się różków i patrzył z szeroko otwartym dziobem.
+    - Sawanna FALOWAŁA pod nim. Żółta trawa pochylała się jak fale na morzu. Stada zwierząt biegły dookoła, zebry w paski, antylopy w podskokach, bawoły w chmurach kurzu. Drzewa akacjowe przemykały obok jak parasole na wietrze.
+    - Z góry wyglądało to jak wielki żółty ocean w sztormie. Wszystko się ruszało. Wszystko uciekało.
+    - A Kajo siedział na samej górze. Wyżej niż drzewa. Wyżej niż kurz. Wyżej niż wszystko.
+    - Łooo! powiedział Kajo.
+    - To było przerażające. I piękne. I niesamowite. Wszystko naraz.
+    - Zuza biegła długo. Jej wielkie nogi robiły ogromne kroki. Jeden krok Zuzy, trzydzieści kroków Kaja. Biegła, aż sawanna się uspokoiła. Aż kurz opadł. Aż zebry zwolniły.
+    - Zatrzymała się przy wodopoju.
+    - Przy wodopoju stały już inne zwierzęta. Zziajane. Zdyszane. Spragnione.
+    - Pięć zebr piło wodę w rzędzie, z głowami pochylonymi do mętnej wody. Kajo zsunął się z głowy Zuzy i stanął na brzegu.
+    - Zuza pochyliła się, żeby się napić. Żeby żyrafa napiła się wody, musi rozsunąć przednie nogi szeroko na boki i schylić tę długą szyję aż do samej ziemi. Wygląda to strasznie niewygodnie. I trochę śmiesznie.
+    - Kajo też się napił. Woda była mętna. Ciepła. Pachniała ziemią. Smakowała jak błoto.
+    - To jest woda? zapytał Kajo.
+    - To jest nasza woda, powiedziała Zuza. Dla nas jest w sam raz.
+    - Kajo popatrzył na mętną wodę. Popatrzył na sawannę. Było mu tak gorąco i tak chciał pić, że nawet błoto smakowało dobrze.
+    - Wiesz co? powiedział Kajo. Chyba jest w sam raz.
+    - Zuza się uśmiechnęła.
+    - Jedna z zebr podniosła głowę.
+    - No i jak? powiedziała. Wszyscy żyjemy?
+    - Ten lew brzmiał blisko, powiedziała druga zebra.
+    - Blisko? trzecia zebra parsknęła. On brzmiał jakby stał nam na ogonach!
+    - Czwarta zebra potrząsnęła grzywą.
+    - A ja wam mówię, to nie był ryk polowania. To był ryk z LENISTWA. Ten lew pewnie ziewnął. Albo mu się odbiło po obiedzie. Albo kichnął na kurz.
+    - Kichnął?! Kajo otworzył dziób.
+    - Kichnął, powiedziała zebra z pewnością. Lwy kichają. Bardzo głośno. A cała sawanna panikuje jak stado kurcząt.
+    - Zebry zaczęły się śmiać. Bawoły pokręciły głowami. Antylopy poszły dalej.
+    - Na mojej wyspie, powiedział Kajo, nie ma lwów. I woda jest czysta. I zimna.
+    - Szczęściarz, powiedziała zebra. I popatrzyła na Kaja. A tak w ogóle, przyniesiesz nam coś do picia, kelnerze?
+    - Zebry znowu się roześmiały. Nawet bawoły się uśmiechnęły. A bawoły uśmiechają się bardzo rzadko.
+    - Kajo westchnął. Już drugi raz dzisiaj ktoś mówił mu, że wygląda jak kelner.
+    - Na mojej wyspie wszyscy tak wyglądają, powiedział Kajo. Tam frak jest w sam raz.
+    - No właśnie, powiedziała Zuza cicho. Każdy ma swoje "w sam raz". Zebry mają paski. Lwy mają głos. Ja mam szyję. A ty masz frak.
+    - I odwagę, dodała.
+    - Odwagę? Kajo zmarszczył brwi. Ja się bałem.
+    - Bałeś się, powiedziała Zuza. Ale wskoczyłeś.
+    - Słońce zaczęło zachodzić.
+    - I to był zachód słońca, jakiego Kajo nigdy nie widział. Niebo PŁONĘŁO. Czerwone, pomarańczowe, złote. A drzewa akacjowe stały czarne na tle ognia jak sylwetki wycięte z papieru.
+    - Zuza szła powoli w stronę morza. Kajo jechał na jej głowie, patrząc na sawannę, która powoli zasypiała. Po wielkim biegu wszystko było spokojne. Ciche.
+    - I wtedy pojawiły się gwiazdy. Miliony gwiazd. Więcej niż Kajo kiedykolwiek widział. Bliżej. Jaśniejsze. Jakby ktoś rozsypał diamentowy piasek po czarnym niebie.
+    - Kajo patrzył. I przypomniał sobie świecące rybki w morzu, gdy był z Hugo. I świetliki w dżungli, gdy był z Edem. A teraz, gwiazdy nad sawanną.
+    - Wszystko świeci, pomyślał Kajo. Pod wodą, w dżungli i na niebie.
+    - Na mojej wyspie, powiedział Kajo cicho, gwiazdy odbijają się w morzu. A tu, powiedziała Zuza, odbijają się w oczach żyraf.
+    - Na plaży czekał Hugo. Ciemny i spokojny na srebrnym morzu.
+    - Zuza pochyliła szyję i delikatnie postawiła Kaja na piasku.
+    - Kajo, powiedziała Zuza, dziękuję ci. Każdy dzień wygląda tak samo, kiedy widzisz sawannę z góry od urodzenia. Ale dzisiaj zobaczyłam ją oczami małego pingwinka. I znowu była nowa.
+    - Kajo wskoczył do morza i wdrapał się na grzbiet Hugo.
+    - I jak? zapytał Hugo.
+    - Hugo, powiedział Kajo, są tam żyrafy! Takie wysokie, że myślałem, że to drzewa! I uciekaliśmy przed lwem! A lew pewnie kichnął! I zebra powiedziała, że wyglądam jak kelner na balu!
+    - A co cię najbardziej zaskoczyło?
+    - Kajo pomyślał chwilę.
+    - Że każdy ma swoje "w sam raz", powiedział. Ja mam morze. Zuza ma sawannę. Zebry mają paski. A lew ma kichnięcie, które płoszy pół Afryki.
+    - Hugo uśmiechnął się.
+    - Mądrzejszy wracasz, powiedział. Niż wyjechałem, dokończył Kajo.
+    - I popłynęli w noc. Za nimi, na plaży, wysoka sylwetka Zuzy rysowała się na tle gwieździstego nieba. Stała i patrzyła, bo żyrafy widzą dalej niż ktokolwiek. I jeszcze długo widziała mały, czarny kształt wieloryba z malutkim pingwinkiem na grzbiecie.
+    - A teraz, na koniec przygody, Kajo chciałby ci opowiedzieć kilka ciekawostek o swojej nowej przyjaciółce Zuzie.
+    - Czy wiesz, że żyrafa to najwyższe zwierzę na świecie? Dorosła żyrafa ma prawie sześć metrów wysokości! To tak, jakby postawić pięcioro dzieci jedno na drugim. A sam język żyrafy ma aż pół metra! Jest tak długi, że żyrafa może nim czyścić sobie uszy!
+    - Czy wiesz, że żyrafy śpią bardzo krótko i rzadko? Często ucinają sobie tylko kilkuminutowe drzemki, zwijając szyję w kółko i kładąc głowę na plecach. Wyglądają wtedy jak wielki, plamiasty precel!
+    - I jeszcze jedno. Czy wiesz, że małe żyrafy, kiedy się rodzą, spadają na ziemię z wysokości dwóch metrów? To dlatego, że ich mamy rodzą na stojąco. Ale nie martw się, mała żyrafa już po godzinie wstaje i zaczyna biegać! Od pierwszego dnia na własnych nogach, jak mały bohater.
+    - Zupełnie jak Kajo. Od pierwszego dnia, w drodze.
+    - To był trzeci odcinek przygód Pingwinka Kaja. Kajo spotkał żyrafę Zuzę i nauczył się, że każdy ma swoje "w sam raz". Nawet lwy. Nawet kichające lwy.
+    - Ale to nie koniec podróży. To dopiero początek.
+    - W następnym odcinku Kajo trafi do kraju, gdzie wszystko jest do góry nogami. Spotka tam kogoś bardzo puchatego, kto śpi prawie cały dzień. I kto przytula drzewa.
+    - Ale o tym następnym razem.
+    - Do następnej przygody, mały odkrywco!
+    4:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, przygoda w krainie, gdzie wszystko jest do góry nogami.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma już trzech przyjaciół. Hugo, wieloryba, który mieszka wszędzie. Eda, słonia z indyjskiej dżungli, który nigdy nie zapomina. I Zuzę, żyrafę z afrykańskiej sawanny, która widzi dalej niż ktokolwiek.
+    - A dzisiaj Hugo płynął na wschód. Daleko, daleko na wschód.
+    - Hugo powiedział, że płyną do Australii. Że to taki kraj, gdzie wszystko jest trochę do góry nogami. Kajo nie bardzo rozumiał, co to znaczy.
+    - Ale Hugo tylko się uśmiechnął. Wieloryby nie tłumaczą wszystkiego od razu.
+    - Płynęli długo. Morze zmieniało kolory. Z ciemnoniebieskiego na turkusowe. Z turkusowego na szmaragdowe. I wreszcie Kajo zobaczył ląd.
+    - Plaża była biała. Piasek drobny jak mąka. A za plażą rosły drzewa, których Kajo jeszcze nigdy nie widział. Nie były jak palmy w Indiach. Nie były jak akacje w Afryce. Te drzewa były wysokie, smukłe, z szarą korą, która się łuszczyła jak papier. I pachniały. Ostro, świeżo, miętowo.
+    - Hugo powiedział, że to eukaliptusy. I że Kajo powinien być cierpliwy, bo w Australii wszystko ma swoje tempo.
+    - Kajo pomachał skrzydełkami i pobiegł w stronę lasu. Być cierpliwy. Oczywiście. Kajo będzie cierpliwy.
+    - To było bardzo mocne postanowienie. I trwało dokładnie trzy minuty.
+    - Las eukaliptusowy był jasny. Nie ciemny i gęsty jak dżungla. Światło przedzierało się między liśćmi i robiło złote plamy na ziemi.
+    - Kajo szedł ścieżką i rozglądał się.
+    - I wtedy zobaczył coś dziwnego. Między drzewami skakały zwierzęta. Brązowe, z długimi nogami i ogonami. Nie chodziły. Nie biegały. Skakały! Na dwóch nogach! Jak piłki!
+    - Kajo stanął z otwartym dziobem.
+    - Na lodowej wyspie nikt nie skakał. Pingwiny chodziły, ślizgały się i pływały. Słonie w dżungli chodziły ciężko. Żyrafy na sawannie chodziły z godnością. Ale nikt nie SKAKAŁ.
+    - Kajo był ciekawy. A ciekawskie pingwinki zawsze chcą wiedzieć więcej.
+    - Podszedł bliżej.
+    - Skaczące zwierzęta zobaczyły go, i odskoczyły. Dosłownie. Jedno wielkie HOP i były dziesięć metrów dalej. Potem kolejne HOP, i zniknęły między drzewami.
+    - Ale szybkie, powiedział Kajo do siebie.
+    - Popatrzył w górę.
+    - I wtedy, na gałęzi, wysoko nad nim, zobaczył coś.
+    - Coś małego. Szarego. Puchatego. Coś, co siedziało na gałęzi i nie robiło absolutnie nic.
+    - Kajo chciał wiedzieć, co to jest. Chciał wiedzieć natychmiast.
+    - Halo! zawołał. Jestem tu! Na dole!
+    - Szara kulka nie odpowiedziała. Nawet się nie poruszyła.
+    - HALO! krzyknął Kajo głośniej.
+    - Nic. Kompletnie nic. Jakby tej kulki tam nie było. Jakby to był kamień. Albo szary, bardzo puchaty kamień.
+    - Ale Kajo widział, że to nie kamień. Kamienie nie mają uszu.
+    - Kajo postanowił się wspiąć.
+    - Objął pień drzewa skrzydełkami. Zacisnął nóżki. Podciągnął się.
+    - I, zsunął się na dół.
+    - Spróbował jeszcze raz. Mocniej, szybciej. Podciągnął się na pięć centymetrów
+    - i zjechał z powrotem. Kora była gładka i śliska.
+    - Na lodowej wyspie nie było drzew. Kajo umiał pływać. Umiał nurkować. Umiał ślizgać się na brzuchu po lodzie z prędkością bobsleja. Ale wspinać się? Nie.
+    - Kajo nie poddawał się.
+    - Cofnął się dziesięć kroków. Rozpędził się. Pobiegł ile sił w nóżkach, i wskoczył na pień drzewa.
+    - Przez sekundę trzymał się. Przez pół sekundy.
+    - A potem zsunął się w dół jak pingwinek na zjeżdżalni. Z takim dźwiękiem, zzzziuuuuu, jak gumowe kaczki w wannie.
+    - Kajo siedział u podnóża drzewa. Miał korę w piórach i liście na głowie. Wyglądał jak mały, czarno-biały krzak.
+    - I wtedy poszedł krok dalej.
+    - Znalazł kamienie. Zaczął je układać. Jeden na drugim. Wieża. Wielka wieża z kamieni, po której wejdzie na drzewo. Genialny plan.
+    - Ułożył jeden. Drugi. Trzeci. Czwarty. Piąty.
+    - I wszedł na wieżę.
+    - Wieża zachwiała się.
+    - Nie, nie, nie, nie
+    - ŁUBUDU!
+    - Wieża runęła. Kajo razem z nią. Kamienie potoczyły się na wszystkie strony.
+    - Hałas był ogromny. Z drzew zerwał się cały tuzin białych ptaków, wielkich, białych, z żółtymi czubkami na głowach. Ptaki wrzeszczały. Kajo leżał w stosie kamieni. Liście spadały mu na głowę.
+    - To nie wyglądało na cierpliwość.
+    - Kajo usiadł na ziemi. Był brudny. Zmęczony. I trochę zły na siebie.
+    - Szara kulka na drzewie nadal siedziała w tym samym miejscu. Nadal się nie ruszała. Nadal nic nie robiła.
+    - Kajo nie miał już pomysłów. Więc zrobił jedyną rzecz, która mu została.
+    - Usiadł pod drzewem. I czekał.
+    - Minęła minuta. Dwie. Pięć.
+    - Kajo wiercił się. Machał skrzydełkami. Rysował wzorki w piasku nóżką. Policzył liście na najbliższej gałęzi. Było ich dwadzieścia trzy. Potem policzył mrówki na ziemi. Było ich za dużo.
+    - I wtedy, szara kulka poruszyła się.
+    - Powoli. Bardzo powoli. Tak powoli, że Kajo nie był pewien, czy się porusza, czy mu się wydaje.
+    - Ale tak. Poruszała się. Odwróciła głowę. I popatrzyła w dół.
+    - Kajo zobaczył okrągłą twarz z wielkim, czarnym, błyszczącym nosem. Małe, okrągłe uszy. Puchate, szare futerko. I oczy. Małe, ciemne, spokojne oczy.
+    - 'Oczy, które mówiły: Nigdzie się nie śpieszę.'
+    - Było to zwierzątko nie większe od Kaja. Z głosem cichym i spokojnym, jak szelest liści.
+    - To była koala. Miała na imię Kiki. I właśnie się budziła.
+    - Kajo popatrzył na niebo. Było południe. Słońce stało wysoko.
+    - Kiki ziewnęła. Szeroko. Powoli. Najdłuższe ziewnięcie, jakie Kajo widział w życiu.
+    - A potem zaczęła schodzić z drzewa.
+    - Powoli. Bardzo, bardzo powoli. Łapka w dół. Przerwa. Druga łapka. Przerwa. Pazurki wbijają się w korę. Przerwa.
+    - Kajo patrzył. I machał skrzydełkami z niecierpliwości. Ale nie krzyczał. Nie budował wieży. Nie próbował się wspinać. Czekał. I to wymagało od niego więcej odwagi niż cokolwiek dotąd.
+    - W końcu, po czasie, który Kajowi wydawał się wiecznością, Kiki stanęła na ziemi.
+    - Była mała. Szara. Puchata. Z wielkimi pazurami i czarnym nosem jak guzik.
+    - Robiłeś dużo hałasu, powiedziała Kiki.
+    - Przepraszam, powiedział Kajo.
+    - Nic nie szkodzi. Ale następnym razem po prostu poczekaj. Ja zawsze schodzę. Kiedy jestem gotowa.
+    - Kiki ruszyła przed siebie. Powoli. Krok za krokiem.
+    - Kajo szedł obok niej. Potem zaczął iść wolniej. Potem jeszcze wolniej. Normalnie by go to denerwowało. Ale działo się coś dziwnego.
+    - Kiedy szedł powoli, zaczął zauważać rzeczy.
+    - Zauważył, że kora eukaliptusa ma różne kolory. Szary, brązowy, a pod spodem, pomarańczowy i różowy. Jak tęcza ukryta pod papierem.
+    - Zauważył małego jaszczura na kamieniu. Zielonego jak liść. Z oczami jak koraliki. Jaszczur patrzył na Kaja. Kajo patrzył na jaszczura. Trwało to długo. Potem jaszczur skinął głową, jakby powiedział "cześć", i zniknął za kamieniem.
+    - Zauważył motyla, wielkiego, niebieskiego, pięknego, który usiadł na kwiatku i powoli otwierał i zamykał skrzydła. Jak ktoś, kto oddycha.
+    - Na lodowej wyspie Kajo biegał i pływał tak szybko, że nie zauważał, jak lód zmienia kolory o zachodzie słońca. W dżungli biegał za słoniami. Na sawannie jechał na głowie Zuzy i patrzył w dal. Zawsze szybko. Zawsze dalej.
+    - A teraz szedł powoli. I świat był większy.
+    - Doszli do drzewa. Kiki wspięła się na gałąź. Zerwała liść eukaliptusa. I zaczęła jeść. Żuła powoli. Z zamkniętymi oczami. Jakby ten liść był najlepszą rzeczą na świecie.
+    - Kajo wziął liść. Powąchał. Pachniał ostro i świeżo. Ugryzł kawałek.
+    - Był gorzki. Bardzo gorzki. Kajo skrzywił się tak bardzo, że wyglądał jak pingwinek, który wącha skarpetki.
+    - Liście eukaliptusa nie są jedzeniem dla pingwinków. Jedzenie Kaja pływa w morzu. Jedzenie Kiki rośnie na drzewach. Każdy ma swoje "w sam raz", Zuza mówiła to samo.
+    - Potem usiedli. Kajo na ziemi, Kiki na gałęzi. Kajo opowiadał o swoich podróżach. Kiki słuchała z zamkniętymi oczami.
+    - W pewnym momencie Kajo pomyślał, że Kiki zasnęła. Ale nie. Słuchała. Tylko z zamkniętymi oczami. Powiedziała, że tak lepiej słyszy.
+    - Kajo zamknął oczy. I usłyszał.
+    - Wiatr w liściach eukaliptusów, taki suchy, szeleszczący dźwięk. Jak papier.
+    - Ptaka gdzieś daleko, śpiewał melodię. Trzy nuty w górę, dwie w dół, pauza, i znowu.
+    - I stukanie. Ciche, rytmiczne stukanie. Jak maleńki stolarz pracujący w drzewie.
+    - Kiki powiedziała, że stukanie to dzięcioł. A ptak z melodią to kukabura. Ptak, który się śmieje.
+    - Ptak, który się śmieje! Kajo chciał go zobaczyć. Chciał pobiec i szukać.
+    - Ale tym razem, nie pobiegł. Usiadł. I czekał.
+    - Minęła minuta. Dwie. Pięć.
+    - Kajo wiercił się. Ale nie wstał.
+    - I wtedy, na gałąź tuż obok, usiadł ptak.
+    - Średniej wielkości. Brązowo-biały. Z wielką głową i grubym dziobem. Usiadł, popatrzył na Kaja. Na Kiki. I otworzył dziób.
+    - I zaśmiał się.
+    - Naprawdę zaśmiał się! Głośno, radośnie, od brzucha! Jak dziecko, które usłyszało najśmieszniejszy żart na świecie!
+    - Kajo zaczął się śmiać razem z nim. Nie mógł się powstrzymać. Śmiech kukabury był zaraźliwy jak ziewanie.
+    - Nie trzeba było biegać. Nie trzeba było budować wieży z kamieni. Nie trzeba było się wspinać, spadać i hałasować. Trzeba było poczekać. I kukabura przyszła sama.
+    - Słońce zaczęło zachodzić. Niebo nad eukaliptusami robiło się złote, potem pomarańczowe, potem różowe.
+    - I Kajo zauważył coś pięknego.
+    - Kora eukaliptusów, ta łuszcząca się kora, w świetle zachodzącego słońca świeciła. Pomarańczowo, różowo, złoto. Każde drzewo wyglądało jak wielka, kolorowa świeca.
+    - Świecące rybki w morzu. Świetliki w dżungli. Gwiazdy nad sawanną. I teraz, świecące drzewa w Australii. Cały świat się świecił. Trzeba było tylko patrzeć.
+    - I Kajo by tego nie zobaczył, gdyby nadal biegał. Gdyby nadal budował wieże z kamieni i straszył białe ptaki.
+    - Zobaczył to, bo siedział cicho. I czekał. Jak Kiki.
+    - Kajo szedł do plaży. Tym razem szedł powoli.
+    - I zauważył rzeczy, których nie zauważył, kiedy biegł.
+    - Małego jeża z kolcami, zwiniętego w kulkę pod krzakiem. Jaszczurkę z falbanką wokół szyi, siedziała na kamieniu i patrzyła na niego jak mały dinozaur. Ślady na piasku, wielkie stopy z pazurami.
+    - Kiki szła obok. Powoli. Powiedziała, że to ślady kangura. Wiedziała, bo patrzyła. I nie śpieszyła się.
+    - Kiki stanęła na granicy plaży. Koale nie lubią otwartych przestrzeni. Wolą drzewa.
+    - Kajo przytulił Kiki. Jej futerko było miękkie i ciepłe. Pachniała eukaliptusem.
+    - Na plaży czekał Hugo. Wielki i spokojny na tle różowego nieba.
+    - Kajo wskoczył do morza i popłynął do Hugo.
+    - Hugo zapytał, jak było.
+    - I Kajo opowiedział. O Kiki, która jest mała, szara i puchata. Która śpi dwadzieścia godzin dziennie. Chodzi tak wolno, że ślimak by ją wyprzedził. I je liście, które smakują jak gorzka trawa.
+    - I opowiedział o wieży z kamieni, która się zawaliła. O białych ptakach, które wrzeszczały. O kukaburze, która przyszła sama. I o drzewach, które świecą o zachodzie.
+    - I jest jednym z najmądrzejszych stworzeń, jakie spotkałem, powiedział Kajo. Bo pokazała mi, że czasem najlepszą rzeczą, jaką możesz zrobić, jest usiąść i poczekać.
+    - Mądrzejszy wracasz, powiedział Hugo.
+    - Niż wyjechałem. Ale tym razem wracam też spokojniejszy.
+    - I popłynęli w noc. Powoli. Bo nie było się dokąd spieszyć.
+    - A teraz, na koniec przygody, Kajo chciałby ci opowiedzieć kilka ciekawostek o swojej nowej przyjaciółce Kiki.
+    - Czy wiesz, że koale śpią nawet dwadzieścia godzin dziennie? To prawie cały dzień i noc! Dlaczego tyle śpią? Bo liście eukaliptusa, które jedzą, mają mało energii. Więc koale oszczędzają siły, śpiąc i odpoczywając. Mądre, prawda?
+    - Czy wiesz, że koale prawie wcale nie piją wody? Słowo "koala" pochodzi z języka aborygenów i znaczy "ten, który nie pije". Koale dostają prawie całą wodę z liści eukaliptusa, które jedzą. Jeden liść to dla koali jak szklanka wody!
+    - Czy wiesz, że malutkie koale, zaraz po urodzeniu, są wielkości galaretki do żucia? Takie malutkie! I mieszkają w specjalnej kieszonce na brzuchu mamy, jak w plecaczku, przez sześć miesięcy, zanim wyjdą na świat!
+    - Czy wiesz, że każda koala ma swój odcisk palca, tak jak ludzie? Odciski palców koali są tak podobne do ludzkich, że nawet eksperci mieliby problem je odróżnić! Kiki ma swój własny, jedyny taki na świecie odcisk palca.
+    - I jeszcze jedno. Czy wiesz, że koale przytulają drzewa? Naprawdę! W gorące dni koale obejmują pnie eukaliptusów, bo kora jest chłodniejsza niż powietrze. To taka koalowa klimatyzacja, przytulasz drzewo i robi ci się chłodniej!
+    - To był czwarty odcinek przygód Pingwinka Kaja. Kajo spotkał koalę Kiki i nauczył się, że czasem najlepsze, co możesz zrobić, to usiąść i poczekać.
+    - Ale podróż trwa dalej.
+    - W następnym odcinku Kajo trafi do kraju, gdzie ludzie kłaniają się na powitanie. Spotka tam kogoś małego, szybkiego i bardzo, bardzo grzecznego. Kogoś, kto skacze po drzewach jak akrobata.
+    - Ale o tym następnym razem.
+    - Do następnej przygody, mały odkrywco!
+    5:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, przygoda w krainie kłaniających się drzew.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma już czterech przyjaciół. Hugo, wieloryba, który mieszka wszędzie. Eda, słonia z indyjskiej dżungli, który nigdy nie zapomina. Zuzę, żyrafę z afrykańskiej sawanny, która widzi dalej niż ktokolwiek. I Kiki, koalę z Australii, od której nauczył się, że warto poczekać.
+    - A dzisiaj Hugo płynął na północ. Daleko, daleko na północ.
+    - Hugo powiedział, że płyną do Japonii. Że to taki kraj, gdzie ludzie kłaniają się na powitanie. Kajo nie wiedział, co to znaczy "kłaniać się". Na lodowej wyspie pingwiny machały skrzydełkami. Albo skakały do wody. Albo krzyczały. Nikt się nie kłaniał.
+    - Morze było spokojne. Ciche. Jakby ktoś je wygładził dłonią.
+    - I na wodzie unosiły się płatki. Małe, różowe płatki. Kajo złapał jeden skrzydełkiem. Był miękki. Ciepły. Nie zimny jak śnieg, choć wyglądał trochę jak śnieg. Różowy śnieg.
+    - Hugo powiedział, że to płatki sakury. Drzewa wiśni. W Japonii kwitną na wiosnę i ich płatki lecą wszędzie. Nawet na morze.
+    - I wtedy Kajo zobaczył ląd. Brzeg był inny niż wszystkie, które Kajo znał. Nie było wielkiej plaży. Były skały porośnięte mchem. A za nimi, drzewa z gałęziami wygiętymi jak tancerki. I całe pokryte różowymi kwiatami.
+    - Hugo powiedział, żeby Kajo był grzeczny. Że w Japonii to bardzo ważne.
+    - Kajo zeskoczył na skały i pobiegł między drzewa.
+    - Być grzecznym. Oczywiście. Kajo jest zawsze grzeczny.
+    - No... prawie zawsze.
+    - Kajo szedł ścieżką między drzewami sakury. Różowe płatki padały na niego jak ciepły deszcz. Kajo łapał je skrzydełkami, podrzucał i śmiał się.
+    - Wszystko tu wyglądało porządnie. Ścieżki proste i czyste. Kamienie ułożone w rządki. Nawet mech na kamieniach wyglądał, jakby ktoś go czesał.
+    - I było cicho. Nie tak cicho jak na lodowej wyspie. Inaczej cicho. Cicho jak w pokoju, gdzie ktoś uważnie słucha.
+    - I wtedy Kajo zobaczył ogród.
+    - Ale nie taki ogród z kwiatami. W tym ogrodzie były tylko kamienie. I piasek. Biały, gładki piasek z narysowanymi na nim liniami. Linie były faliste. Jak fale na morzu. Czyste, równe, piękne.
+    - Kajo był ciekawy. A ciekawskie pingwinki zawsze chcą wiedzieć więcej.
+    - Podszedł bliżej. Piasek wyglądał zapraszająco. Taki miękki. Taki gładki.
+    - Kajo postawił nóżkę na piasku.
+    - I natychmiast pożałował.
+    - Nóżka zostawiła ślad. Wielki, pingwini ślad prosto w środku idealnej linii.
+    - Kajo cofnął nóżkę. Ale teraz były dwa ślady.
+    - Może da się to naprawić, pomyślał Kajo.
+    - To był pomysł. I jak większość pomysłów Kaja, wyglądał lepiej w głowie niż w rzeczywistości.
+    - Kajo wziął patyk. Spróbował narysować linię na nowo. Ale linia wyszła krzywa. Więc rysował dalej. Patyk się złamał. Kajo wziął drugi. Linia dalej wychodziła krzywa.
+    - Kajo rysował szybciej. I szybciej. I wbijał patyk głębiej. I...
+    - '...i po pięciu minutach ogród wyglądał, jakby przeszło przez niego stado rozbrykanych fok.'
+    - Ślady nóżek wszędzie. Krzywe linie. Złamane patyki. Jeden kamień przesunięty. Piasek na ścieżce. Piasek na kamieniach. Piasek na Kaju.
+    - 'Kajo stał na środku ogrodu. Piasek w piórach. Patyk w skrzydełku. I miną, która mówiła: "to nie ja".'
+    - Ale to był on.
+    - I wtedy usłyszał za sobą cichy dźwięk. Jak ktoś, kto chce odchrząknąć, ale jest zbyt grzeczny, żeby to zrobić głośno.
+    - Na gałęzi, tuż za ogrodem, siedział ktoś mały. Brązowy. Z krótkim ogonkiem i jasnymi, wesołymi oczami.
+    - Małe, brązowe stworzonko zeskoczyło z gałęzi. Cicho. Bez hałasu. Wylądowało na ziemi jak piórko.
+    - A potem pochyliło się do przodu. Ręce przy bokach. Główka w dół. Stało tak przez chwilę. Potem się wyprostowało.
+    - Kajo nie wiedział, co to było. Ale wyglądało ważnie.
+    - Jestem Miko, powiedział. Głos miał cichy i spokojny.
+    - Kajo spróbował się tak samo przywitać. Pochylił główkę. Trochę za mocno, i prawie przewrócił się na dziób!
+    - A ja jestem Kajo! powiedział, odzyskując równowagę. Jestem pingwinkiem. I właśnie zepsułem twój ogród.
+    - Miko popatrzył na ogród. Potem na Kaja. Potem znowu na ogród.
+    - Kajo spodziewał się krzyku. Albo złości. Na lodowej wyspie babcia Róża zrobiłaby dokładnie taką minę.
+    - Ale Miko nie krzyknął. Nie zmarszczył nosa.
+    - Piasek można narysować jeszcze raz, powiedział Miko. Chodź. Pokażę ci.
+    - Poszedł do małej szopy za ogrodem. Wrócił z grabiami. Małymi, bambusowymi grabiami.
+    - I zaczął naprawiać ogród. Powoli. Spokojnie. Linia za linią. Fala za falą. Grabki ciągnęły po piasku równe, piękne ślady.
+    - Miko podał Kajowi drugie grabki. Mniejsze.
+    - Kajo wziął je. I zaczął rysować linie na piasku. Jego linie były krzywe. Nierówne. Wyglądały jak robaki po deszczu.
+    - Ale Miko nie poprawiał. Nie mówił "źle". Tylko rysował swoje linie obok, czyste, równe, piękne, i czekał.
+    - I Kajo spróbował jeszcze raz. Wolniej. Spokojniej.
+    - Linia wyszła trochę lepiej.
+    - I jeszcze raz. Jeszcze lepiej.
+    - Po dziesięciu minutach ogród wyglądał prawie jak wcześniej. Nie idealnie. Ale ładnie. Kajo narysował trzy linie, z których był naprawdę dumny.
+    - Ładne, powiedział Miko.
+    - To było jedno słowo. Ale Kajo poczuł się, jakby wygrał konkurs.
+    - I wtedy zaczął padać deszcz.
+    - Nie od razu. Najpierw jedna kropla. Potem druga. Spadały na liście sakury z cichym puk-puk-puk.
+    - Miko podniósł głowę. Powąchał.
+    - Deszcz, powiedział. I uśmiechnął się.
+    - A potem zrobił coś niesamowitego.
+    - Skoczył na gałąź. Z gałęzi na drugą gałąź. Z drugiej na trzecią. Szybko. Bardzo szybko. Jak akrobata w cyrku. Łapał się gałęzi rękami, przeskakiwał z konaru na konar, jakby las był jego placem zabaw.
+    - I zniknął między liśćmi.
+    - Miko! zawołał Kajo. Poczekaj!
+    - Miko nie poczekał. Małpki nie czekają, kiedy pada deszcz. Deszcz to zaproszenie do skakania.
+    - Kajo pobiegł za nim. Ścieżka prowadziła w dół, między bambusami. Deszcz padał coraz mocniej. Krople bębniły o bambusy jak palce o stół.
+    - Kamienie na ścieżce robiły się mokre. I śliskie.
+    - Bardzo śliskie.
+    - Kajo biegł. Kajo się pośliznął.
+    - A potem Kajo JEEEECHAŁ...
+    - SZUUUUUU!
+    - Mokra ścieżka z kamieni zamieniła się w zjeżdżalnię. Kajo jechał w dół na brzuchu, między bambusami, jak pingwin na lodowej górce, tyle że tu nie było lodu. Były mokre kamienie. I mech. I korzenie drzew.
+    - SZUUUUUU!
+    - Gałęzie muskały mu głowę. Liście wpadały do dzioba. Kajo próbował się zatrzymać, ale mokre kamienie nie słuchają pingwinów.
+    - Na końcu ścieżki nie było ściany. Nie było drzewa. Na końcu ścieżki było...
+    - PLUSK!
+    - Woda.
+    - Ciepła woda!
+    - GORĄCA woda!
+    - Kajo wpadł do jeziorka z takim impetem, że woda chlupnęła na wszystkie strony.
+    - Zanurzył się po czubek głowy. Woda była ciepła jak zupa. Cieplejsza niż cokolwiek, w czym Kajo pływał! Z wody unosiła się para.
+    - I wtedy poczuł ręce.
+    - Dużo rąk.
+    - Włochate ręce. Łapały go za skrzydełka. Za plecy. Za nóżki. Ciągnęły w górę.
+    - Kajo wystawił głowę z wody.
+    - I zobaczył oczy.
+    - Dużo oczu.
+    - Dookoła niego, w kłębach pary, siedziały małpki. Dużo małpek. Brązowe, z różowymi twarzami. I wszystkie patrzyły na Kaja z bardzo bliska.
+    - Kajo otworzył dziób. Ale nie zdążył nic powiedzieć.
+    - Bo małpki zaczęły go czyścić.
+    - Jedna małpka grzebała mu w piórach na głowie. Druga wycierała mu skrzydełko. Trzecia, czwarta, piąta, przeczesywały mu piórka na brzuchu, na plecach, na ogonie. Iskały. Głaskały. Wycierały. Osuszały.
+    - Jak w myjni samochodowej. Ale zamiast szczotek, dwadzieścia małpich rąk.
+    - Kajo był przerażony. Zupełnie przerażony. Próbował się wyrwać, ale małpki trzymały mocno. I były bardzo skoncentrowane. Jakby czyściły najcenniejszy skarb na świecie.
+    - MIKO! wrzasnął Kajo. MIKO!!!
+    - I wtedy na gałęzi nad jeziorkiem pojawił się Miko. Patrzył na Kaja i na małpki. I, po raz pierwszy, zaśmiał się. Głośno. Z całego serca.
+    - Zeskoczył i usiadł obok Kaja.
+    - 'To moi przyjaciele, powiedział Miko. Iskanie to ich sposób na powiedzenie "cześć". U nas to znaczy: lubię cię.'
+    - Nie mogą powiedzieć "cześć" normalnie?! zapytał Kajo, z małpią ręką nadal przeczesującą mu piórka na głowie.
+    - Mogą, powiedział Miko. Ale to by nie było wystarczająco ciepłe powitanie!
+    - Kajo przestał się szarpać. Popatrzył na małpki dookoła. Patrzyły na niego przyjaźnie. Uśmiechały się. Jedna mała małpka pogłaskała go po skrzydełku i przytuliła się.
+    - Kajo odetchnął.
+    - No dobrze. Może to nie było takie straszne. Było dziwne. Bardzo dziwne. Ale milutkie.
+    - Deszcz przestał padać. Słońce zachodzące za bambusami malowało niebo na pomarańczowo i fioletowo.
+    - Kajo siedział w gorącym źródle. Wokół niego siedziały małpki. Miko siedział obok. Nikt się nie spieszył. Nikt nie hałasował. Para unosiła się z wody jak dym z komina.
+    - Na lodowej wyspie woda była zawsze zimna. Tu woda przytulała.
+    - I wtedy, na ścieżkach między drzewami, zaczęły się zapalać światełka.
+    - Lampiony. Papierowe lampiony. Okrągłe, białe i pomarańczowe, na drewnianych słupkach. Jeden za drugim. Cała ścieżka rozświetliła się łagodnym, ciepłym blaskiem.
+    - Setki lampionów. Całe wzgórze lśniło.
+    - Kajo patrzył. I przypomniał sobie. Świecące rybki w morzu, kiedy był z Hugiem. Świetliki w dżungli, kiedy był z Edem. Gwiazdy nad sawanną, kiedy jechał na głowie Zuzy. Świecące drzewa w Australii, kiedy siedział z Kiki.
+    - I teraz, papierowe lampiony w Japonii.
+    - Wszystko świeci, pomyślał Kajo. Pod wodą, w dżungli, na niebie, w lesie i na ścieżkach.
+    - Ktoś te lampiony zrobił. Wyciął papier, włożył świeczkę. Nie dla siebie. Dla innych. Żeby inni mogli iść w ciemności i nie bać się.
+    - Kajo popatrzył na Miko. Miko, który nie krzyknął na Kaja za ogród. Który dał mu grabki i nauczył rysować. Którego przyjaciele powitali Kaja dwudziestoma rękami naraz.
+    - Miko siedział w ciepłej wodzie i patrzył na lampiony. Wyglądał na kogoś, dla kogo bycie miłym jest jak oddychanie. Po prostu to robi.
+    - Na skałach przy brzegu czekał Hugo. Wielki i spokojny na tle fioletowego nieba.
+    - Kajo stanął przed Mikiem. I ukłonił się. Powoli. Delikatnie. Nie za głęboko jak pierwszym razem. Jak drzewo, kiedy wieje wiatr. Lekko.
+    - Miko ukłonił się w odpowiedzi.
+    - Kajo wskoczył do morza i popłynął do Huga.
+    - Hugo! zawołał. Tam są małpki! I kąpią się w gorącej wodzie! I zepsułem ogród! I zjechałem na brzuchu z całej góry! I wpadłem do wody! I małpki mnie złapały i iskały! I Miko się ze mnie śmiał! I lampiony!
+    - Hugo poczekał, aż Kajo nabierze oddechu.
+    - A co cię najbardziej zaskoczyło?
+    - Kajo pomyślał.
+    - Że Miko nie krzyknął, powiedział. Ani na mnie za ogród. Ani na małpki za iskanie. Nigdy nie krzyczy. I wszystko jest w porządku.
+    - Hugo uśmiechnął się.
+    - Mądrzejszy wracasz, powiedział.
+    - Niż wyjechałem, dokończył Kajo. Ale tym razem wracam też grzeczniejszy. I najczystszy w życiu.
+    - I popłynęli w noc. A za nimi, na brzegu Japonii, tysiące lampionów świeciło w ciemności. Jak gwiazdy, które ktoś postawił na ziemi.
+    - A teraz, na koniec przygody, Kajo chciałby ci opowiedzieć kilka ciekawostek o swoim nowym przyjacielu Miko.
+    - Czy wiesz, że makaki japońskie naprawdę kąpią się w gorących źródłach? Tak jak Miko i Kajo! W Japonii, w miejscu zwanym Jigokudani, małpki siedzą w ciepłej wodzie, kiedy dookoła leży śnieg. Wyglądają wtedy jak małe, puchate kulki w wielkiej wannie!
+    - Czy wiesz, że makaki japońskie żyją najdalej na północ ze wszystkich małp na świecie? Mieszkają w miejscach, gdzie pada śnieg i jest naprawdę zimno. Dlatego nazywa się je "śnieżnymi małpami".
+    - Czy wiesz, że makaki potrafią uczyć się od siebie nawzajem? Na japońskiej wyspie Koshima młoda małpka zaczęła myć słodkie ziemniaki w wodzie, żeby pozbyć się piasku. Inne małpki ją obserwowały, i też zaczęły tak robić. Z czasem ten zwyczaj przekazywały sobie kolejne pokolenia. Mądraki!
+    - I jeszcze jedno. Czy wiesz, że makaki naprawdę się iskają? To nie tylko czyszczenie futra, to ich sposób na budowanie przyjaźni i spokoju w grupie. Bliskie sobie małpki często iskają się nawzajem.
+    - To był piąty odcinek przygód Pingwinka Kaja. Kajo spotkał małpkę Miko i nauczył się, że bycie grzecznym to nie reguły, to robienie czegoś dobrego dla innych, bo chcesz, nie bo musisz. I że dwadzieścia małpich rąk to przerażające. Ale ciepłe.
+    - Ale podróż trwa dalej.
+    - W następnym odcinku Kajo trafi do wielkiego, zielonego lasu, gdzie drzewa rosną tak wysoko, że nie widać nieba. Spotka tam kogoś kolorowego, głośnego i bardzo gadatliwego. Kogoś, kto mówi tak dużo, że aż zapomina słuchać.
+    - Ale o tym następnym razem.
+    - Do następnej przygody, mały odkrywco!
+  hi:
+    1:
+    - कायो पेंगुइन, नन्हा पेंगुइन, बड़ी दुनिया!
+    - और आज, पहला रोमांच।
+    - कायो और व्हेल हूगो।
+    - यह है कायो। कायो एक नन्हा पेंगुइन है। उसका कोट काला है, पेट सफ़ेद है, और दो छोटे पंख हैं जिन्हें वह तब फड़फड़ाता है जब खुश होता है। और कायो अक्सर ही खुश रहता है।
+    - कायो एक बर्फ़ीले द्वीप पर रहता है। बहुत, बहुत दूर, दुनिया के सबसे निचले छोर पर। इतना दूर कि वहाँ कोई इंसान नहीं रहता। बस पेंगुइन, बर्फ़, हिम और समुद्र।
+    - कायो का द्वीप सफ़ेद है और चमकता है। जब उस पर सूरज की रोशनी पड़ती है, तो वह हीरे की तरह झिलमिलाता है। चारों ओर समुद्र है। एक विशाल, नीला समुद्र। और आसमान। एक विशाल, नीला आसमान। कभी-कभी बताना मुश्किल हो जाता है कि समुद्र कहाँ ख़त्म होता है और आसमान कहाँ शुरू।
+    - कायो वहाँ माँ, पापा, दादी रोज़ा और दादा स्तेफ़न के साथ रहता है। और बहुत-बहुत सारे दूसरे पेंगुइनों के साथ। द्वीप पर इतने पेंगुइन हैं कि जब वे एक साथ खड़े होते हैं, तो दूर से देखने पर एक बड़ा काला-सफ़ेद कालीन जैसा लगता है।
+    - हर सुबह, जब सूरज समुद्र के पीछे से झाँकता है, सारे पेंगुइन किनारे पर खड़े हो जाते हैं। वे कतार में खड़े होते हैं, छोटे सिपाहियों की तरह सीधे, और सूरज को उगते हुए देखते हैं। पहले आसमान गुलाबी होता है। फिर नारंगी। फिर सुनहरा। और जब सूरज की पहली किरण पानी को छूती है, छपाक! छपाक! छपाक! सारे पेंगुइन नाश्ता पकड़ने के लिए समुद्र में कूद पड़ते हैं।
+    - यही कायो के दिन का सबसे पसंदीदा हिस्सा है।
+    - कायो को मछली पसंद है। उसे चाँदी जैसी मछलियाँ सबसे ज़्यादा पसंद हैं, छोटी, तेज़ वाली। उन्हें पानी के नीचे पीछा करना पड़ता है, बाएँ, दाएँ, बाएँ, दाएँ, तब जाकर एक पकड़ में आती है। कायो के पापा एक साथ पाँच मछलियाँ पकड़ लेते हैं। दादी रोज़ा कहती हैं कि यह बस दिखावा है। कायो एक पकड़ पाता है। लेकिन हमेशा सबसे स्वादिष्ट वाली।
+    - नाश्ते के बाद, पेंगुइन वापस किनारे पर आ जाते हैं। वे अपने पंख सुखाते हैं। बातें करते हैं। झपकी लेते हैं। पापा ऐसे चुटकुले सुनाते हैं जिन पर सिर्फ़ पापा ही हँसते हैं। माँ चाची हेलेना से मौसम के बारे में बात करती हैं। दादा स्तेफ़न अपनी पसंदीदा चट्टान पर बैठते हैं और कहते हैं कि पहले समुद्र ज़्यादा ठंडा हुआ करता था। और कायो? कायो झपकी नहीं लेता। कायो पापा के चुटकुले नहीं सुनता। कायो किनारे पर खड़ा होकर देखता है। कायो दूसरों से ज़्यादा दूर तक देखता है। बहुत दूर, लहरों के पार, एक रेखा है। एक पतली, सीधी रेखा जहाँ समुद्र आसमान से मिलता है। माँ कहती हैं कि वह क्षितिज है। "माँ, क्षितिज के उस पार क्या है?" कायो पूछता है। "समुद्र," माँ कहती हैं। "और समुद्र के उस पार?" "और समुद्र," माँ अपने पंख सँवारते हुए कहती हैं। "और उस समुद्र के उस पार?" "कायो, अपनी मछली खाओ। ठंडी हो रही है।" मछलियाँ ठंडी नहीं होतीं, क्योंकि वे पहले से ही ठंडी हैं। पर कायो कुछ नहीं कहता। वह बस क्षितिज को देखता रहता है। क्योंकि कायो को लगता है कि वहाँ कुछ और भी है। कुछ ऐसा जो द्वीप पर किसी ने कभी नहीं देखा।
+    - एक सुबह, कायो सबसे पहले उठ गया। दादा स्तेफ़न से भी पहले। और दादा स्तेफ़न बहुत जल्दी उठते हैं। सूरज अभी भी क्षितिज के पीछे सो रहा था। आसमान एक तरफ़ गहरा बैंगनी था और दूसरी तरफ़ हल्का नीला। चारों ओर शांति थी। इतनी शांति कि कायो समुद्र की साँसें सुन सकता था। क्योंकि समुद्र साँस लेता है। लहरें अंदर आती हैं, साँस अंदर। लहरें बाहर जाती हैं, साँस बाहर। कायो ने सोते हुए पेंगुइनों को देखा। माँ को। पापा को। दादी रोज़ा को, जो धीरे-धीरे खर्राटे ले रही थीं। फिर उसने क्षितिज को देखा। आज मैं पहले से कहीं ज़्यादा दूर तैरूँगा, उसने सोचा। और चुपचाप, पंखों के सिरों पर चलते हुए, वह किनारे की ओर बढ़ा। पानी ठंडा था। पर पेंगुइनों को कोई फ़र्क़ नहीं पड़ता। पेंगुइनों को ठंडा पानी बहुत भाता है। कायो बिना ज़रा भी आवाज़ किए समुद्र में फिसल गया। और तैरने लगा।
+    - वह तैरता गया, तैरता गया। उसने अपने छोटे पंख जितनी तेज़ी से हो सका फड़फड़ाए। वह जाने-पहचाने ठिकानों से गुज़रा। वह बड़ी चट्टान जहाँ सील सोती हैं। वह हिमशैल जो नाक जैसा दिखता है। फिर वह और आगे तैरा। वहाँ जहाँ वह पहले कभी नहीं गया था। उसके पीछे द्वीप छोटा होता गया। पहले पेंगुइन दिखने बंद हुए। फिर चट्टानें नहीं दिखीं। फिर द्वीप एक सफ़ेद बिंदु बन गया। और फिर... ग़ायब हो गया। कायो रुक गया। उसने चारों ओर देखा। चारों ओर समुद्र था। सिर्फ़ समुद्र। कोई द्वीप नहीं। कोई चट्टान नहीं। कोई पेंगुइन नहीं। बस कायो, समुद्र और आसमान। शांति थी। बहुत गहरी शांति। कायो को थोड़ा छोटा महसूस हुआ। दरअसल, उसे बहुत ही छोटा महसूस हुआ। शायद मुझे वापस लौट जाना चाहिए, उसने सोचा। पर "वापस" था कहाँ? हर तरफ़ एक जैसा दिखता था। कायो का दिल तेज़ी से धड़कने लगा।
+    - और तभी, उसने कुछ सुना। एक नीची, गहरी आवाज़। मानो समुद्र ने दुनिया का सबसे बड़ा ढोल बजाया हो। बूऊऊम।
+    - पानी काँप उठा। कायो भी काँप उठा। पर डर से नहीं। जिज्ञासा से।
+    - और तभी उसने कुछ विशाल देखा। ठीक उसके सामने, गहराई से, एक परछाईं धीरे-धीरे ऊपर उठ रही थी। पहले वह पानी के नीचे एक गहरे धब्बे जैसी थी। फिर वह बड़ी हुई। और बड़ी। और बड़ी। वह विशाल थी। हिमशैल से भी बड़ी। दादा स्तेफ़न की पूरी पसंदीदा चट्टान से भी बड़ी। उस हर चीज़ से बड़ी जो कायो ने कभी देखी थी। वह गहरे भूरे रंग की और चिकनी थी। और वह धीरे-धीरे चल रही थी, मानो उसके पास दुनिया भर का समय हो। वह एक व्हेल थी। "नमस्ते!" कायो ने पुकारा। "मैं कायो हूँ!" व्हेल ने जवाब नहीं दिया। वह बस आगे तैरती रही, धीरे और शांत, मानो कायो वहाँ था ही नहीं। "अरे! मैं यहाँ नीचे हूँ!" कायो ने और ज़ोर से चिल्लाया। व्हेल ने देखा तक नहीं। शायद उसने सुना नहीं। या शायद उसके पास ज़्यादा ज़रूरी काम थे।
+    - कायो ने उसके बगल में तैरने की कोशिश की। पर व्हेल इतनी विशाल थी, और कायो इतना नन्हा। व्हेल के पंख के बगल में कायो ऐसा दिखता था जैसे बस के बगल में एक चींटी। बस इतना कि कायो को पता ही नहीं था कि बस क्या होती है। पर अगर पता होता, तो उसने बिलकुल यही सोचा होता। व्हेल ने अपनी पूँछ एक आलसी झटका दिया, और कायो हवा में पत्ते की तरह घूम गया। एक, दो, तीन चक्कर। "ऊ-ऊ-ऊ!" कायो ने कहा, पानी में गोल-गोल घूमते हुए। जब वह घूमना बंद हुआ, तब तक व्हेल और दूर जा चुकी थी। पर कायो ने हार नहीं मानी। क्योंकि कायो बहुत जिज्ञासु था। और जिज्ञासु नन्हे पेंगुइनों को आसानी से रोका नहीं जा सकता। वह व्हेल के पीछे तैरा। उसने पूरी ताक़त से अपने पंख फड़फड़ाए। व्हेल धीरे तैर रही थी, पर व्हेल की धीमी रफ़्तार पेंगुइन के लिए तेज़ होती है।
+    - 'और तभी व्हेल सतह पर आने लगी। उसकी विशाल पीठ पानी से एक द्वीप की तरह ऊपर उठी। और ठीक ऊपर, एक छेद। एक बड़ा, गोल छेद। कायो को पता नहीं था कि वह क्या है। वह पास तक तैरा। उसने अपना सिर टेढ़ा किया। उसने छेद के अंदर झाँका। और तभी, पफ़्फ़्फ़्फ़्फ़ूऊऊऊ! व्हेल ने हवा बाहर फेंकी। पानी और धुंध का एक विशाल फ़व्वारा आसमान में उछल गया। और उसके साथ कायो भी। "वूऊऊऊ!" कायो चिल्लाया, पानी के फ़व्वारे पर ऊँचे, बहुत ऊँचे उड़ते हुए। वह सीलों से ऊँचा उड़ा, हिमशैलों से ऊँचा, समुद्री चिड़ियों से भी ऊँचा! एक पल के लिए उसने सब कुछ देखा, समुद्र एक विशाल नीले नक़्शे जैसा। कहीं बहुत दूर, उसके द्वीप का सफ़ेद बिंदु। और फिर, वह गिरने लगा। छपाक! वह एक नन्हे काले-सफ़ेद बम की तरह पानी में जा गिरा। वह गहरे डूब गया। फिर वह वापस सतह पर उभरा, हाँफता और पलकें झपकाता हुआ। और उसने एक आँख देखी। एक विशाल, गहरी, समझदार आँख। व्हेल सीधे उसी को देख रही थी। बहुत पास से। उस आँख में कुछ गर्मजोशी थी। कुछ ऐसा जो कह रहा था: मैं तुम्हें देख रहा हूँ।'
+    - '"तुम बहुत छोटे हो," व्हेल ने कहा, एक नीची, गहरी आवाज़ में। ऐसी आवाज़ जिसे कानों से सुनने से पहले पेट में महसूस करते हो। "और तुम बहुत बड़े हो," कायो ने कहा। "यह सच है," व्हेल ने कहा। "मैं हूगो हूँ।" "और मैं कायो हूँ!" कायो ने कहा। और उसने अपने पंख फड़फड़ाए, क्योंकि खुश होने पर वह यही करता था। "मैं वहाँ रहता हूँ, उस द्वीप पर। सफ़ेद वाले पर। और तुम? तुम कहाँ रहते हो?" हूगो एक पल के लिए चुप रहा। व्हेल अपने जवाबों में जल्दबाज़ी नहीं करतीं। "मैं हर जगह रहता हूँ," हूगो ने आख़िरकार कहा। "समुद्र मेरा घर है। पूरा समुद्र।"'
+    - कायो को लगा कि यह उसकी सुनी हुई सबसे अद्भुत बात है। "हर जगह?" कायो फुसफुसाया। "क्या तुमने सब कुछ देखा है?" "मैंने बहुत कुछ देखा है," हूगो ने कहा। "गर्म समुद्र जहाँ पानी हरी चाय जैसा होता है। और ठंडे समुद्र जहाँ पानी के नीचे क्रिस्टल जैसे बर्फ़ के लटकन झूलते हैं। मैंने मूँगे की चट्टानें देखी हैं जो पानी के नीचे के बग़ीचों जैसी लगती हैं, गुलाबी, बैंगनी, पीली। मैंने गहरा अँधेरा देखा है, जहाँ मछलियाँ अपने सिर पर रोशनी लेकर तैरती हैं। मैंने ताड़ के पेड़ों वाले द्वीप देखे हैं, और पेंगुइनों वाले द्वीप भी।" "ताड़ के पेड़ों वाले द्वीप?" कायो को नहीं पता था कि ताड़ के पेड़ क्या होते हैं। पर यह सुनने में अद्भुत लगा। "ताड़ के पेड़ क्या होते हैं?" "ऊँचे पेड़," हूगो ने कहा। "वे गर्म द्वीपों पर उगते हैं। उनका तना लंबा और भूरा होता है, और बिलकुल ऊपर, बड़ी हरी पत्तियाँ। छतरियों की तरह।" "पेड़ों पर छतरियाँ?" कायो को यक़ीन ही नहीं हुआ। "और उन द्वीपों पर," हूगो ने आगे कहा, "रेत होती है। महीन, मुलायम रेत। बर्फ़ और हिम नहीं। रेत। और वहाँ गर्मी होती है। इतनी गर्मी कि गरम रहने के लिए तुम्हें दूसरे पेंगुइनों से सटकर खड़े होने की ज़रूरत नहीं पड़ती।" "सटकर खड़े होने की ज़रूरत नहीं?" कायो की चोंच हैरानी से खुली रह गई। कायो के द्वीप पर, सटकर खड़े होना ज़िंदगी और मौत का सवाल था।
+    - हूगो मुस्कुराया। व्हेल की मुस्कान धीमी और बहुत चौड़ी होती है। जब व्हेल मुस्कुराती है, तो वह उसके चेहरे पर सूरज उगने जैसा होता है। "आओ," हूगो ने कहा। "मैं तुम्हें कुछ दिखाता हूँ।" और हूगो कायो को एक छोटी यात्रा पर ले गया। वे साथ-साथ समुद्र में तैरे। हूगो धीरे तैरा ताकि कायो साथ रह सके। कभी-कभी कायो हूगो की पीठ पर खड़ा हो जाता और जहाज़ की तरह सवारी करता। हूगो को कोई एतराज़ नहीं था। दरअसल, अच्छा लगा। बहुत समय से कोई उस पर खड़ा नहीं हुआ था। हूगो ने कायो को एक हिमशैल दिखाया जो क़िले जैसा था। मीनारों और एक द्वार के साथ। और कुछ ऐसा भी जो झंडे जैसा दिखता था, पर वह बस एक बर्फ़ का लटकन था। "वह क़िला देख रहे हो?" हूगो ने कहा। "सौ साल बाद, यह यहाँ नहीं होगा। बर्फ़ बदलती रहती है। कुछ भी एक जैसा नहीं रहता।"
+    - फिर हूगो ने धीरे से गोता लगाया और कायो को पानी के नीचे बुलाया। "देखो," उसने कहा। और कायो ने ऐसी मछलियाँ देखीं जो चमक रही थीं। वे सचमुच चमक रही थीं! नीली और हरी रोशनी से। वे अँधेरे पानी में जीते-जागते तारों की तरह तैर रही थीं।
+    - '"क्यों चमकती हैं ये?" कायो ने पूछा, क्योंकि उसे तुरंत जानना था। "क्योंकि गहराई में अँधेरा होता है," हूगो ने कहा। "इसलिए वे अपनी रोशनी अपने साथ लेकर चलती हैं। समझदारी है न?" कायो को यह दुनिया की सबसे समझदारी भरी बात लगी।'
+    - 'फिर हूगो उसे समुद्र के उस छोर तक ले गया। उस जगह जहाँ समुद्र अपना रंग बदलता था। एक तरफ़ वह गहरा नीला था। ठंडा। जाना-पहचाना। दूसरी तरफ़, हरा। और हवा भी अलग थी। ज़्यादा गर्म। "यह रंग क्यों बदलता है?" कायो ने पूछा। "क्योंकि वहाँ ज़्यादा गर्मी है," हूगो ने कहा। "वहीं से एक और दुनिया शुरू होती है। वहाँ दूसरे जानवर रहते हैं। दूसरी मछलियाँ। दूसरी चिड़ियाँ। वह सब कुछ जिसके बारे में तुम अभी नहीं जानते... वहीं है।" कायो हूगो की पीठ पर खड़ा होकर हरे समुद्र को देखता रहा। उसने अपने चेहरे पर गर्म हवा महसूस की। उसका मन और आगे तैरने का हुआ। उसका सचमुच, सचमुच मन हुआ। पर तभी उसे माँ का ख़याल आया। जो शायद किनारे पर खड़ी, उसकी राह देख रही होंगी। और पापा का। जो शायद चिंता न करने का दिखावा कर रहे होंगे, पर चिंता कर रहे होंगे। और दादी रोज़ा का, जो ज़रूर कहेंगी: मैंने कहा था न, इस छोटे के दिमाग़ में हमेशा बहुत ज़्यादा ख़याल रहते हैं। और नाश्ते का। क्योंकि नन्हे पेंगुइनों को, चाहे कितने ही जिज्ञासु क्यों न हों, खाना तो चाहिए ही।'
+    - '"मुझे वापस जाना होगा," कायो ने धीरे से कहा। "मुझे पता है," हूगो ने कहा। एक पल के लिए वे चुप रहे। समुद्र धीरे-धीरे गुनगुनाता रहा। "हूगो?" कायो ने कहा। "हाँ?" "क्या तुम कभी यहाँ वापस आओगे?" "मैं हर जगह तैरता हूँ," हूगो ने कहा। "पर मैं हमेशा वापस आता हूँ। समुद्र गोल है। हर चीज़ लौटकर आती है।" "मैं भी वापस आऊँगा," कायो ने कहा। "और एक दिन मैं उस पार तैरूँगा। जहाँ हरा समुद्र है।" हूगो ने कायो को देर तक देखा। अपनी विशाल, समझदार आँख से। "मुझे तुम पर यक़ीन है, नन्हे पेंगुइन," उसने कहा। "फिर मिलेंगे, बड़ी व्हेल!" कायो ने कहा। "फिर मिलेंगे, कायो," हूगो ने कहा। और कायो हूगो की पीठ से समुद्र में कूद गया।'
+    - और कायो वापस तैरने लगा। अब उसे पता था कि किस दिशा में जाना है। हूगो ने उसे सिखाया था कि सूरज से रास्ता कैसे ढूँढते हैं। सूरज एक तरफ़ उगता है और दूसरी तरफ़ डूबता है। घर के रास्ते जैसा सीधा। वह तैरता गया, तैरता गया। उसने अपने पंख फड़फड़ाए। और अचानक, उसने समुद्र पर एक सफ़ेद बिंदु देखा। बिंदु बड़ा हुआ। और बड़ा। वह उसका द्वीप था! सफ़ेद और चमकता हुआ। और किनारे पर खड़े पेंगुइन। और बिलकुल छोर पर खड़ी थीं माँ। "कायो!" माँ ने पुकारा। "तुम कहाँ चले गए थे?! मैं कितनी चिंतित थी!" पापा उनके बगल में खड़े थे, चेहरा ऐसा बनाए जैसे कुछ सख़्त कहना चाहते हों, पर कह नहीं पा रहे थे, क्योंकि वे इस बात से बहुत खुश थे कि कायो वापस आ गया। "मैं बहुत दूर तैर गया था, माँ," कायो ने कहा। "और मैं एक व्हेल से मिला। उसका नाम हूगो है। और वह हर जगह रहता है!"
+    - माँ ने कायो को देखा। "हर जगह?" उन्होंने कहा। "हर जगह," कायो ने कहा। "उसने मुझे बर्फ़ का बना एक क़िला दिखाया। और चमकती मछलियाँ। और एक जगह जहाँ समुद्र रंग बदलता है!" पापा ने अपना सिर खुजाया। "समुद्र रंग बदलता है?" उन्होंने कहा। "हाँ! क्योंकि वहाँ ज़्यादा गर्मी है। और पेड़ों पर छतरियाँ उगती हैं!" दादी रोज़ा ने दादा स्तेफ़न को देखा। दादा स्तेफ़न ने दादी रोज़ा को देखा। "इस छोटे की कल्पना बहुत ज़्यादा है," दादी ने कहा। "या डर बहुत कम," दादा ने कहा। पर वे मुस्कुराए।
+    - माँ ने कायो को गले लगाया। "पर अभी के लिए, तुम यहीं रहते हो," उन्होंने कहा। "और यह अच्छा है, क्योंकि नाश्ता इंतज़ार कर रहा है।" "क्या मुझे दोगुना हिस्सा मिल सकता है?" कायो ने पूछा। "व्हेल तक तैरना मेहनत का काम है।" "तुम्हें तिगुना हिस्सा मिल सकता है," माँ ने कहा। "पर उसके बाद, तुम कहीं नहीं जाओगे।" उस दिन कायो ने पहले से कहीं ज़्यादा मछली खाई। फिर वह एक गर्म चट्टान पर लेट गया और बादलों को देखने लगा। एक बादल व्हेल जैसा दिख रहा था।
+    - उस शाम, जब बाक़ी पेंगुइन सो चुके थे, कायो किनारे पर खड़ा था। समुद्र अँधेरा और शांत था। तारे पानी में झलक रहे थे। कहीं वहाँ, बहुत दूर, हूगो तैर रहा था। शायद वह किसी मूँगे की चट्टान से गुज़र रहा हो। शायद वह ताड़ के पेड़ों वाले किसी द्वीप को देख रहा हो। कायो मुस्कुराया। उसे अभी नहीं पता था कि वह दोबारा कब निकलेगा। पर उसे पता था कि निकलेगा ज़रूर। क्योंकि वहाँ, क्षितिज के उस पार, एक पूरी बड़ी दुनिया है। और वह उसका इंतज़ार कर रही है। कायो खुश था। उसका एक नया दोस्त था। और उसके पास खोजने को एक पूरी दुनिया थी।
+    - और अब, इस रोमांच के ख़त्म होने से पहले, कायो तुम्हें अपने नए दोस्त हूगो के बारे में कुछ मज़ेदार बातें बताना चाहता है। क्या तुम जानते हो कि व्हेल पूरी धरती के सबसे बड़े जानवर हैं? एक नीली व्हेल, हूगो जैसी, तीस मीटर लंबी हो सकती है। यह एक के पीछे एक खड़ी तीन बसों जितनी लंबी है! और इसका वज़न पच्चीस हाथियों जितना होता है! क्या तुम जानते हो कि व्हेल हवा में साँस लेती हैं, बिलकुल तुम्हारी तरह? इसीलिए उन्हें सतह पर आना पड़ता है। और जब वे अपनी पीठ के छेद से हवा बाहर फेंकती हैं, वही छेद जिसने कायो को उड़ा दिया था, तो धुंध और पानी का एक विशाल फ़व्वारा बनता है जिसे तुम दूर से देख सकते हो! क्या तुम जानते हो कि व्हेल गाती हैं? सचमुच गाती हैं! व्हेल ऐसी आवाज़ें निकालती हैं जो गानों जैसी होती हैं। और वे गाने पानी के नीचे सैकड़ों किलोमीटर तक सुने जा सकते हैं। जब हूगो ने कायो से उस गहरी आवाज़ में बात की, व्हेल की आवाज़ बिलकुल ऐसी ही होती है। और क्या तुम जानते हो कि व्हेल के भी पक्के दोस्त होते हैं? एक व्हेल समुद्र में तैरती है, दूसरी व्हेल से मिलती है, और वे साथ तैरने लगती हैं, बस इसलिए कि वे एक-दूसरे को पसंद करती हैं। बिलकुल कायो और हूगो की तरह। और एक आख़िरी बात। क्या तुम जानते हो कि व्हेल बहुत, बहुत लंबे समय तक जीती हैं? कुछ तो दो सौ साल तक! तो हूगो को वह समय याद हो सकता है जब तुम्हारी परदादी की परदादी नन्ही थीं। यह सचमुच बहुत बूढ़ी व्हेल है!
+    - यह था पेंगुइन कायो के रोमांच का पहला अध्याय। कायो व्हेल हूगो से मिला और उसने देखा कि क्षितिज के उस पार एक पूरी बड़ी दुनिया बसी है। पर यह तो बस शुरुआत है। अगले अध्याय में, कायो किसी बहुत ख़ास से मिलेगा। किसी बहुत, बहुत बड़े से। खंभों जैसी टाँगों और इतनी लंबी नाक वाले कि वह ज़मीन तक पहुँचती है। किसी ऐसे से जो कभी, कभी नहीं भूलता। पर वह कहानी अगली बार।
+    - अगले रोमांच तक, नन्हे खोजी!
+    - समाप्त।
+    2:
+    - कायो पेंगुइन, नन्हा पेंगुइन, बड़ी दुनिया!
+    - और आज, जंगल में एक रोमांच।
+    - कायो और हाथी एड।
+    - क्या तुम्हें कायो याद है? कायो एक नन्हा पेंगुइन है जो एक बर्फ़ीले द्वीप पर रहता है, बहुत, बहुत दूर, दुनिया के सबसे निचले छोर पर। उसका कोट काला है, पेट सफ़ेद है, और दो छोटे पंख हैं जिन्हें वह तब फड़फड़ाता है जब खुश होता है।
+    - कायो का एक दोस्त है। व्हेल हूगो। हूगो हर जगह रहता है, क्योंकि समुद्र ही उसका घर है। और हूगो ही कायो को एक सफ़र पर ले गया।
+    - वे एक हरे समुद्र से होकर तैरे। हूगो धीरे तैर रहा था, और कायो उसकी पीठ पर ऐसे खड़ा था जैसे जहाज़ पर कप्तान।
+    - '"वहाँ देखो," हूगो ने कहा, और अपने विशाल सिर से किनारे की ओर इशारा किया। कायो ने एक समुद्र तट देखा। पर अपने द्वीप वाले तट जैसा नहीं। न बर्फ़। न हिम। सिर्फ़ रेत। सुनहरी, मुलायम रेत। और भूरे तनों वाले पेड़, जिनकी बड़ी हरी पत्तियाँ बिलकुल ऊपर थीं।'
+    - '"क्या वे पेड़ों पर छतरियाँ हैं?" कायो ने पूछा। "ताड़ के पेड़," हूगो ने कहा। "जाओ," हूगो ने कहा। "मैं इंतज़ार करूँगा। मैं किनारे पर नहीं आ सकता। मैं बहुत बड़ा हूँ।" "और वहाँ क्या है?" कायो ने पूछा, ताड़ के पेड़ों के पीछे पेड़ों की दीवार को देखते हुए। "मुझे नहीं पता," हूगो ने कहा। "मैं वहाँ कभी नहीं गया। मैं एक व्हेल हूँ। हम ज़मीन पर नहीं चलते।" और हूगो के चेहरे पर वही बड़ी, धीमी मुस्कान आ गई। "पर तुम जा सकते हो।"'
+    - कायो हूगो की पीठ से कूदा और रेत पर उतरा। और उसे तुरंत कुछ अजीब-सा लगा। रेत गर्म थी! उसके पैरों के नीचे! कायो के द्वीप पर सब कुछ ठंडा था। पर यहाँ रेत किसी गले लगने जैसी गर्म थी। कायो एक पैर पर खड़ा हुआ। फिर दूसरे पर। फिर पहले वाले पर। वह तय ही नहीं कर पा रहा था कि किस पैर को गर्मी मिलनी चाहिए। यह बहुत मुश्किल सवाल था। और कायो ने इसका जवाब कभी नहीं दिया, क्योंकि अचानक उसने ताड़ के पेड़ों के पीछे कुछ देखा। कुछ हरा। घना। गहरा। एक जंगल।
+    - पास से, जंगल एक हरी दीवार जैसा दिख रहा था। पत्ते, टहनियाँ, बेलें, फूल, सब उलझे और घने। और आवाज़ों से भरा हुआ। कायो के द्वीप पर शांति रहती थी। समुद्र की सरसराहट और समुद्री चिड़ियों की पुकार, बस इतना ही। पर यहाँ? चिड़ियाँ चहचहा रही थीं, पत्तों में कुछ सरसरा रहा था, कायो के कान के पास कुछ भिनभिना रहा था। और गंध। एक साथ हज़ार गंध। कायो जंगल के किनारे खड़ा होकर सूँघने लगा। उसके द्वीप पर मछली की गंध आती थी। यहाँ हर चीज़ की गंध आती थी।
+    - और तभी उसने एक पगडंडी देखी। एक बहुत पतली पगडंडी। पगडंडी पतली है, कायो ने सोचा। इतनी पतली कि कोई बड़ा जानवर इस पर समा ही नहीं सकता। और अगर कोई बड़ा जानवर नहीं समा सकता, तो यह सुरक्षित है। कायो को यह सोच बहुत समझदार लगी। और वह बहुत, बहुत ग़लत थी। पर कायो को अभी यह पता नहीं था। उसने पगडंडी पर क़दम रखा। वह और गहरे, और गहरे जाता गया। पगडंडी बाएँ मुड़ी, फिर दाएँ। ऊपर पत्तों की छत टँगी थी। दोनों तरफ़ कायो जितने ऊँचे फ़र्न उगे थे। यह किसी जादुई बग़ीचे में टहलने जैसा था।
+    - और तभी चिड़ियाँ चुप हो गईं। सब एक साथ। सन्नाटा छा गया। तूफ़ान से पहले जैसा सन्नाटा। कड़ाक! कहीं दूर, एक टहनी टूटी। फिर एक और। कड़ाक! कड़ाक! कड़ाक! ज़मीन काँपने लगी। पेड़ झूमने लगे। कुछ आ रहा था। कुछ विशाल। और वह सीधे कायो की तरफ़ आ रहा था।
+    - कायो ने घबराकर घूँट निगला। यह पगडंडी तो बड़े जानवरों के लिए बहुत पतली होनी चाहिए थी, उसने सोचा। और तभी उसने उन्हें देखा। पहले, दो विशाल सलेटी खंभे। उसे एक पल लगा यह समझने में कि वे टाँगें थीं। उसके सामने एक हाथी खड़ा था। नहीं, एक हाथी! इतना बड़ा कि कायो को उसके कान देखने के लिए अपना सिर पूरा पीछे झुकाना पड़ा। और कान विशाल थे। दो बड़े कंबलों जैसे।
+    - और उसके पीछे, और भी हाथी। एक पूरा झुंड। बड़े और छोटे। एक हाथी का बच्चा इतना छोटा था कि वह अपनी माँ के बगल में चल रहा था, अपनी सूँड़ से उसकी पूँछ पकड़े हुए। जो पगडंडी बड़े जानवरों के लिए बहुत पतली होनी चाहिए थी, वह हाथियों के झुंड के लिए एकदम सही थी। हाथी बस चलते थे, और जंगल रास्ता छोड़ देता था।
+    - कायो पगडंडी के बीचोंबीच खड़ा था। एक नन्हा, काला-सफ़ेद पेंगुइन एक विशाल, सलेटी हाथी के सामने। जैसे पहाड़ के सामने एक कंकड़। बड़े हाथी ने अपनी सूँड़ उठाई और हवा सूँघी। फिर उसने अपना सिर नीचे किया और कायो को देखा। और तभी कायो ने आँख के कोने से कुछ देखा। ठीक पगडंडी के ऊपर। कुछ विशाल, कुंडली मारे हुए। पहले तो वह टहनी जैसा लगा। पर टहनियाँ हिलती नहीं हैं। वह एक अजगर था। एक विशाल, मोटा, हरा-भूरा अजगर। रस्सी की तरह कुंडली मारे हुए। और इंतज़ार करता हुआ। कायो ने अजगर से हाथियों की ओर देखा। अजगर हाथियों को देख रहा था। हाथी अजगर को नहीं देख पा रहे थे। और कायो समझ गया। अजगर हाथी के बच्चे का इंतज़ार कर रहा था।
+    - कायो ने सोचा नहीं। उसने वही किया जो उसके दिल ने कहा। "सावधान!" वह जितनी ज़ोर से चिल्ला सकता था, चिल्लाया। "पेड़ पर! ऊपर देखो!" और उसने अपने पंख पागलों की तरह फड़फड़ाए। बड़े हाथी ने ऊपर देखा। उसने अजगर को देखा। उसने अपनी सूँड़ आसमान की ओर ऊँची उठाई, और चिंघाड़ा। कायो ने इतनी तेज़ आवाज़ पहले कभी नहीं सुनी थी। और तभी बाक़ी हाथी भी चिंघाड़े। सब एक साथ। जंगल हिल उठा। पेड़ों से पत्ते गिरने लगे। और अजगर? वह गीली रस्सी की तरह टहनी से नीचे गिर पड़ा। धप्प! उसने सात ग़ुस्सैल हाथी देखे, और एक सेकंड में झाड़ियों में ग़ायब हो गया। कोई भी अजगर अपनी ज़िंदगी में इतनी तेज़ी से नहीं भागा था।
+    - बड़ा हाथी कायो की ओर मुड़ा। धीरे से। नरमी से। उसने अपना विशाल सिर नीचे किया। उसकी आँख, गहरी, गर्म, समझदार, कायो की आँखों की ऊँचाई पर आ गई। "तुमने..." हाथी ने गहरी आवाज़ में कहा। "तुमने अभी मेरे पोते की जान बचाई है।" "मैं... मैंने तो बस चिल्लाया था," कायो ने कहा।
+    - '"और तुम्हारी पुकार ने उसकी जान बचाई। मैं एडवर्ड हूँ। पर मुझे एड कहो।" एड ने अपनी सूँड़ बढ़ाई और कायो के सिर को धीरे से छुआ। जैसे सहला रहा हो। "और तुम?" एड ने पूछा। "मैंने तुम्हारे जैसा कुछ कभी नहीं देखा। तुम काले और सफ़ेद हो। और छोटे। और तुम्हारे पास अजीब से छोटे पंख हैं।"'
+    - '"मैं कायो हूँ। मैं एक पेंगुइन हूँ। मैं एक बर्फ़ीले द्वीप पर रहता हूँ, यहाँ से बहुत दूर।" "तुम यहाँ तक कैसे पहुँचे?" "अपने दोस्त हूगो की पीठ पर। हूगो एक व्हेल है। वह हर जगह रहता है।" एड ने अपनी बड़ी आँखें झपकाईं। "एक व्हेल जो हर जगह रहती है, और एक पेंगुइन जो हाथियों को बचाता है," एड ने कहा। "मेरे जंगल में सौ साल में पहली बार इतना अजीब दिन आया है।" और एड हँसा। जब हाथी हँसता है, तो वह बादल की गरज जैसा लगता है, मगर गर्म और प्यारी, जैसे उसके बाद इंद्रधनुष निकलने वाला हो।'
+    - '"चढ़ जाओ," एड ने कहा। और एड झुका, अपनी सूँड़ बढ़ाई, कायो को धीरे से उठाया और अपने सिर पर बिठा लिया। कायो एक हाथी के सिर पर बैठा था! वह ऊपर से पूरा जंगल देख सकता था! पेड़ों की चोटियाँ, रंग-बिरंगी चिड़ियाँ, थाली जितनी बड़ी तितलियाँ! "अच्छी तरह पकड़कर बैठना," एड ने कहा।'
+    - और झुंड चल पड़ा। सबसे पीछे एक हाथी चल रहा था जिसने अपना नाम ताद्ज़िक बताया।
+    - '"एक चुटकुला सुनोगे?" ताद्ज़िक ने कहा।'
+    - '"ताद्ज़िक, अभी नहीं," एड ने लंबी साँस लेकर कहा।'
+    - '"हाथी ताश क्यों नहीं खेलता?" ताद्ज़िक ने कहा। "ताद्ज़िक..." एड ने कहा। "क्योंकि वह ताश के सारे पत्ते खा जाता है!" ताद्ज़िक अपने ही चुटकुले पर इतनी ज़ोर से हँसा कि चिड़ियाँ पेड़ों से उड़ गईं। कायो भी हँसा। ताद्ज़िक कायो के पापा जैसा था, वह ऐसे चुटकुले सुनाता था जिन पर सिर्फ़ वही हँसता था।'
+    - वे आगे चले। एक बाँस के जंगल से होकर। हाथी अपनी सूँड़ों से बाँस तोड़ रहे थे, कड़ाक! और मज़े से चबा रहे थे। एड ने कायो को एक टुकड़ा दिया। "मुझे मछली ज़्यादा पसंद है," कायो ने सच-सच कहा। "हम मछली नहीं खाते," एड ने कहा। "हम बाँस, घास और पेड़ की छाल खाते हैं।" "पेड़ की छाल?!" कायो हैरान रह गया। "यह तो मेरे द्वीप पर बर्फ़ खाने जैसा है!" एड की गर्म, गरजती हँसी फिर गूँज उठी।
+    - दूर उन्हें एक बहुत बड़ा झरना दिखाई दिया। पानी इतनी ऊँचाई से गिर रहा था कि उसकी चोटी धुंध में छिपी थी। नीचे पन्ने जैसी हरी झील थी। "यह जंगल का दिल है," एड ने कहा। और तभी कायो ने झील में मछलियाँ देखीं! चाँदी जैसी, छोटी, तेज़! बिलकुल उसके द्वीप वाली मछलियों जैसी! छपाक! कायो पानी में कूद पड़ा और मछलियों के पीछे तैरने लगा, बाएँ, दाएँ, बिलकुल घर जैसा!
+    - '"यह मछली खाता है," ताद्ज़िक ने घबराकर कहा। "कच्ची!"'
+    - '"यह पेंगुइन है, ताद्ज़िक," एड ने शांति से कहा।'
+    - '"मुझे तो बाँस ही ठीक लगता है," ताद्ज़िक ने कहा। कायो अपनी तीसरी मछली लेकर सतह पर आया।'
+    - '"और मुझे तो मेरी मछलियाँ ही ठीक लगती हैं," कायो ने कहा, और सब हँस पड़े। हाथी का बच्चा भी, जिसे समझ नहीं आया कि क्यों, पर वह इसलिए हँसा क्योंकि सब हँस रहे थे। और जब सब हँस रहे हों, तो दुनिया ठीक है।'
+    - एड ने कायो को बताया कि हाथी इतनी नीची आवाज़ों में बात करते हैं कि इंसान उन्हें सुन नहीं सकते। वे अपने पैर ज़मीन पर रखते हैं और सुनते हैं।
+    - '"बिलकुल व्हेल की तरह!" कायो ने कहा। "हूगो इतनी गहरी आवाज़ में बोलता है कि तुम उसे पेट में महसूस करते हो!"'
+    - '"समुद्र व्हेल की आवाज़ें ले जाता है, और ज़मीन हाथियों की आवाज़ें," कायो ने कहा। "यह तो लगभग एक ही बात है!"'
+    - '"क्योंकि हम सब एक ही दुनिया में रहते हैं," एड ने कहा। "और हर चीज़ आपस में जुड़ी हुई है।"'
+    - सूरज डूबने लगा। पेड़ों के बीच नन्ही रोशनियाँ टिमटिमाने लगीं, जैसे छोटे-छोटे उड़ते तारे। "वह क्या है?" कायो ने पूछा। "जुगनू," एड ने कहा। "छोटे कीड़े जो चमकते हैं।" कायो ने उन मछलियों के बारे में सोचा जो गहरे समुद्र में चमकती हैं। सब कुछ चमकता है, उसने सोचा। पानी के नीचे भी, और ज़मीन पर भी।
+    - हूगो तट पर इंतज़ार कर रहा था। एड झुका और उसने कायो को धीरे से रेत पर रख दिया। "कायो," एड ने कहा, "अब तक मिले सभी नन्हे पेंगुइनों में तुम सबसे बहादुर हो।"
+    - '"मैं इकलौता नन्हा पेंगुइन हूँ जिससे तुम मिले हो," कायो ने कहा।'
+    - '"सच है," एड ने कहा। "पर फिर भी सबसे बहादुर।" हाथी का बच्चा पास आया और उसने अपनी सूँड़ से कायो के पेट को छुआ। बहुत नरमी से। जैसे वह बिना शब्दों के धन्यवाद कह रहा हो। "हाथी कभी नहीं भूलते," एड ने कहा। "यही हमारी महाशक्ति है। तुम जहाँ भी तैरो, हम तुम्हें याद रखेंगे।" छपाक! कायो समुद्र में कूदा और हूगो की पीठ पर चढ़ गया।'
+    - '"हूगो!" कायो ने कहा। "जंगल दुनिया की सबसे ख़ूबसूरत जगह है! वहाँ छतरियों जैसे पेड़ हैं, बाँस है, एक झरना है, और जुगनू हैं! और हाथी! इतने बड़े! और वे पेड़ खाते हैं! और वे ज़मीन से बात करते हैं!"'
+    - '"और तुम्हें सबसे ज़्यादा क्या अच्छा लगा?" हूगो ने पूछा।'
+    - कायो ने एक पल सोचा। "कि हर चीज़ आपस में जुड़ी हुई है," उसने कहा। "समुद्र, ज़मीन, आसमान। व्हेल, हाथी, पेंगुइन। सब कुछ।"
+    - हूगो के चेहरे पर उसकी बड़ी, धीमी मुस्कान आ गई। "तुम लौटते हो..." उसने कहा।
+    - '"...पहले से ज़्यादा समझदार बनकर!" कायो ने बात पूरी की।'
+    - और वे रात में तैरते हुए चले गए। उनके पीछे, तट पर, सात हाथी एक क़तार में खड़े होकर समुद्र की ओर देख रहे थे। एड ने अपनी सूँड़ उठाई और चिंघाड़ा, धीरे से, नरमी से, जैसे कोई विदाई। कायो तब तक अपने पंख हिलाता रहा जब तक वे दिखते रहे। और फिर थोड़ा और हिलाया। क्या पता वे अभी भी उसे देख रहे हों।
+    - और अब, इस रोमांच के ख़त्म होने से पहले, कायो तुम्हें अपने नए दोस्त एड के बारे में कुछ मज़ेदार बातें बताना चाहता है। क्या तुम जानते हो कि हाथी सचमुच कभी नहीं भूलते? उनकी याददाश्त कमाल की होती है और वे जगहों, लोगों और दूसरे हाथियों को कई, कई सालों बाद भी याद रख सकते हैं। एक दादी हाथी को उस तालाब का रास्ता याद रहता है जहाँ वह बीस साल पहले आख़िरी बार गई थी!
+    - क्या तुम जानते हो कि हाथी आपस में इतनी नीची आवाज़ों में बात करते हैं कि इंसान उन्हें सुन नहीं सकते? वे अपने पैर ज़मीन पर रखते हैं और कंपन महसूस करते हैं, इसी तरह वे दस किलोमीटर तक की दूरी पर बात कर लेते हैं! यह ऐसा है जैसे तुम किसी दूसरे शहर में रहने वाले दोस्त से गप्पें मार सको!
+    - क्या तुम जानते हो कि एक हाथी की सूँड़ में चालीस हज़ार से ज़्यादा मांसपेशियाँ होती हैं? तुम्हारे पूरे शरीर में लगभग छह सौ होती हैं। सूँड़ एक पूरा पेड़ उठा सकती है, पर एक अकेली मूँगफली भी। वह क्रेन जितनी मज़बूत है और उँगली जितनी नाज़ुक। और एक आख़िरी बात। जब हाथी का बच्चा पैदा होता है, तो पूरा परिवार उसका स्वागत करने आता है। वे उसे अपनी सूँड़ों से छूते हैं और खुशी की आवाज़ें निकालते हैं। क्योंकि हाथियों के लिए, परिवार दुनिया में सबसे ज़रूरी चीज़ है। बिलकुल नन्हे पेंगुइनों की तरह।
+    - यह था कायो पेंगुइन के रोमांच का दूसरा भाग। कायो हाथी एड और उसके परिवार से मिला, उसने एक हाथी के बच्चे को अजगर से बचाया, और बाँस के जंगल में नाश्ता किया। पर यह सफ़र अभी ख़त्म नहीं हुआ। अगले भाग में, कायो एक ऐसी जगह जाएगा जहाँ इतनी गर्मी है कि पत्थर भी गरम हो जाते हैं। वह किसी ऐसे से मिलेगा जिसकी गर्दन बहुत, बहुत लंबी है। किसी ऐसे से जो सबसे दूर तक देखता है। पर वह कहानी अगली बार।
+    - अगले रोमांच तक, नन्हे खोजी!
+    - समाप्त।
+    3:
+    - कायो पेंगुइन, नन्हा पेंगुइन, बड़ी दुनिया!
+    - और आज, सवाना में एक रोमांच।
+    - कायो और ज़िराफ़ ज़ूज़ा।
+    - क्या तुम्हें कायो याद है? कायो एक नन्हा पेंगुइन है जो एक बर्फ़ीले द्वीप पर रहता है, बहुत दूर, दुनिया के सबसे निचले छोर पर। उसका कोट काला है, पेट सफ़ेद है, और उसके दो छोटे पंख हैं, जिन्हें वह खुश होने पर फड़फड़ाता है।
+    - कायो के अब दो दोस्त हैं। हूगो, वह व्हेल जो हर जगह रहती है। और एड, जंगल का वह हाथी जो कभी नहीं भूलता।
+    - और आज हूगो एक बड़ी धरती के किनारे-किनारे तैर रहा था। उसने बताया कि इस धरती का नाम अफ़्रीका है।
+    - '"अफ़्रीका," कायो ने दोहराया। यह शब्द गोल और गर्म लगा। किसी फल जैसा।'
+    - '"वहाँ देखो," हूगो ने कहा, और अपने विशाल सिर से किनारे की ओर इशारा किया।'
+    - तट के उस पार कोई जंगल नहीं था। वहाँ कुछ बिलकुल अलग था। एक बहुत बड़ा, सपाट मैदान। पीला और भूरा। वह क्षितिज तक फैला हुआ था। कहीं-कहीं पेड़ खड़े थे। अकेले-अकेले। जैसे किसी बहुत बड़े खेल के मैदान पर छतरियाँ बिखरी हों।
+    - '"सवाना," हूगो ने कहा। "दुनिया के सबसे अजीब जानवर वहीं रहते हैं।"'
+    - कायो हूगो की पीठ से कूदा और रेत पर उतरा। रेत गर्म थी। गुनगुनी नहीं। तपती हुई!
+    - '"आउच! आउच! आउच!" कायो एक पैर से दूसरे पैर पर उछलने लगा। "हूगो! यह रेत तो काटती है!"'
+    - '"ज़रा संभलकर, नन्हे पेंगुइन," हूगो ने कहा। "पेंगुइन इतनी गर्मी के लिए नहीं बने होते।"'
+    - '"मैं ठीक रहूँगा!" कायो ने कहा, अब भी एक पैर से दूसरे पैर पर उछलते हुए।'
+    - यह बहुत पक्का इरादा था। और यह ठीक तीन मिनट चला। क्योंकि कायो का काला कोट सूरज को ऐसे सोख रहा था जैसे स्पंज पानी सोखता है। और सवाना में ठंडा होने के लिए कोई समुद्र नहीं था। न बर्फ़। पानी का एक छोटा-सा गड्ढा भी नहीं। मुझे कहीं छाया ढूँढनी होगी, कायो ने सोचा। और तभी उसे कुछ पेड़ दिखे। चौड़ी छतरी वाले एक बड़े पेड़ के नीचे कुछ मोटे तने पास-पास खड़े थे। उनके बीच एक सुंदर, ठंडी छाया थी। कायो दौड़कर वहाँ गया। उसने अपनी पीठ एक तने से टिका दी। उसने आँखें बंद कीं। उसने लंबी साँस छोड़ी।
+    - '"आऽऽह," कायो ने कहा।'
+    - तना गुनगुना था। और चिकना। और एक पेड़ के लिए अजीब तरह से मुलायम। पर कायो इस बारे में सोच नहीं रहा था। वह छाया में बैठा, सवाना को देखता रहा और साँस लेता रहा। दूर उसे काली-सफ़ेद धारियों वाले जानवरों का झुंड दिखा। पेंगुइनों जैसे, पर छड़ी जैसी टाँगों और ब्रश जैसी अयाल वाले। उसे अच्छा लग रहा था। वह शांत था। और तभी जिस तने से वह टिका था, वह हिल गया!
+    - कायो जड़ हो गया। तने हिलते नहीं हैं। यह उन बातों में से एक थी जो कायो पक्के तौर पर जानता था। बर्फ़ ठंडी होती है। मछलियाँ गीली होती हैं। और पेड़ हिलते नहीं। पर यह तना अभी-अभी हिला था। ऊपर की ओर! कायो ने बाईं ओर देखा। बगल वाला तना भी हिला। और दाईं ओर वाला भी। चारों तने एक साथ हिले। क्योंकि वे तने थे ही नहीं। वे टाँगें थीं। चार विशाल टाँगें!
+    - कायो ने अपना सिर उठाया। उसने ऊपर देखा। टाँगें एक शरीर से जुड़ी थीं। शरीर भूरा था। धब्बों वाला। किसी पहेली जैसा। और शरीर से एक गर्दन निकली थी। लंबी। बहुत लंबी। इतनी लंबी कि सिर देखने के लिए कायो को ऊपर, ऊपर, और ऊपर देखना पड़ा... और उससे भी ऊपर। और बिलकुल ऊपर, बड़ी, भूरी आँखों वाला एक छोटा, नाज़ुक सिर। और वह सिर पेड़ की चोटी से पत्ते खा रहा था। पेड़ की बिलकुल चोटी से। जहाँ तक कोई नहीं पहुँच सकता। वह कई तनों वाला पेड़ नहीं था। वह एक ज़िराफ़ थी। और कायो ठीक उसकी टाँगों के बीच बैठा था।
+    - ज़िराफ़ ने नीचे देखा। उसे नीचे देखने में एक पल लगा, क्योंकि उसकी गर्दन सचमुच बहुत लंबी थी। उसकी बड़ी, भूरी आँखों पर सबसे लंबी पलकें थीं जो कायो ने कभी देखी थीं।
+    - '"मैंने इतनी छोटी और इतनी काली-सफ़ेद चीज़ कभी नहीं देखी," ज़िराफ़ ने कहा।'
+    - उसकी आवाज़ धीमी थी। नरम। जैसे घास में हवा की सरसराहट।
+    - '"और मैं भी कभी किसी बहुत लंबे जानवर के नीचे नहीं बैठा," कायो ने कहा। "मुझे लगा तुम एक पेड़ हो।"'
+    - ज़िराफ़ हँस पड़ी। जब ज़िराफ़ हँसती है, तो उसकी गर्दन धीरे-धीरे झूलती है, किसी बड़ी घड़ी के पेंडुलम की तरह।
+    - '"मैं ज़ूज़ा हूँ," उसने कहा।'
+    - '"और मैं कायो हूँ। मैं एक पेंगुइन हूँ।"'
+    - ज़ूज़ा ने अपना सिर टेढ़ा किया। उसने कायो को पैरों से लेकर सिर की चोटी तक देखा। और फिर वापस नीचे तक।
+    - '"पेंगुइन?" ज़ूज़ा ने कहा। "तुम तो किसी बड़ी पार्टी में वेटर जैसे दिखते हो।"'
+    - कायो ने खुद को देखा। काला कोट। सफ़ेद पेट। हाँ, सचमुच थोड़ा वेटर जैसा ही।
+    - '"कायो," ज़ूज़ा ने पूछा, "तुम्हें इतनी गर्मी क्यों लग रही है?"'
+    - '"क्योंकि मेरा कोट सूरज को सोख लेता है," कायो ने कहा। "मेरे द्वीप पर ठंड रहती है। वहाँ यह कोट मेरे लिए एकदम सही रहता है। पर यहाँ..."'
+    - '"यहाँ का मौसम मेरे लिए एकदम सही है," ज़ूज़ा ने कहा। "सबका अपना-अपना ''एकदम सही'' होता है।"'
+    - कायो इस बारे में पूछना चाहता था। 'एकदम सही' का क्या मतलब? क्या सबके लिए कोई अलग चीज़ एकदम सही होती है? पर उसे मौका नहीं मिला।
+    - क्योंकि तभी सवाना दहाड़ उठा।
+    - आवाज़ इतनी ज़ोरदार थी कि हवा काँप उठी। चिड़ियाँ पेड़ों से उड़ गईं। ज़ेब्राओं के झुंड ने सिर उठा लिए। सब एक साथ।
+    - कायो ने ऐसा कुछ पहले कभी नहीं सुना था। वह गहरी थी। भारी। जैसे धरती ने अपना मुँह खोलकर गुर्राया हो।
+    - '"शेर," ज़ूज़ा ने कहा।'
+    - और उसकी बड़ी, शांत आँखों में पहली बार डर था।
+    - और फिर सब कुछ शुरू हो गया। ज़ेब्रा सबसे पहले भागे। टकाटक टकाटक टकाटक, खुर सूखी ज़मीन पर ढोल की तरह बज रहे थे। उनके पीछे भैंसों का झुंड दौड़ा, भारी-भरकम भैंसे, जो भूरी धूल के बादल उड़ा रहे थे। हिरन घास के ऊपर से स्प्रिंग की तरह उछल रहे थे। ऊपर चिड़ियाँ चिल्ला रही थीं। पूरा सवाना भाग रहा था। एक ही दिशा में। सब एक साथ। और कायो ज़िराफ़ की टाँगों के बीच खड़ा था और उसे समझ नहीं आ रहा था कि क्या करे।
+    - '"चढ़ जाओ!" ज़ूज़ा चिल्लाई। "मेरे सिर पर! अभी!"'
+    - ज़ूज़ा ने अपनी गर्दन नीचे झुकाई। तेज़ी से। कायो ने उसके कान पकड़े, उसके सिर की चोटी तक चढ़ा, और उसके छोटे सींगों के बीच बैठ गया। और फिर ज़ूज़ा सीधी हो गई। कायो ऐसे तेज़ी से ऊपर जा पहुँचा, जैसे वह लिफ़्ट में बैठा हो। तेज़ी से। बहुत तेज़ी से। और फिर ज़ूज़ा दौड़ने लगी।
+    - कायो अपनी ज़िंदगी में कभी इतना तेज़ नहीं गया था। और न ही कभी इतना ऊँचा। उसने उसके सींग कसकर पकड़े और चोंच खोले देखता रहा। सवाना उसके नीचे लहरा रहा था। पीली घास समुद्र की लहरों की तरह झुक रही थी। चारों ओर जानवरों के झुंड दौड़ रहे थे, धारीदार ज़ेब्रा, उछलते हिरन, धूल के बादलों में भैंसे। बबूल के पेड़ हवा में छतरियों की तरह पीछे भागते जा रहे थे। ऊपर से यह तूफ़ान में उठे एक विशाल पीले समुद्र जैसा लग रहा था। हर चीज़ हिल रही थी। हर चीज़ भाग रही थी। और कायो बिलकुल ऊपर बैठा था। पेड़ों से ऊँचा। धूल से ऊँचा। हर चीज़ से ऊँचा।
+    - '"वूऊऊऊऊऊऊऊ!" कायो ने कहा।'
+    - यह डरावना था। और सुंदर। और अद्भुत। सब एक साथ। ज़ूज़ा बहुत देर तक दौड़ी। उसकी बड़ी टाँगें विशाल क़दम भर रही थीं। ज़ूज़ा का एक क़दम, कायो के तीस क़दमों के बराबर था। वह तब तक दौड़ी जब तक सवाना शांत नहीं हो गया। जब तक धूल नहीं बैठ गई। जब तक ज़ेब्राओं ने रफ़्तार नहीं घटाई। वह तालाब के पास जाकर रुकी।
+    - दूसरे जानवर पहले से ही तालाब के पास खड़े थे। हाँफते हुए। तेज़-तेज़ साँस लेते हुए। प्यासे। पाँच ज़ेब्रा एक क़तार में पानी पी रहे थे, उनके सिर गँदले पानी की ओर झुके हुए। कायो ज़ूज़ा के सिर से फिसलकर किनारे पर खड़ा हो गया। ज़ूज़ा पानी पीने के लिए झुकी। ज़िराफ़ को पानी पीने के लिए अपनी अगली टाँगें ख़ूब चौड़ी फैलानी पड़ती हैं और अपनी लंबी गर्दन को नीचे ज़मीन तक झुकाना पड़ता है। यह देखने में बहुत अटपटा लगता है। और थोड़ा मज़ेदार भी। कायो ने भी पानी पिया। पानी गँदला था। गुनगुना। उसमें मिट्टी की गंध थी। उसका स्वाद कीचड़ जैसा था।
+    - '"यह पानी है?" कायो ने पूछा।'
+    - '"यह हमारा पानी है," ज़ूज़ा ने कहा। "हमारे लिए यह पानी एकदम सही है।"'
+    - कायो ने गँदले पानी को देखा। उसने सवाना को देखा। उसे इतनी गर्मी और इतनी प्यास लगी थी कि कीचड़ जैसा पानी भी उसे अच्छा लग रहा था।
+    - '"पता है क्या?" कायो ने कहा। "मुझे लगता है, यह पानी एकदम सही है।"'
+    - ज़ूज़ा मुस्कुराई।
+    - एक ज़ेब्रा ने सिर उठाया। "तो?" उसने कहा। "क्या हम सब ज़िंदा हैं?"
+    - '"वह शेर पास ही लग रहा था," दूसरे ज़ेब्रा ने कहा।'
+    - '"पास?" तीसरे ज़ेब्रा ने फुँफकारा। "ऐसा लगा जैसे वह हमारी पूँछों पर ही खड़ा हो!"'
+    - चौथे ज़ेब्रा ने अपनी अयाल झटकी। "और मैं तुम्हें बताता हूँ, वह शिकार वाली दहाड़ नहीं थी। वह आलसी दहाड़ थी। उस शेर ने ज़रूर जम्हाई ली होगी। या दोपहर के खाने के बाद डकार ली होगी। या धूल की वजह से उसे छींक आ गई होगी।"
+    - '"छींक?!" कायो की चोंच खुली रह गई।'
+    - '"छींक," चौथे ज़ेब्रा ने पूरे यक़ीन से कहा। "शेर छींकते हैं। बहुत ज़ोर से। और पूरा सवाना मुर्गियों के झुंड की तरह घबरा जाता है।"'
+    - ज़ेब्रा हँसने लगे। भैंसों ने सिर हिलाए। हिरन इधर-उधर चले गए।
+    - '"मेरे द्वीप पर," कायो ने कहा, "शेर नहीं होते। और पानी साफ़ होता है। और ठंडा भी।"'
+    - '"तुम्हारी क़िस्मत अच्छी है," उसी ज़ेब्रा ने कहा। फिर उसने कायो को देखा। "और सुनो, हमारे लिए कुछ पीने को लाओगे, वेटर जी?"'
+    - ज़ेब्रा फिर हँस पड़े। भैंसे भी मुस्कुराए। और भैंसे बहुत कम मुस्कुराते हैं। कायो ने आह भरी। आज दूसरी बार किसी ने उससे कहा था कि वह वेटर जैसा दिखता है।
+    - '"मेरे द्वीप पर सब ऐसे ही दिखते हैं," कायो ने कहा। "वहाँ यह कोट एकदम सही रहता है।"'
+    - '"बिलकुल," ज़ूज़ा ने धीरे से कहा। "सबका अपना-अपना ''एकदम सही'' होता है। ज़ेब्राओं के पास धारियाँ हैं। शेरों के पास अपनी दहाड़ है। मेरे पास यह लंबी गर्दन है। और तुम्हारे पास यह कोट है। और हिम्मत भी," उसने जोड़ा।'
+    - '"हिम्मत?" कायो ने भौंहें सिकोड़ीं। "मैं तो डर गया था।"'
+    - '"तुम डर गए थे," ज़ूज़ा ने कहा। "फिर भी तुम चढ़ गए।"'
+    - सूरज डूबने लगा। और यह ऐसा सूर्यास्त था जैसा कायो ने पहले कभी नहीं देखा। आसमान जल रहा था। लाल, नारंगी, सुनहरा। और बबूल के पेड़ उस आग के सामने काले खड़े थे, मानो वे काले काग़ज़ से काटे गए हों। ज़ूज़ा धीरे-धीरे समुद्र की ओर चली। कायो उसके सिर पर बैठा था और देख रहा था कि सवाना कैसे धीरे-धीरे सो रहा है। उस बड़ी दौड़ के बाद, सब कुछ शांत था। ख़ामोश।
+    - और फिर तारे निकल आए। लाखों तारे। कायो ने इतने तारे पहले कभी नहीं देखे थे। ज़्यादा पास। ज़्यादा चमकीले। जैसे किसी ने काले आसमान पर हीरे की धूल बिखेर दी हो। कायो देखता रहा। और उसे याद आईं वे चमकती मछलियाँ जो उसने हूगो के साथ समुद्र में देखी थीं। और वे जुगनू जो उसने एड के साथ जंगल में देखे थे। और अब, सवाना के ऊपर तारे। सब कुछ चमकता है, कायो ने सोचा। पानी के नीचे भी, जंगल में भी, और आसमान में भी।
+    - '"मेरे द्वीप पर," कायो ने धीरे से कहा, "तारे समुद्र में झलकते हैं।"'
+    - '"और यहाँ," ज़ूज़ा ने कहा, "वे ज़िराफ़ों की आँखों में झलकते हैं।"'
+    - तट के पास हूगो इंतज़ार कर रहा था। चाँदी जैसे चमकते समुद्र पर वह गहरा और शांत दिख रहा था। ज़ूज़ा ने अपनी गर्दन झुकाई और कायो को धीरे से रेत पर रख दिया।
+    - '"कायो," ज़ूज़ा ने कहा, "शुक्रिया। मैंने जन्म से ही सवाना को ऊपर से देखा है, इसलिए हर दिन एक जैसा लगने लगता है। पर आज मैंने उसे एक नन्हे पेंगुइन की आँखों से देखा। और वह फिर से नया हो गया।"'
+    - कायो समुद्र में कूदा और हूगो की पीठ पर चढ़ गया।
+    - '"तो, कैसा रहा?" हूगो ने पूछा।'
+    - '"हूगो!" कायो ने कहा। "वहाँ ज़िराफ़ हैं! इतने लंबे कि मुझे लगा वे पेड़ हैं! और हम एक शेर से भागे! और शेर ने शायद छींका था! और एक ज़ेब्रा ने कहा कि मैं किसी बड़ी पार्टी के वेटर जैसा दिखता हूँ!"'
+    - '"और तुम्हें सबसे ज़्यादा हैरानी किस बात पर हुई?" हूगो ने पूछा।'
+    - कायो ने एक पल सोचा।
+    - '"कि सबका अपना-अपना ''एकदम सही'' होता है," कायो ने कहा। "मेरे पास समुद्र है। ज़ूज़ा के पास सवाना है। ज़ेब्राओं के पास धारियाँ हैं। और शेर के पास ऐसी छींक है जो आधे अफ़्रीका को डरा देती है।"'
+    - हूगो मुस्कुराया।
+    - '"तुम लौटते हो..." हूगो ने कहा।'
+    - '"...पहले से ज़्यादा समझदार बनकर!" कायो ने बात पूरी की।'
+    - और वे रात में तैरते हुए चले गए। उनके पीछे, तट पर, ज़ूज़ा की लंबी परछाईं तारों भरे आसमान के सामने खड़ी थी। वह खड़ी देखती रही, क्योंकि ज़िराफ़ सबसे दूर तक देखती हैं। और बहुत, बहुत देर तक उसे एक व्हेल की छोटी, काली आकृति दिखती रही, जिसकी पीठ पर एक नन्हा पेंगुइन बैठा था।
+    - और अब, इस रोमांच के ख़त्म होने से पहले, कायो तुम्हें अपनी नई दोस्त ज़ूज़ा के बारे में कुछ मज़ेदार बातें बताना चाहता है। क्या तुम जानते हो कि ज़िराफ़ दुनिया का सबसे लंबा जानवर है? एक बड़ी ज़िराफ़ लगभग छह मीटर ऊँची होती है! यह ऐसा है जैसे पाँच बच्चे एक के ऊपर एक खड़े हों। और सिर्फ़ ज़िराफ़ की जीभ ही आधा मीटर लंबी होती है! इतनी लंबी कि ज़िराफ़ उससे अपने ही कान साफ़ कर सकती है! क्या तुम जानते हो कि ज़िराफ़ बहुत कम सोती हैं, और वह भी थोड़ी-थोड़ी देर के लिए? अक्सर वे बस कुछ मिनटों की झपकी लेती हैं, अपनी गर्दन को गोल मोड़कर और सिर अपनी पीठ पर टिकाकर। वे एक बहुत बड़ी, धब्बेदार जलेबी जैसी लगती हैं!
+    - और एक आख़िरी बात। क्या तुम जानते हो कि ज़िराफ़ के बच्चे पैदा होते समय दो मीटर की ऊँचाई से ज़मीन पर गिरते हैं? ऐसा इसलिए क्योंकि उनकी माँएँ खड़े-खड़े बच्चे को जन्म देती हैं। पर चिंता मत करो, ज़िराफ़ का बच्चा एक घंटे के अंदर उठ खड़ा होता है और दौड़ने लगता है! पहले ही दिन से अपनी टाँगों पर, किसी छोटे नायक की तरह। बिलकुल कायो की तरह। पहले ही दिन से, चलते-फिरते।
+    - यह था कायो पेंगुइन के रोमांच का तीसरा भाग। कायो ज़िराफ़ ज़ूज़ा से मिला और उसने सीखा कि सबका अपना-अपना 'एकदम सही' होता है। शेरों का भी। छींकने वाले शेरों का भी। पर यह सफ़र अभी ख़त्म नहीं हुआ। यह तो बस शुरुआत है। अगले भाग में, कायो एक ऐसे देश जाएगा जहाँ सब कुछ उल्टा है। वह एक बहुत रोएँदार जानवर से मिलेगा, जो लगभग पूरा दिन सोता रहता है। और जो पेड़ों को गले लगाता है। पर वह कहानी अगली बार।
+    - अगले रोमांच तक, नन्हे खोजी!
+    - समाप्त।
+    4:
+    - कायो पेंगुइन, नन्हा पेंगुइन, बड़ी दुनिया!
+    - और आज, एक ऐसी धरती पर रोमांच जहाँ सब कुछ उल्टा है।
+    - कायो और कोआला किकी।
+    - क्या तुम्हें कायो याद है? कायो एक नन्हा पेंगुइन है जो एक बर्फ़ीले द्वीप पर रहता है, बहुत दूर, दुनिया के सबसे निचले छोर पर। उसका कोट काला है, पेट सफ़ेद है, और उसके दो छोटे पंख हैं, जिन्हें वह खुश होने पर फड़फड़ाता है।
+    - कायो के अब तीन दोस्त हैं। हूगो, वह व्हेल जो हर जगह रहती है। एड, भारत के जंगल का वह हाथी जो कभी नहीं भूलता। और ज़ूज़ा, अफ़्रीका के सवाना की वह ज़िराफ़ जो सबसे दूर तक देखती है। और आज हूगो पूरब की ओर तैर रहा था। बहुत, बहुत दूर पूरब की ओर।
+    - हूगो ने बताया कि वे ऑस्ट्रेलिया जा रहे हैं। उसने कहा कि यह एक ऐसा देश है जहाँ सब कुछ थोड़ा उल्टा है। कायो को ठीक से समझ नहीं आया कि इसका क्या मतलब है। पर हूगो बस मुस्कुरा दिया। व्हेल एक साथ सब कुछ नहीं समझातीं। वे बहुत देर तक तैरते रहे। समुद्र रंग बदलता गया। गहरे नीले से फ़िरोज़ी। फ़िरोज़ी से पन्ने जैसा हरा। और आख़िरकार कायो को ज़मीन दिखी।
+    - तट सफ़ेद था। रेत आटे जैसी महीन थी। और तट के पीछे ऐसे पेड़ उगे थे जो कायो ने पहले कभी नहीं देखे। वे भारत के ताड़ के पेड़ों जैसे नहीं थे। वे अफ़्रीका के बबूल जैसे भी नहीं थे। ये पेड़ लंबे और पतले थे, और उनकी सलेटी छाल काग़ज़ की तरह उतर रही थी। और उनसे ख़ुशबू आ रही थी। तेज़, ताज़ी, पुदीने जैसी। हूगो ने बताया कि ये यूकेलिप्टस के पेड़ हैं। और यह भी कि कायो को धीरज रखना होगा, क्योंकि ऑस्ट्रेलिया में हर चीज़ की अपनी रफ़्तार है। कायो ने अपने पंख फड़फड़ाए और फिर वह जंगल की ओर दौड़ पड़ा। धीरज रखना। ज़रूर। कायो धीरज रखेगा। यह बहुत पक्का इरादा था। और यह ठीक तीन मिनट चला।
+    - यूकेलिप्टस का जंगल उजला था। भारत के जंगल जैसा अँधेरा और घना नहीं। रोशनी पत्तों के बीच से छनकर ज़मीन पर सुनहरे धब्बे बना रही थी। कायो एक पगडंडी पर चलता हुआ चारों ओर देख रहा था। और तभी उसने कुछ अजीब देखा। पेड़ों के बीच कुछ जानवर उछल रहे थे। भूरे, लंबी टाँगों और पूँछ वाले। वे चल नहीं रहे थे। वे दौड़ भी नहीं रहे थे। वे उछल रहे थे! दो टाँगों पर! गेंदों की तरह! कायो की चोंच खुली रह गई। बर्फ़ीले द्वीप पर कोई नहीं उछलता था। पेंगुइन चलते थे, फिसलते थे और तैरते थे। जंगल के हाथी भारी क़दमों से चलते थे। सवाना की ज़िराफ़ शान से चलती थीं। पर कोई उछलता नहीं था।
+    - कायो को जिज्ञासा हुई। और जिज्ञासु नन्हे पेंगुइन हमेशा और जानना चाहते हैं। वह पास गया। उछलने वाले जानवरों ने उसे देखा, और एक छलाँग में दूर जा पहुँचे। सचमुच। एक बड़ी छलाँग और वे दस मीटर दूर थे। फिर एक और छलाँग, और वे पेड़ों के बीच ग़ायब हो गए।
+    - '"कितने तेज़ हैं," कायो ने खुद से कहा।'
+    - उसने ऊपर देखा। और तभी, एक डाल पर, उससे बहुत ऊपर, उसे कुछ दिखा। कुछ छोटा। सलेटी। रोएँदार। कुछ ऐसा जो डाल पर बैठा था और बिलकुल कुछ नहीं कर रहा था।
+    - कायो जानना चाहता था कि वह क्या है। वह तुरंत जानना चाहता था।
+    - '"हैलो!" कायो ने पुकारा। "मैं यहाँ हूँ! यहाँ नीचे!"'
+    - सलेटी गेंद ने जवाब नहीं दिया। वह हिली तक नहीं।
+    - '"हैलोओओ!" कायो और ज़ोर से चिल्लाया।'
+    - कुछ नहीं। बिलकुल कुछ नहीं। मानो वह गेंद वहाँ थी ही नहीं। मानो वह कोई पत्थर हो। या एक सलेटी, बहुत रोएँदार पत्थर। पर कायो देख सकता था कि वह पत्थर नहीं था। पत्थरों के कान नहीं होते।
+    - कायो ने चढ़ने का फ़ैसला किया। उसने अपने पंख तने के चारों ओर लपेटे। उसने पैरों से तने को कसकर पकड़ा। उसने खुद को ऊपर खींचा। और, वह वापस नीचे फिसल गया। उसने फिर कोशिश की। और ज़ोर से, और तेज़ी से। वह पाँच सेंटीमीटर ऊपर चढ़ा, और वापस नीचे फिसल गया। छाल चिकनी और फिसलनदार थी। बर्फ़ीले द्वीप पर कोई पेड़ नहीं थे। कायो तैरना जानता था। वह गोता लगाना जानता था। वह बर्फ़ पर पेट के बल हवा की रफ़्तार से फिसल सकता था। पर चढ़ना? नहीं।
+    - कायो ने हार नहीं मानी। वह दस क़दम पीछे हटा। उसने दौड़ लगाई। वह अपनी छोटी टाँगों की पूरी ताक़त से दौड़ा, और तने पर छलाँग लगा दी। एक सेकंड के लिए वह टिका रहा। आधे सेकंड के लिए। और फिर वह किसी फिसलपट्टी पर पेंगुइन की तरह नीचे फिसल गया। कुछ ऐसी आवाज़ के साथ, सर्रर्रर्र, जैसे बाथटब में रबर की बत्तख़ें। कायो पेड़ के नीचे बैठा रह गया। उसके पंखों में छाल के टुकड़े फँसे थे और सिर पर पत्ते थे। वह एक छोटी, काली-सफ़ेद झाड़ी जैसा लग रहा था।
+    - और तभी उसे एक और तरकीब सूझी। उसने पत्थर ढूँढे। उसने उन्हें जमाना शुरू किया। एक के ऊपर एक। एक मीनार। पेड़ पर चढ़ने के लिए पत्थरों की एक बड़ी मीनार। एक शानदार योजना। उसने एक जमाया। दो। तीन। चार। पाँच। और वह मीनार पर चढ़ गया। मीनार डगमगाई।
+    - '"नहीं, नहीं, नहीं, नहीं..." कायो चिल्लाया।'
+    - धड़ाम!
+    - मीनार गिर पड़ी। कायो भी उसके साथ। पत्थर चारों ओर लुढ़क गए। शोर बहुत ज़्यादा था। पूरे बारह सफ़ेद पक्षी पेड़ों से उड़ गए, बड़े, सफ़ेद, सिर पर पीली कलगी वाले। पक्षी चिल्लाने लगे। कायो पत्थरों के ढेर में पड़ा था। उसके सिर पर पत्ते गिरे। यह तो धीरज रखने जैसा बिलकुल नहीं लग रहा था।
+    - कायो ज़मीन पर बैठ गया। वह गंदा था। थका हुआ। और खुद पर थोड़ा नाराज़। पेड़ पर बैठी सलेटी गेंद अब भी उसी जगह थी। अब भी हिल नहीं रही थी। अब भी कुछ नहीं कर रही थी। कायो के पास अब कोई तरकीब नहीं बची थी। तो अब उसके पास बस एक ही काम बचा था। वह पेड़ के नीचे बैठ गया और इंतज़ार करने लगा।
+    - एक मिनट बीता। दो। पाँच। कायो से चुपचाप बैठा नहीं जा रहा था। उसने अपने पंख फड़फड़ाए। उसने पैर से रेत पर तस्वीरें बनाईं। उसने सबसे पास वाली डाल के पत्ते गिने। तेईस थे। फिर उसने ज़मीन पर चींटियाँ गिनीं। वे बहुत ज़्यादा थीं। और तभी, सलेटी गेंद हिली। धीरे से। बहुत धीरे से। इतने धीरे कि कायो को यक़ीन ही नहीं हुआ कि वह सचमुच हिली या उसे बस लगा। पर हाँ। वह हिल रही थी। उसने अपना सिर घुमाया। और नीचे देखा।
+    - 'कायो ने एक गोल चेहरा देखा, जिस पर एक बड़ी, काली, चमकती नाक थी। छोटे, गोल कान। रोएँदार, सलेटी फ़र। और आँखें। छोटी, काली, शांत आँखें। ऐसी आँखें जो कह रही थीं: मुझे कोई जल्दी नहीं है। वह कायो जितनी ही छोटी थी। उसकी आवाज़ नरम और शांत थी, पत्तों की सरसराहट जैसी। वह एक कोआला थी। उसका नाम किकी था। और वह अभी-अभी जाग रही थी।'
+    - कायो ने आसमान देखा। दोपहर हो चुकी थी। सूरज ऊँचा चढ़ा था। किकी ने जम्हाई ली। बड़ी। धीमी। सबसे लंबी जम्हाई जो कायो ने कभी देखी थी। और फिर वह पेड़ से नीचे उतरने लगी। धीरे से। बहुत, बहुत धीरे से। एक पंजा नीचे। एक ठहराव। दूसरा पंजा। एक ठहराव। पंजे छाल में गड़ते हुए। एक ठहराव। कायो देखता रहा। और बेसब्री से अपने पंख फड़फड़ाता रहा। पर वह चिल्लाया नहीं। उसने मीनार नहीं बनाई। उसने चढ़ने की कोशिश नहीं की। उसने इंतज़ार किया। और इसमें उससे पहले की हर चीज़ से ज़्यादा हिम्मत लगी।
+    - आख़िरकार, कायो को लगा जैसे पूरा ज़माना बीत गया हो, किकी ज़मीन पर आ खड़ी हुई। वह छोटी थी। सलेटी। रोएँदार। बड़े पंजों और बटन जैसी काली नाक वाली।
+    - '"तुम बहुत शोर कर रहे थे," किकी ने कहा।'
+    - '"माफ़ करना," कायो ने कहा।'
+    - '"कोई बात नहीं। पर अगली बार, बस इंतज़ार करना। मैं हमेशा नीचे आती हूँ। जब मैं तैयार होती हूँ," किकी ने कहा।'
+    - किकी चल पड़ी। धीरे से। क़दम-क़दम करके। कायो उसके साथ-साथ चला। फिर वह और धीरे चलने लगा। फिर उससे भी धीरे। आम तौर पर इससे उसे चिढ़ होती। पर कुछ अजीब हो रहा था। जब वह धीरे चलता, तो उसे चीज़ें दिखने लगतीं। उसने देखा कि यूकेलिप्टस की छाल में कितने सारे रंग हैं। सलेटी, भूरा, और उसके नीचे, नारंगी और गुलाबी। जैसे काग़ज़ के नीचे कोई इंद्रधनुष छिपा हो। उसने एक पत्थर पर एक छोटी छिपकली देखी। पत्ते जैसी हरी। मनकों जैसी आँखों वाली। छिपकली ने कायो को देखा। कायो ने छिपकली को देखा। दोनों बहुत देर तक एक-दूसरे को देखते रहे। फिर छिपकली ने अपना सिर हिलाया, मानो "हैलो" कह रही हो, और वह पत्थर के पीछे ग़ायब हो गई। उसने एक तितली देखी, बड़ी, नीली, ख़ूबसूरत, जो एक फूल पर बैठी थी और धीरे-धीरे अपने पंख खोल और बंद कर रही थी। जैसे कोई साँस ले रहा हो।
+    - बर्फ़ीले द्वीप पर कायो इतनी तेज़ी से दौड़ता और तैरता था कि उसने कभी ध्यान ही नहीं दिया कि सूरज ढलते वक़्त बर्फ़ कैसे रंग बदलती है। जंगल में वह हाथियों के पीछे दौड़ता था। सवाना में वह ज़ूज़ा के सिर पर बैठकर दूर तक देखता था। हमेशा तेज़। हमेशा और दूर। और अब वह धीरे चल रहा था। और दुनिया बड़ी हो गई थी।
+    - वे एक पेड़ के पास पहुँचे। किकी एक डाल तक चढ़ गई। उसने यूकेलिप्टस का एक पत्ता तोड़ा। और खाना शुरू किया। वह धीरे-धीरे चबाती रही। आँखें बंद करके। मानो वह पत्ता दुनिया की सबसे अच्छी चीज़ हो। कायो ने एक पत्ता लिया। उसने उसे सूँघा। उससे तेज़ और ताज़ी ख़ुशबू आई। उसने एक कौर लिया। वह कड़वा था। बहुत कड़वा। कायो ने ऐसा मुँह बनाया कि वह पुराने मोज़े सूँघते पेंगुइन जैसा लगने लगा। यूकेलिप्टस के पत्ते पेंगुइनों का खाना नहीं हैं। कायो का खाना समुद्र में तैरता है। किकी का खाना पेड़ों पर उगता है। सबका अपना-अपना 'एकदम सही' होता है, ज़ूज़ा ने भी यही कहा था।
+    - फिर वे बैठ गए। कायो ज़मीन पर, किकी एक डाल पर। कायो ने अपनी यात्राओं के बारे में बताया। किकी आँखें बंद करके सुनती रही। एक पल के लिए कायो को लगा कि किकी सो गई है। पर नहीं। वह सुन रही थी। बस आँखें बंद करके। किकी ने कहा कि आँखें बंद करके उसे बेहतर सुनाई देता है। कायो ने अपनी आँखें बंद कीं। और उसने सुना। यूकेलिप्टस के पत्तों में हवा, एक सूखी, सरसराती आवाज़। काग़ज़ जैसी। कहीं दूर एक पक्षी, कोई धुन गाता हुआ। तीन सुर ऊपर, दो सुर नीचे, एक ठहराव, और फिर से। और एक ठक-ठक। एक नरम, लगातार ठक-ठक। जैसे कोई नन्हा बढ़ई पेड़ में काम कर रहा हो।
+    - किकी ने बताया कि वह ठक-ठक एक पक्षी था जो पेड़ पर चोंच मार रहा था। और धुन वाला पक्षी एक कूकाबुरा था। एक पक्षी जो हँसता है। एक पक्षी जो हँसता है! कायो उसे देखना चाहता था। वह दौड़कर उसे ढूँढना चाहता था। पर इस बार, वह दौड़ा नहीं। वह बैठ गया। और इंतज़ार किया। एक मिनट बीता। दो। पाँच। कायो से चुपचाप बैठा नहीं जा रहा था। पर वह उठा नहीं। और तभी, ठीक उसके बगल वाली डाल पर, एक पक्षी आ बैठा। न बहुत बड़ा, न बहुत छोटा। भूरा और सफ़ेद। बड़े सिर और मोटी चोंच वाला। वह बैठा, उसने कायो को देखा। किकी को देखा। और अपनी चोंच खोली। और वह हँस पड़ा। वह सचमुच हँसा! ज़ोरदार, खुशी से भरी, पेट पकड़कर हँसने वाली हँसी! जैसे किसी बच्चे ने दुनिया का सबसे मज़ेदार चुटकुला सुन लिया हो! कायो भी उसके साथ हँसने लगा। वह खुद को रोक ही नहीं पाया। कूकाबुरा की हँसी जम्हाई की तरह फैलने वाली थी।
+    - दौड़ने की ज़रूरत नहीं थी। पत्थरों की मीनार बनाने की ज़रूरत नहीं थी। चढ़ने, गिरने और शोर मचाने की ज़रूरत नहीं थी। बस इंतज़ार करना था। और कूकाबुरा खुद ही आ गया। सूरज ढलने लगा। यूकेलिप्टस के पेड़ों के ऊपर आसमान सुनहरा हुआ, फिर नारंगी, फिर गुलाबी। और कायो ने कुछ सुंदर देखा। यूकेलिप्टस की छाल, वही उतरती हुई छाल, ढलते सूरज की रोशनी में चमक उठी। नारंगी, गुलाबी, सुनहरी। हर पेड़ किसी बड़ी, रंगीन मोमबत्ती जैसा लग रहा था।
+    - समुद्र में चमकती मछलियाँ। जंगल में जुगनू। सवाना के ऊपर तारे। और अब, ऑस्ट्रेलिया में चमकते पेड़। सब कुछ चमकता है, कायो ने सोचा। बस देखना आना चाहिए। और कायो ने यह देखा ही नहीं होता, अगर वह दौड़ता रहता। अगर वह पत्थरों की मीनारें बनाता रहता और सफ़ेद पक्षियों को डराता रहता। उसने यह इसलिए देखा क्योंकि वह चुपचाप बैठा रहा। और उसने इंतज़ार किया। किकी की तरह।
+    - कायो तट की ओर चला। इस बार वह धीरे चला। और उसे वे चीज़ें दिखीं जो दौड़ते वक़्त नहीं दिखी थीं। एक छोटा काँटेदार जीव, एक झाड़ी के नीचे गेंद जैसा सिकुड़ा हुआ। गले में झालर वाली एक छिपकली, एक पत्थर पर बैठी, उसे ऐसे देख रही थी जैसे कोई नन्हा डायनासोर देखता हो। रेत पर बड़े, पंजेदार पैरों के निशान थे। किकी उसके साथ-साथ चली। धीरे से। उसने बताया कि ये कंगारू के निशान हैं। वह जानती थी, क्योंकि वह देखती थी। और उसे कोई जल्दी नहीं थी। किकी तट के किनारे रुक गई। कोआला को खुली जगहें पसंद नहीं। उन्हें पेड़ पसंद हैं। कायो ने किकी को गले लगाया। उसका फ़र नरम और गर्म था। उससे यूकेलिप्टस की ख़ुशबू आ रही थी।
+    - तट पर हूगो इंतज़ार कर रहा था। गुलाबी आसमान के सामने बड़ा और शांत। कायो समुद्र में कूदा और तैरकर हूगो के पास पहुँचा। हूगो ने पूछा कि कैसा रहा। और कायो ने उसे सब बताया। किकी के बारे में, जो छोटी, सलेटी और रोएँदार है। जो दिन में बीस घंटे सोती है। जो इतने धीरे चलती है कि घोंघा भी उससे आगे निकल जाए। और जो ऐसे पत्ते खाती है जिनका स्वाद कड़वी घास जैसा है। और उसने उसे पत्थरों की उस मीनार के बारे में बताया जो गिर पड़ी। उन सफ़ेद पक्षियों के बारे में जो चिल्लाए। उस कूकाबुरा के बारे में जो खुद ही आ गया। और उन पेड़ों के बारे में जो ढलते सूरज में चमकते हैं।
+    - '"और वह अब तक मिले सबसे समझदार जीवों में से एक है," कायो ने कहा। "क्योंकि उसने मुझे सिखाया कि कभी-कभी सबसे अच्छा यही होता है कि तुम बैठ जाओ और इंतज़ार करो।"'
+    - '"तुम लौटते हो..." हूगो ने कहा।'
+    - '"...पहले से ज़्यादा समझदार बनकर! पर इस बार मैं और भी शांत होकर लौटा हूँ," कायो ने कहा।'
+    - और वे रात में तैरते हुए चले गए। धीरे-धीरे। क्योंकि कहीं पहुँचने की कोई जल्दी नहीं थी।
+    - और अब, इस रोमांच के ख़त्म होने से पहले, कायो तुम्हें अपनी नई दोस्त किकी के बारे में कुछ मज़ेदार बातें बताना चाहता है। क्या तुम जानते हो कि कोआला दिन में बीस घंटे तक सोते हैं? यह तो लगभग पूरा दिन और पूरी रात है! वे इतना क्यों सोते हैं? क्योंकि यूकेलिप्टस के जो पत्ते वे खाते हैं, उनमें बहुत कम ताक़त होती है। इसलिए कोआला सोकर और आराम करके अपनी ताक़त बचाते हैं। समझदारी है न? क्या तुम जानते हो कि कोआला लगभग कभी पानी नहीं पीते? "कोआला" शब्द एक आदिवासी भाषा से आया है और इसका मतलब है "जो नहीं पीता"। कोआला अपना लगभग सारा पानी यूकेलिप्टस के पत्तों से ही ले लेते हैं। एक पत्ता कोआला के लिए पानी के एक गिलास जैसा है! क्या तुम जानते हो कि नवजात कोआला बस एक छोटी-सी टॉफ़ी जितने होते हैं? इतने नन्हे! और वे अपनी माँ के पेट पर बनी एक ख़ास थैली में, किसी छोटे बैग की तरह, छह महीने तक रहते हैं, उसके बाद ही बाहर की दुनिया में आते हैं!
+    - क्या तुम जानते हो कि हर कोआला की अपनी अलग उँगलियों की छाप होती है, बिलकुल इंसानों की तरह? कोआला की छाप इंसानों की छाप से इतनी मिलती-जुलती है कि जानकारों को भी उन्हें अलग पहचानने में मुश्किल होती है! किकी की अपनी एक छाप है, और पूरी दुनिया में वैसी दूसरी कोई नहीं।
+    - और एक आख़िरी बात। क्या तुम जानते हो कि कोआला पेड़ों को गले लगाते हैं? सचमुच! गर्मी के दिनों में कोआला यूकेलिप्टस के तनों को अपनी बाँहों में भर लेते हैं, क्योंकि छाल हवा से ज़्यादा ठंडी होती है। यह कोआला वाला एयर कंडीशनर है, तुम पेड़ को गले लगाते हो और तुम्हें ठंडक मिल जाती है!
+    - यह था कायो पेंगुइन के रोमांच का चौथा भाग। कायो कोआला किकी से मिला और उसने सीखा कि कभी-कभी सबसे अच्छा यही होता है कि तुम बैठ जाओ और इंतज़ार करो। पर सफ़र जारी है। अगले भाग में, कायो एक ऐसे देश जाएगा जहाँ लोग नमस्ते करने के लिए झुकते हैं। वह किसी छोटे, फुर्तीले और बहुत, बहुत तमीज़दार से मिलेगा। किसी ऐसे से जो पेड़ों के बीच किसी कलाबाज़ की तरह छलाँग लगाता है। पर वह कहानी अगली बार।
+    - अगले रोमांच तक, नन्हे खोजी!
+    - समाप्त।
+    5:
+    - कायो पेंगुइन, नन्हा पेंगुइन, बड़ी दुनिया!
+    - और आज, झुकते हुए पेड़ों की धरती पर एक रोमांच।
+    - कायो और बंदर मीको।
+    - क्या तुम्हें कायो याद है? कायो एक नन्हा पेंगुइन है जो एक बर्फ़ीले द्वीप पर रहता है, बहुत दूर, दुनिया के सबसे निचले छोर पर। उसका कोट काला है, पेट सफ़ेद है, और उसके दो छोटे पंख हैं, जिन्हें वह खुश होने पर फड़फड़ाता है।
+    - कायो के अब चार दोस्त हैं। हूगो, वह व्हेल जो हर जगह रहती है। एड, भारत के जंगल का वह हाथी जो कभी नहीं भूलता। ज़ूज़ा, अफ़्रीका के सवाना की वह ज़िराफ़ जो सबसे दूर तक देखती है। और किकी, ऑस्ट्रेलिया की वह कोआला, जिसने उसे सिखाया कि इंतज़ार करना अच्छा होता है। और आज हूगो उत्तर की ओर तैर रहा था। बहुत, बहुत दूर उत्तर की ओर।
+    - हूगो ने बताया कि वे जापान जा रहे हैं। उसने कहा कि यह एक ऐसा देश है जहाँ लोग झुककर नमस्ते करते हैं। कायो को पता ही नहीं था कि "झुकना" क्या होता है। बर्फ़ीले द्वीप पर पेंगुइन अपने पंख फड़फड़ाते थे। या पानी में कूद जाते थे। या चिल्लाते थे। कोई झुकता नहीं था।
+    - समुद्र शांत था। ख़ामोश। मानो किसी ने उसे हाथ से समतल कर दिया हो। और पानी पर पंखुड़ियाँ तैर रही थीं। छोटी, गुलाबी पंखुड़ियाँ। कायो ने एक पंख से पकड़ ली। वह मुलायम थी। गुनगुनी। बर्फ़ जैसी ठंडी नहीं, हालाँकि दिखने में थोड़ी बर्फ़ जैसी ही थी। गुलाबी बर्फ़।
+    - हूगो ने बताया कि ये चेरी के फूलों की पंखुड़ियाँ हैं, साकुरा, जापानी में इन्हें ऐसे ही कहते हैं। चेरी के पेड़ों से। जापान में ये वसंत में खिलते हैं, और इनकी पंखुड़ियाँ हर तरफ़ उड़ती हैं। समुद्र के ऊपर तक।
+    - और तभी कायो को ज़मीन दिखी। यह किनारा उन सब किनारों से अलग था जो कायो जानता था। यहाँ कोई बड़ा समुद्र तट नहीं था। यहाँ काई से ढकी चट्टानें थीं। और उनके पीछे, ऐसे पेड़ जिनकी डालें नर्तकियों की तरह झुकी हुई थीं। और पूरी तरह गुलाबी फूलों से ढके हुए।
+    - '"यहाँ तमीज़ से रहना," हूगो ने कहा। "जापान में इसका बहुत मतलब होता है।"'
+    - कायो चट्टानों पर कूदा और पेड़ों के बीच दौड़ पड़ा। तमीज़ से रहना। ज़रूर। कायो हमेशा तमीज़ से रहता है। यानी... लगभग हमेशा।
+    - कायो चेरी के पेड़ों के बीच एक पगडंडी पर चला। गुलाबी पंखुड़ियाँ उस पर गुनगुनी बारिश की तरह गिर रही थीं। वह उन्हें अपने पंखों से पकड़ता, ऊपर उछालता और हँसता। यहाँ हर चीज़ सलीक़े से रखी लगती थी। पगडंडियाँ सीधी और साफ़। पत्थर क़तार में जमाए हुए। पत्थरों पर उगी काई तक ऐसी लगती थी मानो किसी ने उसे कंघी की हो। और ख़ामोशी थी। बर्फ़ीले द्वीप जैसी ख़ामोशी नहीं। एक अलग तरह की ख़ामोशी। ऐसी ख़ामोशी जैसी उस कमरे में होती है जहाँ कोई ध्यान से सुन रहा हो।
+    - और तभी कायो को एक बग़ीचा दिखा। पर फूलों वाला बग़ीचा नहीं। इस बग़ीचे में सिर्फ़ पत्थर थे। और रेत। सफ़ेद, चिकनी रेत, जिस पर लकीरें खिंची थीं। लकीरें लहरदार थीं। समुद्र की लहरों जैसी। साफ़, बराबर, ख़ूबसूरत।
+    - कायो को जिज्ञासा हुई। और जिज्ञासु नन्हे पेंगुइन हमेशा और जानना चाहते हैं। वह पास गया। रेत को छूने का मन कर रहा था। इतनी मुलायम। इतनी चिकनी। कायो ने रेत पर एक पैर रखा। और तुरंत पछताया।
+    - उसके पैर ने एक निशान छोड़ दिया। एक बड़ा, पेंगुइन के आकार का निशान, ठीक एक बेहतरीन लकीर के बीचोंबीच। कायो ने अपना पैर पीछे खींचा। पर अब दो निशान थे।
+    - '"शायद मैं इसे ठीक कर सकता हूँ," कायो ने सोचा।'
+    - यह एक आइडिया था। और कायो के ज़्यादातर आइडिया की तरह, यह उसके दिमाग़ में असल ज़िंदगी से बेहतर लगता था। कायो ने एक टहनी उठाई। उसने लकीर दोबारा खींचने की कोशिश की। पर लकीर टेढ़ी निकली। तो उसने और लकीरें खींचीं। टहनी टूट गई। कायो ने दूसरी उठाई। लकीर फिर भी टेढ़ी निकल रही थी।
+    - वह और तेज़ी से खींचने लगा। और तेज़ी से। और टहनी को और गहरा दबाने लगा। और फिर, पाँच मिनट बाद बग़ीचा ऐसा लग रहा था मानो जंगली सीलों का झुंड उसमें से दौड़ता हुआ गुज़रा हो। हर तरफ़ पैरों के निशान। टेढ़ी लकीरें। टूटी टहनियाँ। एक पत्थर अपनी जगह से खिसका हुआ। पगडंडी पर रेत। पत्थरों पर रेत। कायो पर रेत।
+    - 'कायो बग़ीचे के बीचोंबीच खड़ा था। पंखों में रेत। पंख के नीचे एक टहनी। और चेहरे पर ऐसा भाव जो कह रहा था: "मैंने नहीं किया।" पर किया उसी ने था।'
+    - और तभी उसे अपने पीछे एक हल्की-सी आवाज़ सुनाई दी। जैसे कोई गला साफ़ करना चाहता हो पर इतनी तमीज़ रखता हो कि ज़ोर से न करे। बग़ीचे के ठीक उस पार, एक डाल पर, कोई छोटा-सा बैठा था। भूरा। छोटी पूँछ और चमकीली, ख़ुशमिज़ाज आँखों वाला।
+    - वह छोटा भूरा जीव डाल से नीचे कूदा। चुपचाप। बिना कोई आवाज़ किए। वह ज़मीन पर किसी पंख की तरह उतरा। फिर वह आगे की ओर झुका। बाँहें बग़ल में। सिर नीचे। वह एक पल ऐसे ही रुका रहा। फिर सीधा खड़ा हो गया। कायो को नहीं पता था कि वह क्या है। पर वह ख़ास लग रहा था।
+    - '"मैं मीको हूँ," मीको ने कहा। उसकी आवाज़ नरम और शांत थी।'
+    - कायो ने वैसे ही नमस्ते करने की कोशिश की। उसने अपना सिर झुकाया। ज़रा ज़्यादा ही ज़ोर से, और चोंच के बल गिरते-गिरते बचा!
+    - '"और मैं कायो हूँ!" कायो ने खुद को सँभालते हुए कहा। "मैं एक पेंगुइन हूँ। और मैंने अभी-अभी तुम्हारा बग़ीचा बिगाड़ दिया।"'
+    - मीको ने बग़ीचे को देखा। फिर कायो को। फिर दोबारा बग़ीचे को। कायो को लगा कि अब डाँट पड़ेगी। या ग़ुस्सा। बर्फ़ीले द्वीप पर दादी रोज़ा का चेहरा ठीक ऐसा ही हो जाता। पर मीको चिल्लाया नहीं। उसने नाक तक नहीं सिकोड़ी।
+    - '"रेत पर लकीरें दोबारा खींची जा सकती हैं," मीको ने कहा। "आओ। मैं दिखाता हूँ।"'
+    - वह बग़ीचे के पीछे एक छोटी-सी कोठरी तक गया। वह एक रेक लेकर लौटा। बाँस का एक छोटा, कंघी जैसा रेक। और उसने बग़ीचा ठीक करना शुरू किया। धीरे से। शांति से। लकीर दर लकीर। लहर दर लहर। रेक रेत पर बराबर, ख़ूबसूरत निशान बनाता जा रहा था। मीको ने कायो को दूसरा रेक थमाया। एक छोटा वाला। कायो ने उसे लिया। और रेत पर लकीरें खींचनी शुरू कीं। उसकी लकीरें टेढ़ी थीं। ऊबड़-खाबड़।
+    - वे बारिश के बाद के केंचुओं जैसी लग रही थीं। पर मीको ने उन्हें ठीक नहीं किया। उसने यह नहीं कहा कि "ग़लत है"। उसने बस उनके बगल में अपनी लकीरें खींचीं, साफ़, बराबर, ख़ूबसूरत, और इंतज़ार किया। और कायो ने फिर कोशिश की। और धीरे से। और शांति से। लकीर थोड़ी बेहतर निकली। और फिर से। और भी बेहतर। दस मिनट बाद बग़ीचा लगभग पहले जैसा लगने लगा। बेहतरीन नहीं। पर सुंदर। कायो ने तीन ऐसी लकीरें खींचीं जिन पर उसे सचमुच गर्व था।
+    - '"सुंदर," मीको ने कहा।'
+    - यह सिर्फ़ एक शब्द था। पर कायो को लगा जैसे उसने कोई मुक़ाबला जीत लिया हो।
+    - और तभी बारिश शुरू हो गई। एक साथ नहीं। पहले एक बूँद। फिर एक और। वे चेरी के पत्तों पर हल्की टप-टप-टप के साथ गिर रही थीं। मीको ने अपना सिर उठाया। उसने हवा सूँघी।
+    - '"बारिश," मीको ने कहा। और वह मुस्कुराया।'
+    - और फिर उसने कुछ कमाल का किया। वह एक डाल पर कूदा। उस डाल से दूसरी डाल पर। दूसरी से तीसरी पर। तेज़ी से। बहुत तेज़ी से। सर्कस के किसी कलाबाज़ की तरह। वह डालों को हाथों से पकड़ता और एक डाल से दूसरी डाल पर छलाँग लगाता जाता, मानो पूरा जंगल उसका खेल का मैदान हो। और वह पत्तों के बीच ग़ायब हो गया।
+    - '"मीको! रुको!" कायो ने पुकारा।'
+    - मीको नहीं रुका। बारिश होने पर बंदर नहीं रुकते। बारिश तो छलाँग लगाने का न्योता है। कायो उसके पीछे दौड़ा। पगडंडी बाँसों के बीच से नीचे की ओर जाती थी। बारिश और तेज़ हो गई। बूँदें बाँसों पर ऐसे बज रही थीं जैसे मेज़ पर उँगलियाँ।
+    - पगडंडी के पत्थर भीग रहे थे। और फिसलनदार हो रहे थे। बहुत फिसलनदार। कायो दौड़ा। कायो फिसला। और फिर कायो फिसलता चला गया...
+    - सर्रर्रर्र! भीगे पत्थरों की पगडंडी फिसलपट्टी बन चुकी थी। कायो पेट के बल फिसल रहा था, बाँसों के बीच से, किसी बर्फ़ीली ढलान पर पेंगुइन की तरह, बस यहाँ बर्फ़ नहीं थी। यहाँ भीगे पत्थर थे। और काई। और पेड़ों की जड़ें।
+    - सर्रर्रर्र! डालें उसके सिर को छूती जा रही थीं। पत्ते उसकी चोंच में घुस रहे थे। कायो ने रुकने की कोशिश की, पर भीगे पत्थर पेंगुइनों की नहीं सुनते। पगडंडी के आख़िर में कोई दीवार नहीं थी। कोई पेड़ नहीं था। पगडंडी के आख़िर में था...
+    - छपाक! पानी। गर्म पानी! बहुत गर्म पानी! कायो गरम पानी के छोटे कुंड में इतनी ज़ोर से गिरा कि पानी चारों ओर उछल गया। वह इतना डूब गया कि सिर्फ़ उसके सिर की चोटी दिख रही थी। पानी सूप जितना गुनगुना था। कायो अब तक जितने भी पानी में तैरा था, यह उन सबसे गुनगुना था! पानी से भाप उठ रही थी।
+    - और तभी उसे हाथ महसूस हुए। बहुत सारे हाथ। रोएँदार हाथ। उन्होंने उसे पंखों से पकड़ा। पीठ से। पैरों से। वे उसे ऊपर खींच रहे थे। कायो ने पानी से सिर बाहर निकाला। और उसने आँखें देखीं। बहुत सारी आँखें। उसके चारों ओर, भाप के बादलों के बीच, बंदर बैठे थे। बहुत सारे बंदर। भूरे, गुलाबी चेहरों वाले। और वे सब कायो को बहुत पास से देख रहे थे। कायो ने अपनी चोंच खोली। पर वह कुछ कह ही नहीं पाया। क्योंकि बंदरों ने उसे साफ़ करना शुरू कर दिया।
+    - एक बंदर उसके सिर के पंख टटोलने लगा। दूसरा उसका पंख पोंछने लगा। तीसरा, चौथा, पाँचवाँ, उसके पेट, पीठ और पूँछ के पंख सँवारने लगे। वे उसे सँवार रहे थे। सहला रहे थे। पोंछ रहे थे। सुखा रहे थे। किसी कार वॉश की तरह। पर ब्रश की जगह, बीस बंदरों के हाथ। कायो डर गया था। पूरी तरह डर गया था। उसने छूटने की कोशिश की, पर बंदरों ने उसे कसकर पकड़ रखा था। और वे बहुत ध्यान से काम कर रहे थे। मानो दुनिया के सबसे क़ीमती ख़ज़ाने को साफ़ कर रहे हों।
+    - '"मीको!" कायो चिल्लाया। "मीकोऽऽ!"'
+    - और तभी मीको कुंड के ऊपर एक डाल पर आ गया। उसने कायो को देखा और बंदरों को। और, पहली बार, वह हँस पड़ा। ज़ोर से। पूरे दिल से। वह नीचे कूदा और कायो के बगल में बैठ गया।
+    - '"ये मेरे दोस्त हैं," मीको ने कहा। "एक-दूसरे को प्यार से सँवारना ही इनका नमस्ते कहने का तरीक़ा है। हमारे यहाँ इसका मतलब होता है: तुम मुझे पसंद हो।"'
+    - '"क्या ये आम तरीक़े से नमस्ते नहीं कह सकते?!" कायो ने पूछा, जबकि एक बंदर का हाथ अब भी उसके सिर के पंख सँवार रहा था।'
+    - '"कह सकते हैं," मीको ने कहा। "पर फिर स्वागत इतना प्यार भरा नहीं होता!"'
+    - कायो ने छटपटाना बंद कर दिया। उसने अपने चारों ओर बैठे बंदरों को देखा। वे उसे प्यार से देख रहे थे। वे मुस्कुरा रहे थे। एक नन्हे बंदर ने उसका पंख सहलाया और उससे सट गया। कायो ने गहरी साँस छोड़ी। ठीक है। शायद यह इतना डरावना था भी नहीं। यह अजीब था। बहुत अजीब। पर प्यारा।
+    - बारिश रुक गई। बाँसों के पीछे डूबता सूरज आसमान को नारंगी और बैंगनी रंग रहा था। कायो गरम पानी के कुंड में बैठा था। उसके चारों ओर बंदर बैठे थे। मीको उसके बगल में बैठा था। किसी को कोई जल्दी नहीं थी। कोई आवाज़ नहीं कर रहा था। पानी से भाप ऐसे उठ रही थी जैसे चिमनी से धुआँ। बर्फ़ीले द्वीप पर पानी हमेशा ठंडा रहता था। यहाँ पानी तुम्हें गले लगा लेता था।
+    - और तभी, पेड़ों के बीच की पगडंडियों पर, नन्ही रोशनियाँ जलने लगीं। लालटेनें। काग़ज़ की लालटेनें। गोल, सफ़ेद और नारंगी, लकड़ी के खंभों पर टँगी हुईं। एक के बाद एक। पूरी पगडंडी एक नरम, गर्म चमक से जगमगा उठी। सैकड़ों लालटेनें। पूरी पहाड़ी झिलमिला रही थी।
+    - कायो देखता रहा। और उसे याद आया। समुद्र में चमकती मछलियाँ, जब वह हूगो के साथ था। जंगल में जुगनू, जब वह एड के साथ था। सवाना के ऊपर तारे, जब वह ज़ूज़ा के सिर पर सवार था। ऑस्ट्रेलिया में चमकते पेड़, जब वह किकी के साथ बैठा था। और अब, जापान में काग़ज़ की लालटेनें। सब कुछ चमकता है, कायो ने सोचा। पानी के नीचे, भारत के जंगल में, आसमान में, ऑस्ट्रेलिया के जंगल में, और पगडंडियों पर।
+    - किसी ने ये लालटेनें बनाई थीं। काग़ज़ काटा, अंदर एक मोमबत्ती रखी। अपने लिए नहीं। दूसरों के लिए। ताकि दूसरे अँधेरे में चल सकें और उन्हें डर न लगे। कायो ने मीको को देखा। मीको, जिसने बग़ीचे के लिए उस पर चिल्लाया नहीं था। जिसने उसे एक रेक दिया और लकीरें खींचना सिखाया। जिसके दोस्तों ने कायो का स्वागत एक साथ बीस हाथों से किया। मीको गरम पानी में बैठा लालटेनों को देख रहा था। वह ऐसा लग रहा था जिसके लिए अच्छा होना साँस लेने जितना आसान हो। वह बस ऐसा करता है।
+    - किनारे की चट्टानों पर हूगो इंतज़ार कर रहा था। बैंगनी आसमान के सामने बड़ा और शांत। कायो मीको के सामने खड़ा हुआ। और झुका। धीरे से। नरमी से। पहली बार जितना गहरा नहीं। जैसे हवा चलने पर कोई पेड़ झुकता है। हल्के से। मीको ने भी झुककर जवाब दिया।
+    - कायो समुद्र में कूदा और तैरकर हूगो के पास पहुँचा।
+    - '"हूगो!" कायो ने पुकारा। "वहाँ बंदर हैं! और वे गरम पानी में नहाते हैं! और मैंने एक बग़ीचा बिगाड़ दिया! और मैं पूरी पहाड़ी पर पेट के बल फिसला! और मैं पानी में जा गिरा! और बंदरों ने मुझे पकड़कर सँवार दिया! और मीको हँसा! और लालटेनें!"'
+    - हूगो ने इंतज़ार किया कि कायो पहले साँस ले ले।
+    - '"और तुम्हें सबसे ज़्यादा हैरानी किस बात पर हुई?" हूगो ने पूछा।'
+    - कायो ने सोचा।
+    - '"कि मीको चिल्लाया नहीं," कायो ने कहा। "न मुझ पर बग़ीचे के लिए। न बंदरों पर मुझे सँवारने के लिए। वह कभी नहीं चिल्लाता। और फिर भी सब ठीक रहता है।"'
+    - हूगो मुस्कुराया।
+    - '"तुम लौटते हो..." हूगो ने कहा।'
+    - '"...पहले से ज़्यादा समझदार बनकर!" कायो ने कहा। "पर इस बार मैं ज़्यादा तमीज़दार होकर भी लौटा हूँ। और अपनी ज़िंदगी में सबसे ज़्यादा साफ़-सुथरा।"'
+    - और वे रात में तैरते हुए चले गए। और उनके पीछे, जापान के किनारे पर, हज़ारों लालटेनें अँधेरे में चमक रही थीं। जैसे किसी ने तारों को उठाकर ज़मीन पर रख दिया हो।
+    - और अब, इस रोमांच के ख़त्म होने से पहले, कायो तुम्हें अपने नए दोस्त मीको के बारे में कुछ मज़ेदार बातें बताना चाहता है। क्या तुम जानते हो कि जापानी मकाक सचमुच गरम पानी के कुंडों में नहाते हैं? बिलकुल मीको और कायो की तरह! जापान में जिगोकुदानी नाम की एक जगह है, जहाँ बंदर गुनगुने पानी में बैठे रहते हैं और चारों ओर बर्फ़ पड़ी होती है। वे किसी विशाल बाथटब में रोएँदार गेंदों जैसे लगते हैं! क्या तुम जानते हो कि जापानी मकाक दुनिया के किसी भी दूसरे बंदर से ज़्यादा उत्तर में रहते हैं? वे ऐसी जगहों पर रहते हैं जहाँ बर्फ़ गिरती है और बहुत ठंड पड़ती है। इसीलिए उन्हें "बर्फ़ के बंदर" कहा जाता है।
+    - क्या तुम जानते हो कि मकाक एक-दूसरे से सीख सकते हैं? जापान के कोशिमा द्वीप पर एक नन्ही बंदरिया ने शकरकंद को पानी में धोना शुरू किया, ताकि उन पर से रेत हट जाए। बाक़ी बंदरों ने उसे देखा, और वैसा ही करने लगे। समय के साथ उनके बच्चों और उनके बच्चों ने भी यह सीख लिया। कितने समझदार!
+    - और एक आख़िरी बात। क्या तुम जानते हो कि मकाक सचमुच एक-दूसरे को सँवारते हैं? यह सिर्फ़ फ़र साफ़ करना नहीं है, इससे उन्हें एक-दूसरे के क़रीब और शांत महसूस होता है। दोस्त बंदर अक्सर एक-दूसरे को इसी तरह साफ़ करते हैं।
+    - यह था कायो पेंगुइन के रोमांच का पाँचवाँ भाग। कायो बंदर मीको से मिला और उसने सीखा कि तमीज़ सिर्फ़ नियमों की बात नहीं है, यह दूसरों के लिए कुछ अच्छा करने की बात है, इसलिए कि तुम करना चाहते हो, इसलिए नहीं कि तुम्हें करना पड़ता है। और यह भी कि बीस बंदरों के हाथ डरावने होते हैं। पर गर्मजोशी से भरे। पर सफ़र जारी है। अगले भाग में, कायो एक बड़े हरे जंगल में जाएगा जहाँ पेड़ इतने ऊँचे उगते हैं कि आसमान ही नहीं दिखता। वह किसी रंग-बिरंगे, शोर मचाने वाले और बहुत बातूनी से मिलेगा। किसी ऐसे से जो इतना बोलता है कि सुनना ही भूल जाता है। पर वह कहानी अगली बार।
+    - अगले रोमांच तक, नन्हे खोजी!
+    - समाप्त।

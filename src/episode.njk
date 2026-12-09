@@ -86,6 +86,21 @@ eleventyExcludeFromCollections: true
     <p class="episode__clip">{{ L.clipLabel }} <a href="{{ langRoot }}{{ edu.slug }}/{{ site.indexFile }}#{{ clip }}">{{ edu.fragments[clip].title[lang] }}</a></p>
     {% endif %}
 
+    {#- Cała bajka do czytania (na razie PL i HI, src/_data/episodeTexts.yaml): zwykły tekst w HTML z buildu, details domyślnie zamknięty.
+        Jeden element listy = jeden akapit, bez łączenia i dzielenia. Nie trafia do JSON-LD ani opisów meta. -#}
+    {%- set fullText = episodeTexts.texts[lang] and episodeTexts.texts[lang][n] %}
+    {% if fullText %}{% set FT = episodeTexts.labels[lang] %}
+    <section id="full-text" class="full-text" aria-labelledby="full-text-h">
+      <h2 id="full-text-h">{{ FT.heading }}</h2>
+      <p class="full-text__note">{{ FT.note }}</p>
+      <details>
+        <summary>{{ FT.toggle }}</summary>
+        {% for para in fullText %}<p>{{ para }}</p>
+        {% endfor %}
+      </details>
+    </section>
+    {% endif %}
+
     {%- set others = [] %}{% for code in site.langs %}{% if code != lang and (episodePages.pages | epSlug(code, n)) %}{% set others = (others.push(code), others) %}{% endif %}{% endfor %}
     {% if others.length %}
     <section class="episode__langs" aria-labelledby="langs-h">

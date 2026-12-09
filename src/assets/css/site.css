@@ -471,6 +471,26 @@ section { padding-block: 40px; }
 .facts h2 { margin-bottom: 4px; }
 .facts__src { font-size: 0.875rem; color: var(--ink-soft); }
 .episode__clip { margin-top: 28px; max-width: 70ch; }
+
+/* Cała bajka do czytania (strony odcinków PL i HI): szerokość i krój jak opis odcinka, tekst w zwiniętym details. */
+.full-text { margin-top: 44px; max-width: 62ch; }
+.full-text__note { margin-top: 8px; color: var(--ink-soft); }
+.full-text details { margin-top: 12px; border-top: 1px dashed var(--line); }
+.full-text summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px;
+  min-height: 44px; padding-block: 8px; font-weight: 700; color: var(--blue);
+}
+.full-text summary::-webkit-details-marker { display: none; }
+.full-text summary::after {
+  content: ""; flex: none; width: 10px; height: 10px; margin-left: 2px;
+  border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor; transform: rotate(45deg) translateY(-3px);
+  transition: transform 0.15s ease;
+}
+.full-text details[open] summary::after { transform: rotate(-135deg) translateY(-3px); }
+@media (prefers-reduced-motion: reduce) { .full-text summary::after { transition: none; } }
+.full-text summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 8px; }
+.full-text details > p { margin-top: 0.9em; overflow-wrap: break-word; }
+.full-text details > p:lang(hi) { line-height: 1.9; }
 .episode__langs { margin-top: 40px; }
 .episode__langs ul { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; }
 .episode__langs a { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; min-height: 44px; padding-block: 8px; }
