@@ -33,7 +33,7 @@ pages:
     eyebrow: "Na Mikołajki i święta"
     heading: "Bajka świąteczna z Pingwinkiem Kajo"
     # zdanie pod H1; {count} = shows.pl.count
-    summary: "Świąteczna bajka do słuchania dla dzieci, około 15 minut, za darmo na YouTube, Spotify i w Apple Podcasts, także po angielsku i niemiecku. Poza nią seria ma {count} polskich odcinków."
+    summary: "Świąteczna bajka do słuchania dla dzieci, około 15 minut, za darmo na YouTube, Spotify i w Apple Podcasts, także po angielsku, niemiecku i w hindi. Poza nią seria ma {count} polskich odcinków."
     pill: "Na święta"
     firstTimeQ: "Pierwszy raz u Kaja?"
     firstTimeLink: "Zacznij od odcinka 1 →"
@@ -59,7 +59,7 @@ pages:
     eyebrow: "For Christmas"
     heading: "A Christmas story with Kayo the Penguin"
     # zdanie pod H1; {count} = shows.en.count
-    summary: "A Christmas audio story for kids, about 14 minutes long and free on YouTube, Spotify and Apple Podcasts, also in Polish and German. Kayo has {count} more episodes in English."
+    summary: "A Christmas audio story for kids, about 14 minutes long and free on YouTube, Spotify and Apple Podcasts, also in Polish, German and Hindi. Kayo has {count} more episodes in English."
     pill: "Christmas"
     firstTimeQ: "New to Kayo?"
     firstTimeLink: "Start with Episode 1 →"
@@ -87,7 +87,7 @@ pages:
     eyebrow: "Zu Weihnachten"
     heading: "Eine Weihnachtsgeschichte mit Kajo dem Pinguin"
     # zdanie pod H1; "vier Hörbüchern" wpisane
-    summary: "Weihnachtsgeschichte für Kinder zum Hören mit Kajo. Das Extra zu den vier Hörbüchern dauert rund 15 Minuten. Gratis auf YouTube, Spotify und Apple Podcasts. Auch auf Polnisch und Englisch."
+    summary: "Weihnachtsgeschichte für Kinder zum Hören mit Kajo. Das Extra zu den vier Hörbüchern dauert rund 15 Minuten. Gratis auf YouTube, Spotify und Apple Podcasts. Auch auf Polnisch, Englisch und Hindi."
     pill: "Weihnachten"
     firstTimeQ: "Neu bei Kajo?"
     firstTimeLink: "Folge 1 als Hörbuch →"
@@ -97,6 +97,32 @@ pages:
     more:
       - "Der Schlitten des Weihnachtsmanns steckt im Schnee fest. Die Pinguine spannen sich selbst davor und halten die Seile in den Schnäbeln, bis alle übereinander purzeln wie Dominosteine. Dann hat Kajo eine bessere Idee. Auf dem Weg begegnen Kajo und Radek Robben und einem Albatros."
       - "Die Geschichte dauert etwa 15 Minuten. Sie passt zum Nikolausmorgen, zur Autofahrt zu den Großeltern und zu einem ruhigen Abend im Dezember."
+
+  # Teksty HI: claude/HANDOFF_Strona_WWW_Swieta_HI_2026-12-08.md (czat promocyjny). Zdania pod H1 (summary) jeszcze nie ma: akapit się nie pokazuje.
+  hi:
+    slug: "christmas"
+    aliases: []
+    bannerFrom: "2026-12-09"     # albo dzien publikacji na YouTube i Spotify, jesli pozniejszy
+    bannerUntil: "2027-01-06"
+    banner: "क्रिसमस के लिए: कायो और लापता सांता। सुनें"
+    bannerEyebrow: "क्रिसमस के लिए"
+    bannerTitle: "कायो और लापता सांता"
+    bannerCta: "सुनें →"
+    bannerImages:
+      - "/img/swieta26-pasek-a.webp"
+      - "/img/swieta26-pasek-b.webp"
+    metaTitle: "कायो और लापता सांता: बच्चों के लिए क्रिसमस की कहानी | HolaOla Kahaniyan"
+    metaDescription: "बच्चों के लिए क्रिसमस की ऑडियो कहानी: बर्फ़ीला तूफ़ान, रेनडियर रादेक और लापता सांता। लगभग 16 मिनट, YouTube और Spotify पर मुफ़्त।"
+    eyebrow: "क्रिसमस के लिए"
+    heading: "कायो पेंगुइन के साथ क्रिसमस की कहानी"
+    pill: "क्रिसमस"
+    firstTimeQ: "पहली बार यहाँ?"
+    firstTimeLink: "एपिसोड 1 से शुरू करें →"
+    image: "/img/og-swieta26-hi.jpg"
+    imageAlt: "व्हेल हूगो की पीठ पर कायो पेंगुइन और रेनडियर रादेक, पीछे सांता की स्लेज के पास पेंगुइन"
+    more:
+      - "पेंगुइन रस्सियाँ चोंच में पकड़कर स्लेज खींचते हैं: उनके नन्हे पैर बर्फ़ पर फिसलते हैं, रस्सियाँ छूट जाती हैं और वे डोमिनो की गोटियों की तरह लुढ़क जाते हैं, जब तक कायो को एक तरकीब नहीं सूझती। रास्ते में कायो और रादेक सीलों और एक अल्बाट्रॉस से मिलते हैं, और आख़िर में वालरस द्वीप पहुँचते हैं। वहाँ वालरसों के बीच लाल कोट पहने कोई लेटा है, जिसे पूरा यक़ीन है कि वह एक वालरस है।"
+      - "कहानी लगभग 16 मिनट की है। क्रिसमस पर, सफ़र में और सर्दियों की शामों के लिए।"
 
 episodes:
   - id: "mikolaj"
@@ -132,3 +158,13 @@ episodes:
       published: "2026-12-02"
       cover: "/img/covers/swieta26_de.webp"
       credits: "Geschrieben von Jakub Leśniak. Erzählt mit dem lizenzierten Stimmmodell von Ola Stalmach."
+    hi:
+      title: "कायो और लापता सांता"
+      summary: "क्रिसमस से ठीक पहले कायो के बर्फ़ीले द्वीप पर रात भर बर्फ़ीला तूफ़ान चलता रहता है। सुबह रादेक नाम का एक अनोखा रेनडियर चिंता भरी ख़बर लेकर आता है: सांता लापता हैं, और सांता के बिना रेनडियर उड़ नहीं सकते। कायो और रादेक व्हेल हूगो की पीठ पर सांता को ढूँढने निकलते हैं।"
+      duration: "15:54"            # plik w feedzie Spotify; YouTube 15:47 (bez napisow koncowych)
+      youtube: "XCiCi4mxOqc"
+      spotify: "1UnD0FBIqrKDLxf7uluCI5"
+      apple: "1000806458980"       # Apple pokazał odcinek 9.12 rano
+      published: "2026-12-08"      # YouTube publiczny 8.12 22:53, Spotify 8.12 (sprawdzone 8.12)
+      cover: "/img/covers/swieta26_hi.webp"
+      credits: "लिखा: याकुब लेश्न्याक। यह कहानी ओला स्तालमाख की आवाज़ के लाइसेंस प्राप्त मॉडल से बनाई गई है और इंसान की लिखी स्क्रिप्ट पर आधारित है।"
