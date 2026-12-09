@@ -42,7 +42,7 @@ eleventyExcludeFromCollections: true
 <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | rel(root) }}">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | rel(root) }}">
 <script type="application/ld+json">
-{{ lang | jsonld({ site: site, i18n: i18n, shows: shows, episodes: episodes, audiobooks: audiobooks }) | safe }}
+{{ lang | jsonld({ site: site, i18n: i18n, shows: shows, episodes: episodes, audiobooks: audiobooks, episodePages: episodePages }) | safe }}
 </script>
 </head>
 <body>
@@ -117,7 +117,7 @@ eleventyExcludeFromCollections: true
     <div class="wrap">
       <h2 id="start-h">{{ t.startHeading }}</h2>
       <p class="section-note">{{ t.startNote }}</p>
-      {{ card(eps[0], lang, t, i18n, shows, site, root, true) }}
+      {{ card(eps[0], lang, t, i18n, shows, site, root, true, episodePages.pages) }}
     </div>
   </section>
   {% endif %}
@@ -128,13 +128,27 @@ eleventyExcludeFromCollections: true
       <h2 id="more-h">{{ t.moreHeading }}</h2>
       <div class="grid">
         {% for ep in eps %}{% if not loop.first %}
-        {{ card(ep, lang, t, i18n, shows, site, root, false) }}
+        {{ card(ep, lang, t, i18n, shows, site, root, false, episodePages.pages) }}
         {% endif %}{% endfor %}
       </div>
     </div>
   </section>
   {% endif %}
   </div>
+
+  {#- Yoto: klucze są tylko w en.yaml, więc sekcja jest tylko na /en/. Bez logo i bez osadzeń z serwerów Yoto. -#}
+  {% if t.yotoHeading %}
+  <section class="yoto" aria-labelledby="yoto-h">
+    <div class="wrap">
+      <div class="yoto__box">
+        <h2 id="yoto-h">{{ t.yotoHeading }}</h2>
+        <p>{{ t.yotoText }}</p>
+        <p class="yoto__feed"><input type="text" id="yoto-feed" value="{{ t.yotoFeed }}" readonly aria-label="{{ t.yotoHeading }}: RSS feed" spellcheck="false">
+          <button type="button" class="copy" data-copy="{{ t.yotoFeed }}" data-target="yoto-feed" data-done="{{ t.copied }}">{{ t.yotoCopy }}</button></p>
+      </div>
+    </div>
+  </section>
+  {% endif %}
 
   <section class="bilingual" aria-labelledby="bi-h">
     <div class="wrap bilingual__grid">

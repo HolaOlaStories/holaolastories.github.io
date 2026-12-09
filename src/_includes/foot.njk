@@ -19,7 +19,7 @@
       <p class="foot__h">{{ t.footerLangs }}</p>
       <ul>
         {% for code in site.langs %}{% if code != lang %}
-        <li><a href="{{ root }}{{ code }}/{{ code | subPath(sub, christmas, edu) }}{{ site.indexFile }}" hreflang="{{ i18n[code].htmlLang }}" lang="{{ i18n[code].htmlLang }}" data-lang-link="{{ code }}">{{ i18n[code].langName }}: {{ i18n[code].series }}</a></li>
+        <li><a href="{{ root }}{{ code }}/{{ code | subPath(sub, christmas, edu, epCtx) }}{{ site.indexFile }}{{ code | subHash(sub, epCtx) }}" hreflang="{{ i18n[code].htmlLang }}" lang="{{ i18n[code].htmlLang }}" data-lang-link="{{ code }}">{{ i18n[code].langName }}: {{ i18n[code].series }}</a></li>
         {% endif %}{% endfor %}
       </ul>
     </div>

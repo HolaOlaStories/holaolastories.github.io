@@ -1,0 +1,112 @@
+---
+pagination:
+  data: epPageList
+  size: 1
+  alias: p
+permalink: "/{{ p.lang }}/{{ p.slug }}/index.html"
+eleventyExcludeFromCollections: true
+---
+{#- Strona odcinka (pl, en, es, hi; odcinki 1-5). Teksty strony: src/_data/episodePages.yaml.
+    Tytuł, opis, długość, okładka i linki: src/_data/episodes.yaml. Ciekawostki: tekst z końca odcinka. -#}
+{%- from "links.njk" import listen -%}
+{%- set lang = p.lang -%}
+{%- set n = p.number -%}
+{%- set t = i18n[lang] -%}
+{%- set L = episodePages.labels[lang] -%}
+{%- set show = shows[lang] -%}
+{%- set ep = episodes | byNumber(n) -%}
+{%- set v = ep[lang] -%}
+{%- set root = "../../" -%}
+{%- set langRoot = "../" -%}
+{%- set pageUrl = site.url + "/" + lang + "/" + p.slug + "/" -%}
+{%- set mins = v.duration | minutes -%}
+{%- set clip = episodePages.clip[n] -%}
+{%- set epCtx = { n: n, pages: episodePages.pages, audiobooks: audiobooks } -%}
+{%- set prev = episodePages.pages[lang] | byNumber(n - 1) -%}
+{%- set next = episodePages.pages[lang] | byNumber(n + 1) -%}
+<!doctype html>
+<html lang="{{ t.htmlLang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ p.metaTitle }}</title>
+<meta name="description" content="{{ p.metaDescription }}">
+{% if site.noindex %}<meta name="robots" content="noindex">
+{% endif %}<link rel="canonical" href="{{ pageUrl }}">
+{% for code in site.langs %}{% set s = episodePages.pages | epSlug(code, n) %}{% if s %}<link rel="alternate" hreflang="{{ i18n[code].htmlLang }}" href="{{ site.url }}/{{ code }}/{{ s }}/">
+{% endif %}{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}/en/{{ episodePages.pages | epSlug('en', n) }}/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ p.metaTitle.split(' | ')[0] }}">
+<meta property="og:description" content="{{ p.metaDescription }}">
+<meta property="og:url" content="{{ pageUrl }}">
+<meta property="og:image" content="{{ site.url }}{{ v.cover }}">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="{{ t.coverAlt }}: {{ v.title }}">
+<meta property="og:locale" content="{{ t.ogLocale }}">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2E3F58">
+<link rel="icon" href="{{ '/img/favicon-64.png' | rel(root) }}" type="image/png">
+<link rel="apple-touch-icon" href="{{ '/img/apple-touch-icon.png' | rel(root) }}">
+<link rel="preload" href="{{ '/assets/fonts/baloo-2-latin-800-normal.woff2' | rel(root) }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | rel(root) }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | rel(root) }}">
+<script type="application/ld+json">
+{{ lang | jsonldEpisode(n, { site: site, i18n: i18n, shows: shows, episodes: episodes, episodePages: episodePages }) | safe }}
+</script>
+</head>
+<body>
+{%- set brandHref = langRoot + site.indexFile -%}{%- set skipHref = "#tresc" -%}{%- set sub = "episode" -%}
+{% include "top.njk" %}
+
+<main id="top" class="episode">
+  <div class="wrap">
+    <p class="episode__back"><a href="{{ langRoot }}{{ site.indexFile }}#odcinki"><span aria-hidden="true">← </span>{{ L.allEpisodes }}</a></p>
+
+    <article class="episode__main" id="tresc" aria-labelledby="episode-h">
+      <div class="episode__head">
+        <p class="ep__meta"><span class="pill">{{ t.episode }} {{ n }}</span><span class="ep__time">{{ mins }} {{ t.minutes }}</span></p>
+        <h1 class="episode__h" id="episode-h">{{ v.title }}</h1>
+        <p class="summary">{{ L.summary | replace("{n}", n) | replace("{min}", mins) }}</p>
+      </div>
+      {#- Na telefonie przyciski słuchania nad okładką i opisem, żeby były na pierwszym ekranie (jak na stronie świątecznej). -#}
+      <div class="ep__listen episode__listen"><p class="ep__listen-label">{{ t.listenOn }}</p>{{ listen(v, show, t, "", false) }}</div>
+      <img class="episode__cover" src="{{ v.cover | rel(root) }}" srcset="{{ v.cover | replace('.webp', '-360.webp') | rel(root) }} 360w, {{ v.cover | rel(root) }} 720w" sizes="(min-width: 760px) 300px, 240px" width="720" height="720" alt="{{ t.coverAlt }}: {{ v.title }}" fetchpriority="high" decoding="async">
+      <p class="episode__desc">{{ v.summary }}</p>
+    </article>
+
+    <section class="facts" aria-labelledby="facts-h">
+      <h2 id="facts-h">{{ p.factsHeading }}</h2>
+      {% for f in p.facts %}<p>{{ f }}</p>
+      {% endfor %}<p class="facts__src">{{ L.factsSource }}</p>
+    </section>
+
+    {% if clip and edu.pages[lang] %}
+    <p class="episode__clip">{{ L.clipLabel }} <a href="{{ langRoot }}{{ edu.slug }}/{{ site.indexFile }}#{{ clip }}">{{ edu.fragments[clip].title[lang] }}</a></p>
+    {% endif %}
+
+    {%- set others = [] %}{% for code in site.langs %}{% if code != lang and (episodePages.pages | epSlug(code, n)) %}{% set others = (others.push(code), others) %}{% endif %}{% endfor %}
+    {% if others.length %}
+    <section class="episode__langs" aria-labelledby="langs-h">
+      <h2 id="langs-h">{{ t.otherLangs }}</h2>
+      <ul>
+        {% for code in others %}
+        <li><a href="{{ root }}{{ code }}/{{ episodePages.pages | epSlug(code, n) }}/{{ site.indexFile }}" hreflang="{{ i18n[code].htmlLang }}" lang="{{ i18n[code].htmlLang }}"><span class="lname">{{ i18n[code].langName }}</span> {{ ep[code].title }}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    {% if prev or next %}
+    <nav class="episode__nav" aria-label="{{ L.allEpisodes }}">
+      {% if prev %}<a class="episode__prev" href="../{{ prev.slug }}/{{ site.indexFile }}" rel="prev"><span class="episode__navl">{{ L.prev }}</span>{{ (episodes | byNumber(n - 1))[lang].title }}</a>{% endif %}
+      {% if next %}<a class="episode__next" href="../{{ next.slug }}/{{ site.indexFile }}" rel="next"><span class="episode__navl">{{ L.next }}</span>{{ (episodes | byNumber(n + 1))[lang].title }}</a>{% endif %}
+    </nav>
+    {% endif %}
+  </div>
+</main>
+
+{% include "foot.njk" %}
+</body>
+</html>

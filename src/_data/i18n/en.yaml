@@ -56,3 +56,9 @@ copied: "Copied"
 
 footerListen: "Kayo the Penguin on"
 footerLangs: "Other languages"
+
+# Yoto: sekcja pod listą odcinków, tylko na /en/ (HANDOFF_Strona_WWW_Strony_Odcinkow_Yoto, punkt 5; kroki według pomocy Yoto, 16.07.2026).
+yotoHeading: "Listen on a Yoto player"
+yotoText: "Kayo the Penguin is a free podcast, so you can add it to a Yoto player yourself. Go to yotoplay.com/create and sign in with the same email as your Yoto app. Choose Podcasts, then Add Podcast, paste the feed address below, tap \"Grab podcast details\" and save. Then open the new playlist in the Yoto app under Make Your Own and link it to a blank Make Your Own card."
+yotoFeed: "https://anchor.fm/s/115fb28c0/podcast/rss"
+yotoCopy: "Copy feed address"

@@ -10,13 +10,15 @@
 {%- endmacro %}
 
 {#- Karta odcinka. Kotwica #epN jest taka sama we wszystkich językach. -#}
-{% macro card(ep, lang, t, i18n, shows, site, root, featured) -%}
+{#- pages = episodePages.pages: tytuł karty prowadzi do strony odcinka, jeśli ona jest. -#}
+{% macro card(ep, lang, t, i18n, shows, site, root, featured, pages) -%}
 {% set v = ep[lang] %}
 <article class="ep{% if featured %} ep--featured{% endif %}" id="ep{{ ep.number }}" aria-labelledby="ep{{ ep.number }}-title">
   <img class="ep__cover" src="{{ v.cover | rel(root) }}" width="720" height="720" alt="{{ t.coverAlt }}: {{ v.title }}" {% if featured %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
   <div class="ep__head">
     <p class="ep__meta"><span class="pill">{{ t.episode }} {{ ep.number }}</span><span class="ep__time">{{ v.duration | minutes }} {{ t.minutes }}</span></p>
-    <h3 class="ep__title" id="ep{{ ep.number }}-title">{{ v.title }}</h3>
+    {%- set slug = pages | epSlug(lang, ep.number) %}
+    <h3 class="ep__title" id="ep{{ ep.number }}-title">{% if slug %}<a class="ep__link" href="{{ slug }}/{{ site.indexFile }}">{{ v.title }}</a>{% else %}{{ v.title }}{% endif %}</h3>
   </div>
   <p class="ep__summary">{{ v.summary }}</p>
   <div class="ep__listen"><p class="ep__listen-label">{{ t.listenOn }}</p>{{ listen(v, shows[lang], t, "", false) }}</div>

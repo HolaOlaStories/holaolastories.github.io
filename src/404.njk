@@ -24,12 +24,15 @@ eleventyExcludeFromCollections: true
   var E = {{ edu.order | dump | safe }}, EL = {{ site.langs | withPage(edu.pages) | dump | safe }};
   var f = new RegExp("^/(?:(" + EL.join("|") + ")/)?{{ edu.slug }}/(" + E.join("|") + ")(?:\\.html)?/?$", "i").exec(location.pathname);
   if (f) { location.replace("/" + (f[1] ? f[1].toLowerCase() + "/" : "") + "{{ edu.slug }}/#" + f[2].toLowerCase()); return; }
-  /* Strona świąteczna bez końcowego ukośnika albo w innej pisowni: /pl/swieta, /pl/święta. */
+  /* Strona świąteczna i strony odcinków bez końcowego ukośnika albo w innej pisowni: /pl/swieta, /pl/święta, /PL/Kajo-i-Slon-Ed. */
   var S = {
     {%- for code, xp in christmas.pages %}
     {%- set target = "/" + code + "/" + xp.slug + "/" %}
     "/{{ code }}/{{ xp.slug }}": "{{ target }}",
     {%- for a in xp.aliases %}"/{{ code }}/{{ a }}": "{{ target }}",{% endfor %}
+    {%- endfor %}
+    {%- for p in epPageList %}
+    "/{{ p.lang }}/{{ p.slug }}": "/{{ p.lang }}/{{ p.slug }}/",
     {%- endfor %}
   };
   var p = location.pathname;

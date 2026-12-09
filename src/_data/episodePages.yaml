@@ -1,0 +1,250 @@
+# Strony odcinków 1-5 (PL, EN, ES, HI). Czat promocyjny, 4.12.2026. Decyzja Jakuba 4.12: wracamy do stron odcinków (punkt 1B z 10.11).
+# Ciekawostki: tekst z końca odcinka, tak jak w nagraniu (PL: skrypty Oli z projektu; EN, ES, HI: Kajo_Skrypty_Finalne_2026-11-13).
+# Zmiany względem skryptu: bez zdania wstępu, długie myślniki zamienione na przecinki, PL "Aborygenów" wielką literą.
+# Tytuł, opis, długość, okładka, linki: z episodes.yaml (nie powtarzamy ich tutaj). clip: id karty z /xx/edu/.
+# HI: metaTitle, metaDescription, factsHeading i labels do sprawdzenia przez Codexa przed publikacją.
+# Zmiany czatu strony 9.12: "An 18-minute" (EN 3 i 5), "conoce al" (ES 2 i 5); labels.summary = wzory zdania pod H1
+# z HANDOFF_Strona_WWW_Strony_Odcinkow_Yoto, punkt 3a ({n} numer odcinka, {min} długość z episodes.yaml w minutach).
+clip:
+  1: hugo
+  2: zart
+  3: piasek
+  4: przepraszam
+  5: przyjaciele
+pages:
+  pl:
+  - number: 1
+    slug: kajo-i-wieloryb-hugo
+    metaTitle: 'Kajo i Wieloryb Hugo: bajka o wielorybie | HolaOla Bajki'
+    metaDescription: Pingwinek Kajo poznaje wieloryba Hugo. Bajka do słuchania, ok. 21 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o wielorybach.
+    factsHeading: Czy wiesz, że...? Ciekawostki o wielorybach
+    facts:
+    - Czy wiesz, że wieloryby to największe zwierzęta na całej Ziemi? Płetwal błękitny, taki jak Hugo, może mieć trzydzieści metrów długości. Tyle, co trzy autobusy ustawione jeden za drugim! A waży tyle, co dwadzieścia pięć słoni!
+    - Czy wiesz, że wieloryby oddychają powietrzem, tak jak ty? Dlatego muszą wypływać na powierzchnię. I kiedy wypuszczają powietrze przez dziurę na grzbiecie, tę samą, przez którą Kajo poleciał w górę, robi się taki wielki słup pary i wody, który widać z daleka!
+    - Czy wiesz, że wieloryby śpiewają? Naprawdę! Wieloryby wydają dźwięki, które są jak piosenki. I te piosenki słychać pod wodą na setki kilometrów. Kiedy Hugo mówił do Kaja takim głębokim głosem, to tak właśnie brzmi wieloryb.
+    - A czy wiesz, że wieloryby mają najlepszych przyjaciół? Płynie sobie wieloryb przez morze i spotyka innego wieloryba, i pływają razem, bo się lubią. Zupełnie jak Kajo i Hugo.
+    - I jeszcze jedno. Czy wiesz, że wieloryby żyją bardzo, bardzo długo? Niektóre nawet dwieście lat! Więc Hugo mógłby pamiętać czasy, kiedy prababcia twojej prababci była mała. To jest naprawdę stary wieloryb!
+  - number: 2
+    slug: kajo-i-slon-ed
+    metaTitle: 'Kajo i Słoń Ed: bajka o słoniu | HolaOla Bajki'
+    metaDescription: Pingwinek Kajo poznaje słonia Eda. Bajka do słuchania, ok. 18 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o słoniach.
+    factsHeading: Czy wiesz, że...? Ciekawostki o słoniach
+    facts:
+    - Czy wiesz, że słonie naprawdę nigdy nie zapominają? Mają niesamowitą pamięć i potrafią pamiętać miejsca, ludzi i inne słonie nawet po wielu, wielu latach. Babcia słonica pamięta drogę do wodopoju, przy którym była ostatni raz dwadzieścia lat temu!
+    - Czy wiesz, że słonie rozmawiają ze sobą dźwiękami tak niskimi, że ludzie ich nie słyszą? Stawiają stopy na ziemi i czują wibracje, tak rozmawiają na odległość nawet dziesięciu kilometrów! To tak, jakbyś mógł rozmawiać z przyjacielem, który jest w innym mieście!
+    - Czy wiesz, że trąba słonia ma ponad czterdzieści tysięcy mięśni? Cały twój organizm ma około sześciuset. Trąba może podnieść całe drzewo, ale też pojedynczy orzeszek. Jest mocna jak dźwig i delikatna jak palec.
+    - I jeszcze jedno. Kiedy mały słonik się urodzi, cała rodzina przychodzi go przywitać. Dotykają go trąbami i wydają radosne dźwięki. Bo dla słoni rodzina jest najważniejsza na świecie. Zupełnie jak dla pingwinków.
+  - number: 3
+    slug: kajo-i-zyrafa-zuza
+    metaTitle: 'Kajo i Żyrafa Zuza: bajka o żyrafie | HolaOla Bajki'
+    metaDescription: Pingwinek Kajo poznaje żyrafę Zuzę. Bajka do słuchania, ok. 19 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o żyrafach.
+    factsHeading: Czy wiesz, że...? Ciekawostki o żyrafach
+    facts:
+    - Czy wiesz, że żyrafa to najwyższe zwierzę na świecie? Dorosła żyrafa ma prawie sześć metrów wysokości! To tak, jakby postawić troje dzieci jedno na drugim, i jeszcze trochę. A sam język żyrafy ma pięćdziesiąt centymetrów! Taki długi, że żyrafa może nim czyścić sobie uszy!
+    - Czy wiesz, że żyrafy naprawdę śpią tylko trzydzieści minut dziennie? I to nie pod rząd! Drzemią po kilka minut, zwiniąwszy szyję w kółko i kładąc głowę na plecach. Wyglądają wtedy jak wielki, plamiasty precel!
+    - I jeszcze jedno. Czy wiesz, że małe żyrafy, kiedy się rodzą, spadają z wysokości prawie dwóch metrów? Bo mama żyrafa rodzi na stojąco! I mały żyrafiak wstaje i zaczyna chodzić w ciągu godziny. Od pierwszego dnia na własnych nogach, jak mały bohater. Zupełnie jak Kajo. Od pierwszego dnia, w drodze.
+  - number: 4
+    slug: kajo-i-koala-kiki
+    metaTitle: 'Kajo i Koala Kiki: bajka o koali | HolaOla Bajki'
+    metaDescription: Pingwinek Kajo poznaje koalę Kiki. Bajka do słuchania, ok. 20 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o koalach.
+    factsHeading: Czy wiesz, że...? Ciekawostki o koalach
+    facts:
+    - Czy wiesz, że koale śpią nawet dwadzieścia godzin dziennie? To prawie cały dzień i noc! Dlaczego tyle śpią? Bo liście eukaliptusa, które jedzą, mają mało energii. Więc koale oszczędzają siły, śpiąc i odpoczywając. Mądre, prawda?
+    - Czy wiesz, że koale prawie wcale nie piją wody? Słowo "koala" pochodzi z języka Aborygenów i znaczy "ten, który nie pije". Koale dostają prawie całą wodę z liści eukaliptusa, które jedzą. Jeden liść to dla koali jak szklanka wody!
+    - Czy wiesz, że malutkie koale, zaraz po urodzeniu, są wielkości galaretki do żucia? Takie malutkie! I mieszkają w specjalnej kieszonce na brzuchu mamy, jak w plecaczku, przez sześć miesięcy, zanim wyjdą na świat!
+    - Czy wiesz, że każda koala ma swój odcisk palca, tak jak ludzie? Odciski palców koali są tak podobne do ludzkich, że nawet eksperci mieliby problem je odróżnić! Kiki ma swój własny, jedyny taki na świecie odcisk palca.
+    - I jeszcze jedno. Czy wiesz, że koale przytulają drzewa? Naprawdę! W gorące dni koale obejmują pnie eukaliptusów, bo kora jest chłodniejsza niż powietrze. To taka koalowa klimatyzacja, przytulasz drzewo i robi ci się chłodniej!
+  - number: 5
+    slug: kajo-i-malpka-miko
+    metaTitle: 'Kajo i Małpka Miko: bajka o małpce | HolaOla Bajki'
+    metaDescription: Pingwinek Kajo poznaje małpkę Miko. Bajka do słuchania, ok. 18 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o makakach japońskich.
+    factsHeading: Czy wiesz, że...? Ciekawostki o makakach japońskich
+    facts:
+    - Czy wiesz, że makaki japońskie naprawdę kąpią się w gorących źródłach? Tak jak Miko i Kajo! W Japonii, w miejscu zwanym Jigokudani, małpki siedzą w ciepłej wodzie, szczególnie zimą, kiedy dookoła leży śnieg. Wyglądają wtedy jak małe, puchate kulki w wielkiej wannie!
+    - Czy wiesz, że makaki japońskie żyją najdalej na północ ze wszystkich małp na świecie? Mieszkają w miejscach, gdzie pada śnieg i jest naprawdę zimno. Dlatego nazywa się je "śnieżnymi małpami". Mają gęste, brązowe futerko, które chroni je przed mrozem.
+    - Czy wiesz, że małe makaki uczą się od mamy jak myć jedzenie? Naukowcy zauważyli, że kiedy jedna małpka zaczęła myć ziemniaki w morzu, inne zaczęły ją naśladować. Teraz wszystkie małpki w grupie myją jedzenie. Mądraki!
+    - Czy wiesz, że makaki robią śnieżki? Naprawdę! Młode makaki lepią kulki ze śniegu i bawią się nimi. Turlają je i podrzucają. Zabawa ze śniegiem to ich ulubiona zimowa rozrywka!
+    - I jeszcze jedno. Czy wiesz, że makaki japońskie przytulają się wieczorem? Śpią wtulone w siebie, cała rodzina razem, żeby było im ciepło. Zupełnie jak pingwiny na wyspie Kaja!
+  en:
+  - number: 1
+    slug: kayo-and-hugo-the-whale
+    metaTitle: 'Kayo and Hugo the Whale: audio story for kids | HolaOla Tales'
+    metaDescription: Kayo the penguin meets Hugo the whale. A 21-minute audio story for kids, free on YouTube, Spotify and Apple Podcasts. Fun facts about whales at the end.
+    factsHeading: Fun facts about whales
+    facts:
+    - Did you know that whales are the biggest animals on the whole planet? A blue whale, like Hugo, can be thirty metres long. That's as long as three buses lined up one after the other! And it weighs as much as twenty-five elephants!
+    - Did you know that whales breathe air, just like you? That's why they have to come up to the surface. And when they blow air out through the hole on their back, the same one that sent Kayo flying, it makes a huge column of mist and water that you can see from far away!
+    - Did you know that whales sing? They really do! Whales make sounds that are like songs. And those songs can be heard underwater for hundreds of kilometres. When Hugo spoke to Kayo in that deep voice, that's exactly what a whale sounds like. And did you know that whales have best friends? A whale swims through the sea, meets another whale, and they swim together, just because they like each other. Just like Kayo and Hugo.
+    - And one more thing. Did you know that whales live for a very, very long time? Some of them even two hundred years! So Hugo could remember the time when your great-great-grandmother's great-great-grandmother was little. That's a really old whale!
+  - number: 2
+    slug: kayo-and-ed-the-elephant
+    metaTitle: 'Kayo and Ed the Elephant: audio story for kids | HolaOla Tales'
+    metaDescription: Kayo the penguin meets Ed the elephant. A 16-minute audio story for kids, free on YouTube, Spotify and Apple Podcasts. Fun facts about elephants at the end.
+    factsHeading: Fun facts about elephants
+    facts:
+    - Did you know that elephants really do never forget? They have an amazing memory and can remember places, people, and other elephants even after many, many years. A grandma elephant remembers the way to a watering hole she last visited twenty years ago!
+    - Did you know that elephants talk to each other in sounds so low that humans can't hear them? They put their feet on the ground and feel the vibrations, that's how they talk over distances of even ten kilometres! It's like being able to chat with a friend who lives in another city!
+    - Did you know that an elephant's trunk has over forty thousand muscles? Your whole body has about six hundred. The trunk can lift a whole tree, but also a single peanut. It's as strong as a crane and as gentle as a finger.
+    - And one more thing. When a baby elephant is born, the whole family comes to greet him. They touch him with their trunks and make happy sounds. Because for elephants, family is the most important thing in the world. Just like for little penguins.
+  - number: 3
+    slug: kayo-and-zuza-the-giraffe
+    metaTitle: 'Kayo and Zuza the Giraffe: audio story for kids | HolaOla Tales'
+    metaDescription: Kayo the penguin meets Zuza the giraffe. An 18-minute audio story for kids, free on YouTube, Spotify and Apple Podcasts. Fun facts about giraffes at the end.
+    factsHeading: Fun facts about giraffes
+    facts:
+    - Did you know that the giraffe is the tallest animal in the world? A grown-up giraffe is almost six metres tall! That's like standing five children one on top of the other. And a giraffe's tongue alone is half a metre long! So long that a giraffe can clean her own ears with it!
+    - Did you know that giraffes sleep very little, and very rarely? Often they take naps lasting just a few minutes, curling their neck into a loop and resting their head on their back. They look like a giant, spotty pretzel!
+    - And one more thing. Did you know that baby giraffes fall to the ground from two metres up when they're born? That's because their mums give birth standing up. But don't worry, a baby giraffe gets up within an hour and starts to run! From the very first day on its own legs, like a little hero. Just like Kayo. From the very first day, on the move.
+  - number: 4
+    slug: kayo-and-kiki-the-koala
+    metaTitle: 'Kayo and Kiki the Koala: audio story for kids | HolaOla Tales'
+    metaDescription: Kayo the penguin meets Kiki the koala. A 19-minute audio story for kids, free on YouTube, Spotify and Apple Podcasts. Fun facts about koalas at the end.
+    factsHeading: Fun facts about koalas
+    facts:
+    - Did you know that koalas sleep as much as twenty hours a day? That's almost the whole day and night! Why do they sleep so much? Because the eucalyptus leaves they eat have very little energy. So koalas save their strength by sleeping and resting. Clever, isn't it?
+    - Did you know that koalas hardly drink water at all? The word "koala" comes from an Aboriginal language and means "the one who doesn't drink". Koalas get almost all their water from the eucalyptus leaves they eat. One leaf is like a glass of water for a koala!
+    - Did you know that newborn koalas are the size of a jellybean? So tiny! And they live in a special pocket on their mum's belly, like a little backpack, for six months, before they come out into the world!
+    - Did you know that every koala has its own fingerprint, just like people? Koala fingerprints are so similar to human ones that even experts would have trouble telling them apart! Kiki has her very own fingerprint, the only one like it in the world.
+    - And one more thing. Did you know that koalas hug trees? Really! On hot days koalas wrap their arms around eucalyptus trunks, because the bark is cooler than the air. It's a koala kind of air conditioning, you hug a tree and you feel cooler!
+  - number: 5
+    slug: kayo-and-miko-the-snow-monkey
+    metaTitle: 'Kayo and Miko the Snow Monkey: audio story for kids | HolaOla Tales'
+    metaDescription: Kayo the penguin meets Miko the snow monkey. An 18-minute audio story for kids, free on YouTube, Spotify and Apple Podcasts. Fun facts about snow monkeys at the end.
+    factsHeading: Fun facts about snow monkeys
+    facts:
+    - Did you know that Japanese macaques really do bathe in hot springs? Just like Miko and Kayo! In Japan, in a place called Jigokudani, the monkeys sit in the warm water while snow lies all around. They look like little fluffy balls in a giant bathtub!
+    - Did you know that Japanese macaques live further north than any other monkey in the world? They live in places where it snows and gets really cold. That's why they're called "snow monkeys."
+    - Did you know that macaques can learn from each other? On the Japanese island of Koshima, a young monkey started washing sweet potatoes in the water to get the sand off. The other monkeys watched her, and started doing it too. Over time, their babies and grandbabies learned it too. Clever!
+    - And one more thing. Did you know that macaques really do groom each other? It's not just cleaning fur, it helps them feel friendly and calm together. Monkey friends often clean each other this way.
+  es:
+  - number: 1
+    slug: kaio-y-la-ballena-hugo
+    metaTitle: 'Kaio y la Ballena Hugo: cuento para escuchar | HolaOla Cuentos'
+    metaDescription: Kaio el pingüino conoce a la ballena Hugo. Cuento en audio de 21 minutos, gratis en YouTube, Spotify y Apple Podcasts. Al final, datos curiosos sobre las ballenas.
+    factsHeading: Datos curiosos sobre las ballenas
+    facts:
+    - ¿Sabías que las ballenas son los animales más grandes de todo el planeta? Una ballena azul, como Hugo, puede medir treinta metros de largo. ¡Eso es tan largo como tres autobuses puestos uno detrás de otro! ¡Y pesa lo mismo que veinticinco elefantes!
+    - ¿Sabías que las ballenas respiran aire, igual que tú? Por eso tienen que subir a la superficie. Y cuando soplan aire por el agujero de su lomo, el mismo que mandó a Kaio por los aires, ¡hacen una enorme columna de niebla y agua que se puede ver desde muy lejos!
+    - ¿Sabías que las ballenas cantan? ¡De verdad lo hacen! Las ballenas hacen sonidos que son como canciones. Y esas canciones se pueden oír bajo el agua a cientos de kilómetros. Cuando Hugo le habló a Kaio con esa voz tan grave, así es exactamente como suena una ballena. ¿Y sabías que las ballenas tienen mejores amigos? Una ballena nada por el mar, conoce a otra ballena, y nadan juntas, solo porque se caen bien. Igual que Kaio y Hugo.
+    - Y una cosa más. ¿Sabías que las ballenas viven muchísimo, muchísimo tiempo? ¡Algunas hasta doscientos años! Así que Hugo podría recordar la época en que la tatara-tatara-abuela de tu tatara-tatara-abuela era pequeña. ¡Esa sí es una ballena vieja!
+  - number: 2
+    slug: kaio-y-el-elefante-ed
+    metaTitle: 'Kaio y el Elefante Ed: cuento para escuchar | HolaOla Cuentos'
+    metaDescription: Kaio el pingüino conoce al elefante Ed. Cuento en audio de 16 minutos, gratis en YouTube, Spotify y Apple Podcasts. Al final, datos curiosos sobre los elefantes.
+    factsHeading: Datos curiosos sobre los elefantes
+    facts:
+    - ¿Sabías que los elefantes de verdad nunca olvidan? Tienen una memoria asombrosa y pueden recordar lugares, personas y otros elefantes incluso después de muchos, muchos años. ¡Una abuela elefante recuerda el camino a una poza de agua que visitó por última vez hace veinte años!
+    - ¿Sabías que los elefantes hablan entre ellos con sonidos tan graves que los humanos no pueden oírlos? Apoyan las patas en el suelo y sienten las vibraciones, ¡así hablan a distancias de hasta diez kilómetros! ¡Es como poder charlar con un amigo que vive en otra ciudad!
+    - ¿Sabías que la trompa de un elefante tiene más de cuarenta mil músculos? Todo tu cuerpo tiene unos seiscientos. La trompa puede levantar un árbol entero, pero también un solo cacahuate. Es tan fuerte como una grúa y tan suave como un dedo.
+    - Y una cosa más. Cuando nace un elefantito, toda la familia viene a saludarlo. Lo tocan con las trompas y hacen sonidos felices. Porque para los elefantes, la familia es lo más importante del mundo. Igual que para los pingüinos pequeños.
+  - number: 3
+    slug: kaio-y-la-jirafa-zuza
+    metaTitle: 'Kaio y la Jirafa Zuza: cuento para escuchar | HolaOla Cuentos'
+    metaDescription: Kaio el pingüino conoce a la jirafa Zuza. Cuento en audio de 19 minutos, gratis en YouTube, Spotify y Apple Podcasts. Al final, datos curiosos sobre las jirafas.
+    factsHeading: Datos curiosos sobre las jirafas
+    facts:
+    - ¿Sabías que la jirafa es el animal más alto del mundo? ¡Una jirafa adulta mide casi seis metros! Es como poner cinco niños uno encima del otro. ¡Y solo la lengua de una jirafa mide medio metro de largo! ¡Tan larga que una jirafa puede limpiarse sus propias orejas con ella!
+    - ¿Sabías que las jirafas duermen muy poco, y muy pocas veces? Muchas veces echan siestas de apenas unos minutos, enrollando el cuello como un lazo y apoyando la cabeza sobre el lomo. ¡Parecen un pretzel gigante y manchado!
+    - Y una cosa más. ¿Sabías que las jirafas bebés caen al suelo desde dos metros de altura cuando nacen? Es porque sus mamás dan a luz de pie. Pero no te preocupes, ¡una jirafa bebé se levanta en menos de una hora y empieza a correr! Desde el primer día sobre sus propias patas, como un pequeño héroe. Igual que Kaio. Desde el primer día, en movimiento.
+  - number: 4
+    slug: kaio-y-la-koala-kiki
+    metaTitle: 'Kaio y la Koala Kiki: cuento para escuchar | HolaOla Cuentos'
+    metaDescription: Kaio el pingüino conoce a la koala Kiki. Cuento en audio de 20 minutos, gratis en YouTube, Spotify y Apple Podcasts. Al final, datos curiosos sobre los koalas.
+    factsHeading: Datos curiosos sobre los koalas
+    facts:
+    - ¿Sabías que las koalas duermen hasta veinte horas al día? ¡Es casi todo el día y toda la noche! ¿Por qué duermen tanto? Porque las hojas de eucalipto que comen tienen muy poca energía. Así que las koalas ahorran fuerzas durmiendo y descansando. Qué listas, ¿no?
+    - ¿Sabías que las koalas casi no beben agua? La palabra "koala" viene de una lengua aborigen y significa "el que no bebe". Las koalas obtienen casi toda su agua de las hojas de eucalipto que comen. ¡Una hoja es como un vaso de agua para una koala!
+    - ¿Sabías que las crías de koala recién nacidas son del tamaño de una gomita? ¡Tan pequeñas! Y viven en una bolsita en la barriga de su mamá, como una pequeña mochila, durante seis meses, ¡antes de salir al mundo!
+    - ¿Sabías que cada koala tiene su propia huella digital, igual que las personas? ¡Las huellas de las koalas se parecen tanto a las de los humanos que hasta los expertos tendrían problemas para distinguirlas! Kiki tiene su propia huella digital, y no hay otra igual en todo el mundo.
+    - Y una cosa más. ¿Sabías que las koalas abrazan los árboles? ¡De verdad! En los días calurosos las koalas rodean con los brazos los troncos de eucalipto, porque la corteza está más fresca que el aire. Es una especie de aire acondicionado koala, ¡abrazas un árbol y te sientes más fresco!
+  - number: 5
+    slug: kaio-y-el-mono-miko
+    metaTitle: 'Kaio y el Mono Miko: cuento para escuchar | HolaOla Cuentos'
+    metaDescription: Kaio el pingüino conoce al mono Miko. Cuento en audio de 19 minutos, gratis en YouTube, Spotify y Apple Podcasts. Al final, datos curiosos sobre los macacos japoneses.
+    factsHeading: Datos curiosos sobre los macacos japoneses
+    facts:
+    - ¿Sabías que los macacos japoneses de verdad se bañan en aguas termales? ¡Igual que Miko y Kaio! En Japón, en un lugar llamado Jigokudani, los monos se sientan en el agua tibia mientras todo alrededor está cubierto de nieve. ¡Parecen pequeñas bolitas peludas en una bañera gigante!
+    - ¿Sabías que los macacos japoneses viven más al norte que cualquier otro mono del mundo? Viven en lugares donde nieva y hace mucho frío. Por eso los llaman "monos de las nieves".
+    - ¿Sabías que los macacos pueden aprender unos de otros? En la isla japonesa de Koshima, una monita joven empezó a lavar camotes en el agua para quitarles la arena. Los otros monos la observaron, y empezaron a hacer lo mismo. Con el tiempo, sus bebés y sus nietos también lo aprendieron. ¡Qué listos!
+    - Y una cosa más. ¿Sabías que los macacos de verdad se acicalan unos a otros? No es solo limpiarse el pelaje, los ayuda a sentirse unidos y tranquilos juntos. Los monos amigos a menudo se limpian así entre ellos.
+  hi:
+  - number: 1
+    slug: kayo-aur-whale-hugo
+    metaTitle: 'कायो और व्हेल हूगो: बच्चों के लिए ऑडियो कहानी | HolaOla Kahaniyan'
+    metaDescription: कायो पेंगुइन की मुलाक़ात व्हेल हूगो से होती है। 21 मिनट की ऑडियो कहानी, YouTube, Spotify और Apple Podcasts पर मुफ़्त। आख़िर में व्हेल के बारे में मज़ेदार बातें।
+    factsHeading: व्हेल के बारे में मज़ेदार बातें
+    facts:
+    - क्या तुम जानते हो कि व्हेल पूरी धरती के सबसे बड़े जानवर हैं? एक नीली व्हेल, हूगो जैसी, तीस मीटर लंबी हो सकती है। यह एक के पीछे एक खड़ी तीन बसों जितनी लंबी है! और इसका वज़न पच्चीस हाथियों जितना होता है!
+    - क्या तुम जानते हो कि व्हेल हवा में साँस लेती हैं, बिलकुल तुम्हारी तरह? इसीलिए उन्हें सतह पर आना पड़ता है। और जब वे अपनी पीठ के छेद से हवा बाहर फेंकती हैं, वही छेद जिसने कायो को उड़ा दिया था, तो धुंध और पानी का एक विशाल फ़व्वारा बनता है जिसे तुम दूर से देख सकते हो!
+    - क्या तुम जानते हो कि व्हेल गाती हैं? सचमुच गाती हैं! व्हेल ऐसी आवाज़ें निकालती हैं जो गानों जैसी होती हैं। और वे गाने पानी के नीचे सैकड़ों किलोमीटर तक सुने जा सकते हैं। जब हूगो ने कायो से उस गहरी आवाज़ में बात की, व्हेल की आवाज़ बिलकुल ऐसी ही होती है। और
+    - क्या तुम जानते हो कि व्हेल के भी पक्के दोस्त होते हैं? एक व्हेल समुद्र में तैरती है, दूसरी व्हेल से मिलती है, और वे साथ तैरने लगती हैं, बस इसलिए कि वे एक-दूसरे को पसंद करती हैं। बिलकुल कायो और हूगो की तरह।
+    - और एक आख़िरी बात। क्या तुम जानते हो कि व्हेल बहुत, बहुत लंबे समय तक जीती हैं? कुछ तो दो सौ साल तक! तो हूगो को वह समय याद हो सकता है जब तुम्हारी परदादी की परदादी नन्ही थीं। यह सचमुच बहुत बूढ़ी व्हेल है!
+  - number: 2
+    slug: kayo-aur-hathi-ed
+    metaTitle: 'कायो और हाथी एड: बच्चों के लिए ऑडियो कहानी | HolaOla Kahaniyan'
+    metaDescription: कायो पेंगुइन की मुलाक़ात हाथी एड से होती है। 17 मिनट की ऑडियो कहानी, YouTube, Spotify और Apple Podcasts पर मुफ़्त। आख़िर में हाथियों के बारे में मज़ेदार बातें।
+    factsHeading: हाथियों के बारे में मज़ेदार बातें
+    facts:
+    - क्या तुम जानते हो कि हाथी सचमुच कभी नहीं भूलते? उनकी याददाश्त कमाल की होती है और वे जगहों, लोगों और दूसरे हाथियों को कई, कई सालों बाद भी याद रख सकते हैं। एक दादी हाथी को उस तालाब का रास्ता याद रहता है जहाँ वह बीस साल पहले आख़िरी बार गई थी!
+    - क्या तुम जानते हो कि हाथी आपस में इतनी नीची आवाज़ों में बात करते हैं कि इंसान उन्हें सुन नहीं सकते? वे अपने पैर ज़मीन पर रखते हैं और कंपन महसूस करते हैं, इसी तरह वे दस किलोमीटर तक की दूरी पर बात कर लेते हैं! यह ऐसा है जैसे तुम किसी दूसरे शहर में रहने वाले दोस्त से गप्पें मार सको!
+    - क्या तुम जानते हो कि एक हाथी की सूँड़ में चालीस हज़ार से ज़्यादा मांसपेशियाँ होती हैं? तुम्हारे पूरे शरीर में लगभग छह सौ होती हैं। सूँड़ एक पूरा पेड़ उठा सकती है, पर एक अकेली मूँगफली भी। वह क्रेन जितनी मज़बूत है और उँगली जितनी नाज़ुक।
+    - और एक आख़िरी बात। जब हाथी का बच्चा पैदा होता है, तो पूरा परिवार उसका स्वागत करने आता है। वे उसे अपनी सूँड़ों से छूते हैं और खुशी की आवाज़ें निकालते हैं। क्योंकि हाथियों के लिए, परिवार दुनिया में सबसे ज़रूरी चीज़ है। बिलकुल नन्हे पेंगुइनों की तरह।
+  - number: 3
+    slug: kayo-aur-ziraf-zuza
+    metaTitle: 'कायो और ज़िराफ़ ज़ूज़ा: बच्चों के लिए ऑडियो कहानी | HolaOla Kahaniyan'
+    metaDescription: कायो पेंगुइन की मुलाक़ात ज़िराफ़ ज़ूज़ा से होती है। 18 मिनट की ऑडियो कहानी, YouTube, Spotify और Apple Podcasts पर मुफ़्त। आख़िर में ज़िराफ़ के बारे में मज़ेदार बातें।
+    factsHeading: ज़िराफ़ के बारे में मज़ेदार बातें
+    facts:
+    - क्या तुम जानते हो कि ज़िराफ़ दुनिया का सबसे लंबा जानवर है? एक बड़ी ज़िराफ़ लगभग छह मीटर ऊँची होती है! यह ऐसा है जैसे पाँच बच्चे एक के ऊपर एक खड़े हों। और सिर्फ़ ज़िराफ़ की जीभ ही आधा मीटर लंबी होती है! इतनी लंबी कि ज़िराफ़ उससे अपने ही कान साफ़ कर सकती है!
+    - क्या तुम जानते हो कि ज़िराफ़ बहुत कम सोती हैं, और वह भी थोड़ी-थोड़ी देर के लिए? अक्सर वे बस कुछ मिनटों की झपकी लेती हैं, अपनी गर्दन को गोल मोड़कर और सिर अपनी पीठ पर टिकाकर। वे एक बहुत बड़ी, धब्बेदार जलेबी जैसी लगती हैं!
+    - और एक आख़िरी बात। क्या तुम जानते हो कि ज़िराफ़ के बच्चे पैदा होते समय दो मीटर की ऊँचाई से ज़मीन पर गिरते हैं? ऐसा इसलिए क्योंकि उनकी माँएँ खड़े-खड़े बच्चे को जन्म देती हैं। पर चिंता मत करो, ज़िराफ़ का बच्चा एक घंटे के अंदर उठ खड़ा होता है और दौड़ने लगता है! पहले ही दिन से अपनी टाँगों पर, किसी छोटे नायक की तरह। बिलकुल कायो की तरह। पहले ही दिन से, चलते-फिरते।
+  - number: 4
+    slug: kayo-aur-koala-kiki
+    metaTitle: 'कायो और कोआला किकी: बच्चों के लिए ऑडियो कहानी | HolaOla Kahaniyan'
+    metaDescription: कायो पेंगुइन की मुलाक़ात कोआला किकी से होती है। 19 मिनट की ऑडियो कहानी, YouTube, Spotify और Apple Podcasts पर मुफ़्त। आख़िर में कोआला के बारे में मज़ेदार बातें।
+    factsHeading: कोआला के बारे में मज़ेदार बातें
+    facts:
+    - क्या तुम जानते हो कि कोआला दिन में बीस घंटे तक सोते हैं? यह तो लगभग पूरा दिन और पूरी रात है! वे इतना क्यों सोते हैं? क्योंकि यूकेलिप्टस के जो पत्ते वे खाते हैं, उनमें बहुत कम ताक़त होती है। इसलिए कोआला सोकर और आराम करके अपनी ताक़त बचाते हैं। समझदारी है न?
+    - क्या तुम जानते हो कि कोआला लगभग कभी पानी नहीं पीते? "कोआला" शब्द एक आदिवासी भाषा से आया है और इसका मतलब है "जो नहीं पीता"। कोआला अपना लगभग सारा पानी यूकेलिप्टस के पत्तों से ही ले लेते हैं। एक पत्ता कोआला के लिए पानी के एक गिलास जैसा है!
+    - क्या तुम जानते हो कि नवजात कोआला बस एक छोटी-सी टॉफ़ी जितने होते हैं? इतने नन्हे! और वे अपनी माँ के पेट पर बनी एक ख़ास थैली में, किसी छोटे बैग की तरह, छह महीने तक रहते हैं, उसके बाद ही बाहर की दुनिया में आते हैं!
+    - क्या तुम जानते हो कि हर कोआला की अपनी अलग उँगलियों की छाप होती है, बिलकुल इंसानों की तरह? कोआला की छाप इंसानों की छाप से इतनी मिलती-जुलती है कि जानकारों को भी उन्हें अलग पहचानने में मुश्किल होती है! किकी की अपनी एक छाप है, और पूरी दुनिया में वैसी दूसरी कोई नहीं।
+    - और एक आख़िरी बात। क्या तुम जानते हो कि कोआला पेड़ों को गले लगाते हैं? सचमुच! गर्मी के दिनों में कोआला यूकेलिप्टस के तनों को अपनी बाँहों में भर लेते हैं, क्योंकि छाल हवा से ज़्यादा ठंडी होती है। यह कोआला वाला एयर कंडीशनर है, तुम पेड़ को गले लगाते हो और तुम्हें ठंडक मिल जाती है!
+  - number: 5
+    slug: kayo-aur-bandar-miko
+    metaTitle: 'कायो और बंदर मीको: बच्चों के लिए ऑडियो कहानी | HolaOla Kahaniyan'
+    metaDescription: कायो पेंगुइन की मुलाक़ात बंदर मीको से होती है। 19 मिनट की ऑडियो कहानी, YouTube, Spotify और Apple Podcasts पर मुफ़्त। आख़िर में जापानी मकाक के बारे में मज़ेदार बातें।
+    factsHeading: जापानी मकाक के बारे में मज़ेदार बातें
+    facts:
+    - क्या तुम जानते हो कि जापानी मकाक सचमुच गरम पानी के कुंडों में नहाते हैं? बिलकुल मीको और कायो की तरह! जापान में जिगोकुदानी नाम की एक जगह है, जहाँ बंदर गुनगुने पानी में बैठे रहते हैं और चारों ओर बर्फ़ पड़ी होती है। वे किसी विशाल बाथटब में रोएँदार गेंदों जैसे लगते हैं!
+    - क्या तुम जानते हो कि जापानी मकाक दुनिया के किसी भी दूसरे बंदर से ज़्यादा उत्तर में रहते हैं? वे ऐसी जगहों पर रहते हैं जहाँ बर्फ़ गिरती है और बहुत ठंड पड़ती है। इसीलिए उन्हें "बर्फ़ के बंदर" कहा जाता है।
+    - क्या तुम जानते हो कि मकाक एक-दूसरे से सीख सकते हैं? जापान के कोशिमा द्वीप पर एक नन्ही बंदरिया ने शकरकंद को पानी में धोना शुरू किया, ताकि उन पर से रेत हट जाए। बाक़ी बंदरों ने उसे देखा, और वैसा ही करने लगे। समय के साथ उनके बच्चों और उनके बच्चों ने भी यह सीख लिया। कितने समझदार!
+    - और एक आख़िरी बात। क्या तुम जानते हो कि मकाक सचमुच एक-दूसरे को सँवारते हैं? यह सिर्फ़ फ़र साफ़ करना नहीं है, इससे उन्हें एक-दूसरे के क़रीब और शांत महसूस होता है। दोस्त बंदर अक्सर एक-दूसरे को इसी तरह साफ़ करते हैं।
+labels:
+  pl:
+    allEpisodes: Wszystkie odcinki
+    clipLabel: 'Fragment tej bajki w pięciu językach:'
+    factsSource: Ciekawostki pochodzą z końca odcinka.
+    prev: Poprzedni odcinek
+    next: Następny odcinek
+    summary: "Bajka do słuchania dla dzieci, odcinek {n} serii Pingwinek Kajo. Około {min} min, za darmo na YouTube, Spotify i w Apple Podcasts, także po angielsku, hiszpańsku i w hindi."
+  en:
+    allEpisodes: All episodes
+    clipLabel: 'A clip from this story in five languages:'
+    factsSource: These facts are from the end of the episode.
+    prev: Previous episode
+    next: Next episode
+    summary: "A calm audio story for kids, episode {n} of Kayo the Penguin. About {min} minutes, free on YouTube, Spotify and Apple Podcasts, also in Polish, Spanish and Hindi."
+  es:
+    allEpisodes: Todos los episodios
+    clipLabel: 'Un fragmento de este cuento en cinco idiomas:'
+    factsSource: Estos datos curiosos están al final del episodio.
+    prev: Episodio anterior
+    next: Episodio siguiente
+    summary: "Cuento en audio para niños. El episodio {n} de Kaio dura unos {min} minutos en español. Escucha esta aventura tranquila gratis en YouTube, Spotify y Apple Podcasts. También en inglés, polaco e hindi."
+  hi:
+    allEpisodes: सभी एपिसोड
+    clipLabel: 'इस कहानी का एक अंश पाँच भाषाओं में:'
+    factsSource: ये बातें एपिसोड के आख़िर में आती हैं।
+    prev: पिछला एपिसोड
+    next: अगला एपिसोड
+    summary: "बच्चों के लिए ऑडियो कहानी सुनिए। कायो पेंगुइन का एपिसोड {n} हिंदी में लगभग {min} मिनट का है। यह YouTube, Spotify और Apple Podcasts पर मुफ़्त है। यही कहानी अंग्रेज़ी, पोलिश और स्पेनिश में भी है।"

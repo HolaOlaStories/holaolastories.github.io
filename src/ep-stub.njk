@@ -1,0 +1,24 @@
+---
+pagination:
+  data: epPageList
+  size: 1
+  alias: p
+permalink: "/{{ p.lang }}/ep{{ p.number }}/index.html"
+eleventyExcludeFromCollections: true
+---
+{#- Stary adres odcinka (/pl/ep1, linki w opisach podcastów): kod 200, przeniesienie na stronę odcinka.
+    Canonical na stronę odcinka, noindex, poza sitemap.xml (HANDOFF SEO, punkt A). -#}
+{%- set v = (episodes | byNumber(p.number))[p.lang] -%}
+<!doctype html>
+<html lang="{{ i18n[p.lang].htmlLang }}">
+<head>
+<meta charset="utf-8">
+<title>{{ v.title }}</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ site.url }}/{{ p.lang }}/{{ p.slug }}/">
+<meta http-equiv="refresh" content="0; url=../{{ p.slug }}/{{ site.indexFile }}">
+</head>
+<body>
+<p><a href="../{{ p.slug }}/{{ site.indexFile }}">{{ v.title }}</a></p>
+</body>
+</html>

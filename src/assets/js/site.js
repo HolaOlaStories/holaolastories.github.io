@@ -26,12 +26,13 @@
   }
 
   // Przełącznik języka: zapamiętuje wybór (dla strony startowej) i przenosi do tego samego odcinka.
+  // Link, który już ma kotwicę (ze strony odcinka na /de/#ep1), zachowuje ją, gdy na ekranie nie ma karty.
   document.querySelectorAll("[data-lang-link]").forEach(function (a) {
+    var href = a.getAttribute("href");
     a.addEventListener("click", function () {
       try { localStorage.setItem("hoLang", a.getAttribute("data-lang-link")); } catch (e) {}
       var ep = currentEpisode();
-      var base = a.getAttribute("href").split("#")[0];
-      a.setAttribute("href", ep ? base + "#" + ep.id : base);
+      a.setAttribute("href", ep ? href.split("#")[0] + "#" + ep.id : href);
     });
   });
 
@@ -66,9 +67,8 @@
     });
   });
 
-  // Kopiowanie adresu e-mail.
-  var btn = document.getElementById("copy-mail");
-  if (btn) {
+  // Kopiowanie (adres e-mail, adres feedu dla Yoto na /en/). Bez dostępu do schowka: zaznacza tekst do skopiowania.
+  document.querySelectorAll("button.copy[data-copy]").forEach(function (btn) {
     var label = btn.textContent;
     btn.addEventListener("click", function () {
       var text = btn.getAttribute("data-copy");
@@ -77,13 +77,16 @@
         setTimeout(function () { btn.textContent = label; }, 2000);
       };
       var fallback = function () {
+        var el = document.getElementById(btn.getAttribute("data-target") || "mail");
+        if (!el) return;
+        if (el.select) { el.focus(); el.select(); return; }
         var r = document.createRange();
-        r.selectNodeContents(document.getElementById("mail"));
+        r.selectNodeContents(el);
         var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
       };
       try {
         navigator.clipboard.writeText(text).then(done, fallback);
       } catch (e) { fallback(); }
     });
-  }
+  });
 })();

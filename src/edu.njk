@@ -47,7 +47,7 @@ eleventyExcludeFromCollections: true
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | rel(root) }}">
 <script>document.documentElement.classList.add("js");</script>
 <script type="application/ld+json">
-{{ lang | jsonldEdu({ site: site, i18n: i18n, shows: shows, edu: edu, fragmenty: fragmenty, audiobooks: audiobooks }) | safe }}
+{{ lang | jsonldEdu({ site: site, i18n: i18n, shows: shows, edu: edu, fragmenty: fragmenty, audiobooks: audiobooks, episodePages: episodePages }) | safe }}
 </script>
 </head>
 <body>

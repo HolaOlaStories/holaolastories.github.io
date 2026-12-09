@@ -23,6 +23,17 @@ eleventyExcludeFromCollections: true
     {%- endif %}{% endfor %}
   </url>
 {%- endfor %}
+{#- Strony odcinków (episodePages.yaml): cztery wersje językowe jednego odcinka i x-default na angielską. #}
+{%- for p in epPageList %}
+  <url>
+    <loc>{{ site.url }}/{{ p.lang }}/{{ p.slug }}/</loc>
+    <lastmod>{{ site.built }}</lastmod>
+    {%- for alt in site.langs %}{% set s = episodePages.pages | epSlug(alt, p.number) %}{% if s %}
+    <xhtml:link rel="alternate" hreflang="{{ i18n[alt].htmlLang }}" href="{{ site.url }}/{{ alt }}/{{ s }}/"/>
+    {%- endif %}{% endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/en/{{ episodePages.pages | epSlug('en', p.number) }}/"/>
+  </url>
+{%- endfor %}
 {#- /edu/ i /<język>/edu/ dopiero przy edu.entries: true (drugie wgranie, patrz edu.yaml). #}
 {%- if edu.entries %}
 {%- set eduLangs = site.langs | withPage(edu.pages) %}

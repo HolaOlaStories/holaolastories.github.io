@@ -210,7 +210,8 @@ section { padding-block: 40px; }
 .ep__head { grid-area: head; align-self: center; display: grid; gap: 6px; min-width: 0; }
 .ep__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.875rem; color: var(--ink-soft); }
 .pill {
-  display: inline-block; padding: 1px 10px; border-radius: 999px; background: var(--blue-soft); color: var(--blue);
+  display: inline-block; padding: 1px 10px; border-radius: 999px; background: var(--blue-soft);
+  color: color-mix(in srgb, var(--blue) 85%, var(--ink)); /* kontrast 4.9:1 jasny, 6.2:1 ciemny (Lighthouse) */
   font-family: var(--font-display); font-weight: 800; font-size: 0.9375rem;
 }
 .ep__time { font-variant-numeric: tabular-nums; }
@@ -446,3 +447,46 @@ section { padding-block: 40px; }
 .edu-eps { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
 .edu-eps a { display: inline-flex; align-items: center; min-height: 44px; }
 .edu-german { margin-top: 14px; max-width: 62ch; }
+
+/* Strona odcinka (/xx/<adres odcinka>/): okładka, tytuł, zdanie pod H1, przyciski, ciekawostki, inne języki, poprzedni i następny. */
+.ep__link { color: inherit; text-decoration: none; }
+.ep__link:hover { color: var(--blue); text-decoration: underline; }
+.episode { padding-block: 20px 56px; }
+.episode__back { margin: 0 0 18px; font-weight: 700; }
+.episode__back a { text-decoration: none; }
+.episode__main {
+  display: grid; gap: 16px 32px; align-items: start;
+  grid-template-areas: "head" "listen" "cover" "desc";
+}
+.episode__head { grid-area: head; display: grid; gap: 8px; min-width: 0; }
+.episode__h { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.6rem); color: var(--ink); overflow-wrap: anywhere; }
+.episode__h:lang(hi) { line-height: 1.35; }
+.episode__listen { grid-area: listen; }
+.episode__cover { grid-area: cover; width: 100%; max-width: 240px; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); }
+.episode__desc { grid-area: desc; max-width: 62ch; }
+@media (min-width: 760px) {
+  .episode__main { grid-template-columns: 300px minmax(0, 1fr); grid-template-areas: "cover head" "cover desc" "cover listen"; }
+  .episode__cover { max-width: 300px; }
+}
+.facts { margin-top: 44px; max-width: 70ch; display: grid; gap: 12px; }
+.facts h2 { margin-bottom: 4px; }
+.facts__src { font-size: 0.875rem; color: var(--ink-soft); }
+.episode__clip { margin-top: 28px; max-width: 70ch; }
+.episode__langs { margin-top: 40px; }
+.episode__langs ul { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; }
+.episode__langs a { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; min-height: 44px; padding-block: 8px; }
+.episode__langs .lname { font-weight: 800; color: var(--ink); }
+.episode__nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); }
+.episode__nav a { display: grid; gap: 2px; max-width: 100%; text-decoration: none; font-weight: 700; }
+.episode__navl { font-size: 0.8125rem; font-weight: 600; color: var(--ink-soft); }
+.episode__next { margin-left: auto; text-align: right; }
+@media (min-width: 560px) { .episode__nav a { max-width: 48%; } }
+
+/* Yoto (tylko /en/): adres feedu do skopiowania. */
+.yoto { padding-block: 8px 40px; }
+.yoto__box { display: grid; gap: 12px; max-width: 760px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.yoto__feed { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.yoto__feed input {
+  flex: 1 1 260px; min-width: 0; min-height: 44px; padding: 8px 12px; font: inherit; font-size: 0.9375rem;
+  color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
+}

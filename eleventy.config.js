@@ -1,8 +1,15 @@
 import { load as loadYaml } from "js-yaml";
+import { readFileSync } from "node:fs";
 
 export default function (eleventyConfig) {
   // Dane w YAML (odcinki, teksty stałe), te same pliki edytuje później Pages CMS.
   eleventyConfig.addDataExtension("yaml", (contents) => loadYaml(contents));
+
+  // Strony odcinków: jedna pozycja na język i odcinek (src/_data/episodePages.yaml), do paginacji w episode.njk i ep-stub.njk.
+  eleventyConfig.addGlobalData("epPageList", () => {
+    const d = loadYaml(readFileSync("src/_data/episodePages.yaml", "utf8"));
+    return Object.entries(d.pages).flatMap(([lang, list]) => list.map((p) => ({ lang, ...p })));
+  });
 
   eleventyConfig.addPassthroughCopy({ "src/img": "img", "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/static": "/" });
@@ -55,11 +62,25 @@ export default function (eleventyConfig) {
   // Podstrony w innych językach: ścieżka po kodzie języka dla przełącznika i stopki.
   // sub: "" (strona języka), "christmas" (strona świąteczna), "edu" (fragmenty w kilku językach).
   // Gdy w danym języku takiej podstrony nie ma, link prowadzi na stronę języka.
-  eleventyConfig.addFilter("subPath", (code, sub, christmas, edu) => {
+  // sub "episode": strona tego samego odcinka (ep = { n, pages: episodePages.pages, audiobooks }).
+  eleventyConfig.addFilter("subPath", (code, sub, christmas, edu, ep) => {
     if (sub === "christmas" && christmas.pages[code]) return christmas.pages[code].slug + "/";
     if (sub === "edu" && edu.pages[code]) return edu.slug + "/";
+    if (sub === "episode" && ep) return epSlug(ep.pages, code, ep.n) ? epSlug(ep.pages, code, ep.n) + "/" : "";
     return "";
   });
+  // Kotwica po adresie: ze strony odcinka do języka bez stron odcinków (de) na kartę tego numeru, jeśli ją ma.
+  eleventyConfig.addFilter("subHash", (code, sub, ep) => {
+    if (sub !== "episode" || !ep || epSlug(ep.pages, code, ep.n)) return "";
+    const books = ep.audiobooks && ep.audiobooks[code];
+    return books && books.some((b) => b.number === ep.n) ? "#ep" + ep.n : "";
+  });
+
+  // Adres strony odcinka n w języku lang (bez ukośników) albo "" (pages = episodePages.pages).
+  eleventyConfig.addFilter("epSlug", (pages, lang, n) => epSlug(pages, lang, n));
+
+  // Dane strukturalne strony odcinka.
+  eleventyConfig.addFilter("jsonldEpisode", (lang, n, d) => JSON.stringify(jsonldEpisode(lang, n, d), null, 1).replace(/</g, "\\u003c"));
 
   // Element listy o danym id (odcinek z episodes.yaml, fragment z fragmenty.json).
   eleventyConfig.addFilter("byId", (list, id) => list.find((x) => x.id === id));
@@ -117,7 +138,19 @@ function isoDuration(d) {
   return "PT" + m + "M" + (s || 0) + "S";
 }
 
-function jsonld(lang, { site, i18n, shows, episodes, audiobooks }) {
+function epSlug(pages, lang, n) {
+  const p = pages && pages[lang] && pages[lang].find((x) => x.number === n);
+  return p ? p.slug : "";
+}
+
+// Węzeł odcinka n w języku c: na stronie odcinka (adres + #episode), a bez niej na karcie strony języka (#epN).
+// Ten sam @id na stronie języka i na stronie odcinka, żeby był jeden opis odcinka.
+function epNode(u, c, n, episodePages) {
+  const s = epSlug(episodePages && episodePages.pages, c, n);
+  return s ? { id: u + "/" + c + "/" + s + "/#episode", url: u + "/" + c + "/" + s + "/" } : { id: u + "/" + c + "/#ep" + n, url: u + "/" + c + "/#ep" + n };
+}
+
+function jsonld(lang, { site, i18n, shows, episodes, audiobooks, episodePages }) {
   const u = site.url;
   const brands = site.langs.map((c) => i18n[c].brand);
   const org = {
@@ -147,7 +180,7 @@ function jsonld(lang, { site, i18n, shows, episodes, audiobooks }) {
   const page = u + "/" + lang + "/";
   const image = { "@type": "ImageObject", url: u + "/img/og-kajo.jpg", width: 1200, height: 630 };
   const seriesRef = (c) => ({ "@type": "PodcastSeries", "@id": u + "/" + c + "/#series", name: i18n[c].series, inLanguage: i18n[c].htmlLang, url: u + "/" + c + "/" });
-  const epRef = (ep, c) => ({ "@type": "PodcastEpisode", "@id": u + "/" + c + "/#ep" + ep.number, name: ep[c].title, inLanguage: i18n[c].htmlLang, url: u + "/" + c + "/#ep" + ep.number });
+  const epRef = (ep, c) => { const r = epNode(u, c, ep.number, episodePages); return { "@type": "PodcastEpisode", "@id": r.id, name: ep[c].title, inLanguage: i18n[c].htmlLang, url: r.url }; };
 
   graph.push({
     "@type": "WebPage",
@@ -186,35 +219,7 @@ function jsonld(lang, { site, i18n, shows, episodes, audiobooks }) {
   graph.push(series);
 
   for (const ep of episodes.filter((e) => e[lang])) {
-    const v = ep[lang];
-    const node = {
-      "@type": "PodcastEpisode",
-      "@id": page + "#ep" + ep.number,
-      url: page + "#ep" + ep.number,
-      name: v.title,
-      episodeNumber: ep.number,
-      description: v.summary,
-      inLanguage: t.htmlLang,
-      duration: isoDuration(v.duration),
-    };
-    if (v.published) node.datePublished = v.published;
-    Object.assign(node, {
-      image: u + v.cover,
-      isAccessibleForFree: true,
-      partOfSeries: { "@id": page + "#series" },
-      sameAs: [
-        "https://www.youtube.com/watch?v=" + v.youtube,
-        "https://open.spotify.com/episode/" + v.spotify,
-        ...(show.apple ? ["https://podcasts.apple.com/us/podcast/id" + show.apple + "?i=" + v.apple] : []),
-      ],
-    });
-    if (lang === ORIGINAL) {
-      const tr = site.langs.filter((c) => c !== ORIGINAL && ep[c]).map((c) => epRef(ep, c));
-      if (tr.length) node.workTranslation = tr;
-    } else if (ep[ORIGINAL]) {
-      node.translationOfWork = epRef(ep, ORIGINAL);
-    }
-    graph.push(node);
+    graph.push(episodeNode(lang, ep, { site, i18n, shows, episodePages }));
   }
 
   // Hörbuchy (de): płatne audiobooki w sklepach, nie odcinki podcastu. Bez offers (ceny ustalają sklepy).
@@ -242,6 +247,74 @@ function jsonld(lang, { site, i18n, shows, episodes, audiobooks }) {
     graph.push(node);
   }
   return { "@context": "https://schema.org", "@graph": graph };
+}
+
+// Pełny węzeł PodcastEpisode odcinka ep w języku lang (strona języka i strona odcinka dają ten sam węzeł).
+function episodeNode(lang, ep, { site, i18n, shows, episodePages }) {
+  const u = site.url;
+  const t = i18n[lang];
+  const show = shows[lang];
+  const page = u + "/" + lang + "/";
+  const self = epNode(u, lang, ep.number, episodePages);
+  const epRef = (c) => { const r = epNode(u, c, ep.number, episodePages); return { "@type": "PodcastEpisode", "@id": r.id, name: ep[c].title, inLanguage: i18n[c].htmlLang, url: r.url }; };
+  {
+    const v = ep[lang];
+    const node = {
+      "@type": "PodcastEpisode",
+      "@id": self.id,
+      url: self.url,
+      name: v.title,
+      episodeNumber: ep.number,
+      description: v.summary,
+      inLanguage: t.htmlLang,
+      duration: isoDuration(v.duration),
+    };
+    if (v.published) node.datePublished = v.published;
+    Object.assign(node, {
+      image: u + v.cover,
+      isAccessibleForFree: true,
+      partOfSeries: { "@id": page + "#series" },
+      sameAs: [
+        "https://www.youtube.com/watch?v=" + v.youtube,
+        "https://open.spotify.com/episode/" + v.spotify,
+        ...(show.apple ? ["https://podcasts.apple.com/us/podcast/id" + show.apple + "?i=" + v.apple] : []),
+      ],
+    });
+    if (lang === ORIGINAL) {
+      const tr = site.langs.filter((c) => c !== ORIGINAL && ep[c]).map(epRef);
+      if (tr.length) node.workTranslation = tr;
+    } else if (ep[ORIGINAL]) {
+      node.translationOfWork = epRef(ORIGINAL);
+    }
+    return node;
+  }
+}
+
+// Strona odcinka n w języku lang: Organization, WebSite, WebPage i pełny węzeł odcinka.
+function jsonldEpisode(lang, n, d) {
+  const { site, i18n, shows, episodes, episodePages } = d;
+  const base = jsonld("", { site, i18n, shows, episodes: [] });
+  const graph = base["@graph"];
+  const u = site.url;
+  const p = episodePages.pages[lang].find((x) => x.number === n);
+  const ep = episodes.find((e) => e.number === n);
+  const pageUrl = u + "/" + lang + "/" + p.slug + "/";
+  graph.push({
+    "@type": "WebPage",
+    "@id": pageUrl + "#webpage",
+    url: pageUrl,
+    name: p.metaTitle,
+    description: p.metaDescription,
+    inLanguage: i18n[lang].htmlLang,
+    isPartOf: { "@id": u + "/#website" },
+    primaryImageOfPage: { "@type": "ImageObject", url: u + ep[lang].cover, width: 720, height: 720 },
+    mainEntity: { "@id": pageUrl + "#episode" },
+  });
+  const node = episodeNode(lang, ep, d);
+  // Na stronie odcinka seria jako odnośnik z nazwą (pełny opis serii jest na stronie języka).
+  node.partOfSeries = { "@type": "PodcastSeries", "@id": u + "/" + lang + "/#series", name: i18n[lang].series, url: u + "/" + lang + "/" };
+  graph.push(node);
+  return base;
 }
 
 // Strona świąteczna: Organization, WebSite, WebPage i bajki jako PodcastEpisode pokazu w tym języku.
@@ -394,7 +467,8 @@ function jsonldEdu(lang, d) {
     const n = edu.fragments[id].episode;
     const ep = u + "/" + lang + "/#ep" + n;
     // de: na /de/ są Hörbuchy (Folge 1-4); fragment z odcinka, którego tam nie ma, nie dostaje isPartOf.
-    const part = books ? (books.some((b) => b.number === n) ? { "@type": "Audiobook", "@id": ep, url: ep } : undefined) : { "@type": "PodcastEpisode", "@id": ep, url: ep };
+    const pe = epNode(u, lang, n, d.episodePages);
+    const part = books ? (books.some((b) => b.number === n) ? { "@type": "Audiobook", "@id": ep, url: ep } : undefined) : { "@type": "PodcastEpisode", "@id": pe.id, url: pe.url };
     graph.push({
       "@type": "AudioObject",
       "@id": pageUrl + "#" + id,
