@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.urls }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,6 +32,11 @@ jobs:
         env:
           # "0" = strona jest indeksowana (start na holaolastories.com 2.11.2026). "1" = noindex.
           NOINDEX: "0"
+          # Odciski treści i daty zmian (lastmod) z poprzedniego wdrożenia, patrz scripts/lastmod.mjs.
+          LASTMOD_STATE_URL: https://holaolastories.com/lastmod.json
+      # Adresy, których treść się zmieniła (z _site/lastmod.json), dla kroku IndexNow po wdrożeniu.
+      - id: indexnow
+        run: echo "urls=$(node -e 'try { console.log(JSON.stringify(require("./_site/lastmod.json").changed)) } catch (e) { console.log("[]") }')" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -43,3 +50,30 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Po wdrożeniu: zmienione adresy idą do IndexNow (Bing i inne wyszukiwarki z IndexNow). Bez konta.
+  # Klucz leży na stronie: https://holaolastories.com/<klucz>.txt (plik w src/static). Błąd tego kroku nie cofa wdrożenia.
+  indexnow:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: IndexNow
+        env:
+          URLS: ${{ needs.build.outputs.indexnow }}
+          KEY: dea54f63536baff824eb526234aa4af2
+        run: |
+          node -e '
+          const urls = JSON.parse(process.env.URLS || "[]");
+          if (!urls.length) { console.log("IndexNow: brak zmienionych adresów"); process.exit(0); }
+          const key = process.env.KEY;
+          const body = { host: "holaolastories.com", key, keyLocation: "https://holaolastories.com/" + key + ".txt", urlList: urls };
+          fetch("https://api.indexnow.org/indexnow", { method: "POST", headers: { "Content-Type": "application/json; charset=utf-8" }, body: JSON.stringify(body) })
+            .then(async (r) => {
+              console.log("IndexNow: " + r.status + " " + r.statusText + ", adresów: " + urls.length);
+              console.log(urls.join("\n"));
+              const t = await r.text(); if (t) console.log(t);
+              if (r.status !== 200 && r.status !== 202) process.exit(1);
+            })
+            .catch((e) => { console.log("IndexNow: błąd " + e.message); process.exit(1); });
+          '
