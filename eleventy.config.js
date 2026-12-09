@@ -1,5 +1,6 @@
 import { load as loadYaml } from "js-yaml";
 import { readFileSync } from "node:fs";
+import { updateLastmod } from "./scripts/lastmod.mjs";
 
 export default function (eleventyConfig) {
   // Dane w YAML (odcinki, teksty stałe), te same pliki edytuje później Pages CMS.
@@ -20,6 +21,8 @@ export default function (eleventyConfig) {
   else eleventyConfig.setUseGitIgnore(false);
   // 404 i mapa strony tylko w prawdziwej stronie, nie w prywatnym podglądzie.
   if (process.env.PREVIEW === "1") { eleventyConfig.ignores.add("src/404.njk"); eleventyConfig.ignores.add("src/sitemap.njk"); }
+  // lastmod w mapie strony = dzień zmiany treści strony, nie dzień budowania (scripts/lastmod.mjs).
+  else eleventyConfig.on("eleventy.after", async ({ dir, directories }) => updateLastmod(directories?.output ?? dir.output));
 
   // "21:13" -> 21
   eleventyConfig.addFilter("minutes", (d) => {

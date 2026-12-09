@@ -10,7 +10,7 @@
   --ink: #1f2e45;         /* granat, cień Kaja */
   --ink-soft: #4a5a72;
   --line: #d3dce7;
-  --blue: #2a6bc4;        /* niebieski obrys z okładek (#327CD5), przyciemniony dla kontrastu */
+  --blue: #2563b8;        /* niebieski obrys z okładek (#327CD5), przyciemniony dla kontrastu: 5,9:1 na białym, 4,8:1 na --blue-soft */
   --blue-ink: #ffffff;
   --blue-soft: #dce8f8;
   --stroke: #3378d8;
@@ -210,8 +210,7 @@ section { padding-block: 40px; }
 .ep__head { grid-area: head; align-self: center; display: grid; gap: 6px; min-width: 0; }
 .ep__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.875rem; color: var(--ink-soft); }
 .pill {
-  display: inline-block; padding: 1px 10px; border-radius: 999px; background: var(--blue-soft);
-  color: color-mix(in srgb, var(--blue) 85%, var(--ink)); /* kontrast 4.9:1 jasny, 6.2:1 ciemny (Lighthouse) */
+  display: inline-block; padding: 1px 10px; border-radius: 999px; background: var(--blue-soft); color: var(--blue);
   font-family: var(--font-display); font-weight: 800; font-size: 0.9375rem;
 }
 .ep__time { font-variant-numeric: tabular-nums; }

@@ -50,10 +50,11 @@ eleventyExcludeFromCollections: true
 {% include "top.njk" %}
 {%- set xp = christmas.pages[lang] -%}
 {%- if xp and site.built <= xp.bannerUntil %}
+{#- aria-label (banner) to ten sam tekst co na ekranie, z interpunkcją; strzałka jest tylko ozdobą (aria-hidden), spacja między nadtytułem a tytułem trafia do nazwy dostępnej. #}
 <a class="season" href="{{ xp.slug }}/{{ site.indexFile }}" aria-label="{{ xp.banner }}" data-from="{{ xp.bannerFrom }}" data-until="{{ xp.bannerUntil }}"><span class="wrap season__in">
   <img class="season__img season__img--a" src="{{ xp.bannerImages[0] | rel(root) }}" width="640" height="320" alt="">
-  <span class="season__text"><span class="season__eyebrow">{{ xp.bannerEyebrow }}</span><span class="season__title">{{ xp.bannerTitle }}</span></span>
-  <span class="season__cta">{{ xp.bannerCta }}</span>
+  <span class="season__text"><span class="season__eyebrow">{{ xp.bannerEyebrow }}</span> <span class="season__title">{{ xp.bannerTitle }}</span></span>
+  <span class="season__cta">{{ xp.bannerCta | replace("→", "") | trim }}<span aria-hidden="true">&nbsp;→</span></span>
   <img class="season__img season__img--b" src="{{ xp.bannerImages[1] | rel(root) }}" width="640" height="320" alt="">
 </span></a>
 <script>/* Pasek sezonowy: poza datami z data-from/data-until znika, zanim przeglądarka przewinie do kotwicy. */

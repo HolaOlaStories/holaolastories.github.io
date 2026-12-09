@@ -3,6 +3,7 @@ permalink: "/sitemap.xml"
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
+{#- lastmod: tu dzień budowania, po buildzie scripts/lastmod.mjs wpisuje dzień ostatniej zmiany treści każdej strony. #}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {%- for path in [""].concat(site.langs) %}
   <url>

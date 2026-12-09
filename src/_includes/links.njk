@@ -14,7 +14,9 @@
 {% macro card(ep, lang, t, i18n, shows, site, root, featured, pages) -%}
 {% set v = ep[lang] %}
 <article class="ep{% if featured %} ep--featured{% endif %}" id="ep{{ ep.number }}" aria-labelledby="ep{{ ep.number }}-title">
-  <img class="ep__cover" src="{{ v.cover | rel(root) }}" width="720" height="720" alt="{{ t.coverAlt }}: {{ v.title }}" {% if featured %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+  {#- Karta 112-136 px: 200 px przy ekranie 1-1,75x, 360 px przy 2-3x; 720 px tylko dla dużej okładki odcinka 1 od 760 px.
+      fetchpriority="high" ma tylko portret Kaja (największy obraz pierwszego ekranu), odcinek 1 ładuje się zwyczajnie, bez lazy. -#}
+  <img class="ep__cover" src="{{ v.cover | rel(root) }}" srcset="{{ v.cover | replace('.webp', '-200.webp') | rel(root) }} 200w, {{ v.cover | replace('.webp', '-360.webp') | rel(root) }} 360w, {{ v.cover | rel(root) }} 720w" sizes="{% if featured %}(min-width: 760px) 340px, 112px{% else %}(min-width: 900px) 136px, 112px{% endif %}" width="720" height="720" alt="{{ t.coverAlt }}: {{ v.title }}" {% if not featured %}loading="lazy" {% endif %}decoding="async">
   <div class="ep__head">
     <p class="ep__meta"><span class="pill">{{ t.episode }} {{ ep.number }}</span><span class="ep__time">{{ v.duration | minutes }} {{ t.minutes }}</span></p>
     {%- set slug = pages | epSlug(lang, ep.number) %}
@@ -42,10 +44,10 @@
 
 {#- Karta Hörbucha (/de/, dane z audiobooks.yaml): ten sam układ co card(), zamiast serwisów podcastu przyciski sklepów.
     Kotwica #epN jak w innych językach. Wersje w innych językach: darmowe odcinki z episodes.yaml o tym samym numerze,
-    lista zawsze zwinięta. Okładka 360 albo 720 px (srcset) według szerokości w CSS. -#}
+    lista zawsze zwinięta. Okładka 200, 360 albo 720 px (srcset) według szerokości w CSS. -#}
 {% macro book(b, ep, lang, t, i18n, shows, site, root, featured) -%}
 <article class="ep ep--book{% if featured %} ep--featured{% endif %}" id="ep{{ b.number }}" aria-labelledby="ep{{ b.number }}-title">
-  <img class="ep__cover" src="{{ b.cover | rel(root) }}" srcset="{{ b.cover | replace('.webp', '-360.webp') | rel(root) }} 360w, {{ b.cover | rel(root) }} 720w" sizes="{% if featured %}(min-width: 760px) 340px, 112px{% else %}(min-width: 900px) 136px, 112px{% endif %}" width="720" height="720" alt="{{ t.coverAlt }}: {{ b.title }}" {% if featured %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+  <img class="ep__cover" src="{{ b.cover | rel(root) }}" srcset="{{ b.cover | replace('.webp', '-200.webp') | rel(root) }} 200w, {{ b.cover | replace('.webp', '-360.webp') | rel(root) }} 360w, {{ b.cover | rel(root) }} 720w" sizes="{% if featured %}(min-width: 760px) 340px, 112px{% else %}(min-width: 900px) 136px, 112px{% endif %}" width="720" height="720" alt="{{ t.coverAlt }}: {{ b.title }}" {% if not featured %}loading="lazy" {% endif %}decoding="async">
   <div class="ep__head">
     <p class="ep__meta"><span class="pill">{{ t.episode }} {{ b.number }}</span><span class="pill pill--soft">{{ t.audiobookPill }}</span><span class="ep__time">{{ b.duration | minutes }} {{ t.minutes }}</span></p>
     <h3 class="ep__title" id="ep{{ b.number }}-title">{{ b.title }}</h3>
