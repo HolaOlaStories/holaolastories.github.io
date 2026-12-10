@@ -3,7 +3,7 @@
 # Źródło: ostateczne skrypty (PL: RecordedScripts w Google Docs, z których czytała Ola; HI: HINDI_version),
 # te same co napisy YouTube w Scripts\YT_Napisy. Bez napisów końcowych, uwag dla lektorki i znaczników dźwięku.
 # Cudzysłowy proste, bez długich myślników. texts.<lang>.<n> = lista akapitów, każdy do osobnego <p>.
-# labels.hi do sprawdzenia przez Codexa przed wgraniem; teksty HI to skrypty nagrań, bez zmian.
+# labels.hi po crosschecku Codexa 9.12 (heading PASS, note i toggle w wersji Codexa); teksty HI to skrypty nagrań, bez zmian.
 labels:
   pl:
     heading: Cała bajka do czytania
@@ -11,8 +11,8 @@ labels:
     toggle: Pokaż cały tekst
   hi:
     heading: पूरी कहानी पढ़िए
-    note: एपिसोड का पूरा पाठ, जैसा रिकॉर्डिंग में है।
-    toggle: पूरा पाठ दिखाएँ
+    note: यहाँ इस एपिसोड की पूरी कहानी उन्हीं शब्दों में लिखी है जो आप रिकॉर्डिंग में सुनते हैं।
+    toggle: पूरी कहानी
 texts:
   pl:
     1:
