@@ -11,26 +11,21 @@
 
 {#- Karta odcinka. Kotwica #epN jest taka sama we wszystkich językach. -#}
 {#- pages = episodePages.pages: tytuł karty prowadzi do strony odcinka, jeśli ona jest. -#}
-{% macro card(ep, lang, t, i18n, shows, site, root, featured, pages) -%}
-{% set v = ep[lang] %}
-<article class="ep{% if featured %} ep--featured{% endif %}" id="ep{{ ep.number }}" aria-labelledby="ep{{ ep.number }}-title">
-  {#- Karta 112-136 px: 200 px przy ekranie 1-1,75x, 360 px przy 2-3x; 720 px tylko dla dużej okładki odcinka 1 od 760 px.
-      fetchpriority="high" ma tylko portret Kaja (największy obraz pierwszego ekranu), odcinek 1 ładuje się zwyczajnie, bez lazy. -#}
-  <img class="ep__cover" src="{{ v.cover | rel(root) }}" srcset="{{ v.cover | replace('.webp', '-200.webp') | rel(root) }} 200w, {{ v.cover | replace('.webp', '-360.webp') | rel(root) }} 360w, {{ v.cover | rel(root) }} 720w" sizes="{% if featured %}(min-width: 760px) 340px, 112px{% else %}(min-width: 900px) 136px, 112px{% endif %}" width="720" height="720" alt="{{ t.coverAlt }}: {{ v.title }}" {% if not featured %}loading="lazy" {% endif %}decoding="async">
-  <div class="ep__head">
-    <p class="ep__meta"><span class="pill">{{ t.episode }} {{ ep.number }}</span><span class="ep__time">{{ v.duration | minutes }} {{ t.minutes }}</span></p>
-    {%- set slug = pages | epSlug(lang, ep.number) %}
-    <h3 class="ep__title" id="ep{{ ep.number }}-title">{% if slug %}<a class="ep__link" href="{{ slug }}/{{ site.indexFile }}">{{ v.title }}</a>{% else %}{{ v.title }}{% endif %}</h3>
-  </div>
-  <p class="ep__summary">{{ v.summary }}</p>
-  <div class="ep__listen"><p class="ep__listen-label">{{ t.listenOn }}</p>{{ listen(v, shows[lang], t, "", false) }}</div>
-  {% set others = ep | otherLangs(lang, site.langs) %}
-  {% if others.length %}
-  <details class="ep__langs"{% if featured %} open{% endif %}>
-    <summary><span class="ep__langs-h">{{ t.otherLangs }}</span>
-      <span class="ep__langs-list">{% for code in others %}<span lang="{{ i18n[code].htmlLang }}">{{ i18n[code].langName }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</span></summary>
+{#- Od 15.12 (plan zmian P0 i P1): kadr sceny zamiast okładki, na kartach 2-10 pierwsze zdanie opisu, serwisy jako lżejsze przyciski
+    pod napisem "Cały odcinek", wersje w innych językach zwinięte z liczbą ("Inne języki (3)"), także przy odcinku 1. -#}
+{% macro scene(sc, featured) -%}
+{%- if featured %}<img class="ep__img" src="{{ sc }}-wide-800.webp" srcset="{{ sc }}-wide-480.webp 480w, {{ sc }}-wide-800.webp 800w, {{ sc }}-wide-1200.webp 1200w" sizes="(min-width: 760px) 400px, 100vw" width="1200" height="750" alt="" decoding="async">
+{%- else %}<img class="ep__img" src="{{ sc }}-300.webp" srcset="{{ sc }}-200.webp 200w, {{ sc }}-300.webp 300w, {{ sc }}-400.webp 400w" sizes="(min-width: 900px) 160px, 120px" width="400" height="400" alt="" loading="lazy" decoding="async">{% endif %}
+{%- endmacro %}
+
+{% macro otherVersions(ep, lang, t, i18n, shows, site) -%}
+{% set codes = ep | otherLangs(lang, site.langs) %}
+{% if codes.length %}
+  <details class="ep__langs">
+    <summary><span class="ep__langs-h">{{ t.otherLangsShort }} ({{ codes.length }})</span>
+      <span class="ep__langs-list">{% for code in codes %}<span lang="{{ i18n[code].htmlLang }}">{{ i18n[code].langName }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</span></summary>
     <ul>
-      {% for code in others %}
+      {% for code in codes %}
       <li>
         <p class="lrow"><span class="lname" lang="{{ i18n[code].htmlLang }}">{{ i18n[code].langName }}</span> <span class="ltitle" lang="{{ i18n[code].htmlLang }}">{{ ep[code].title }}</span></p>
         <div class="lbtns">{{ listen(ep[code], shows[code], t, i18n[code].langName, true) }}</div>
@@ -38,7 +33,21 @@
       {% endfor %}
     </ul>
   </details>
-  {% endif %}
+{% endif %}
+{%- endmacro %}
+
+{% macro card(ep, lang, t, i18n, shows, site, root, featured, pages) -%}
+{% set v = ep[lang] %}
+<article class="ep{% if featured %} ep--featured{% endif %}" id="ep{{ ep.number }}" aria-labelledby="ep{{ ep.number }}-title">
+  {{ scene(ep.scene | rel(root), featured) }}
+  <div class="ep__head">
+    <p class="ep__meta"><span class="pill">{{ t.episode }} {{ ep.number }}</span><span class="ep__time">{{ v.duration | minutes }} {{ t.minutes }}</span></p>
+    {%- set slug = pages | epSlug(lang, ep.number) %}
+    <h3 class="ep__title" id="ep{{ ep.number }}-title">{% if slug %}<a class="ep__link" href="{{ slug }}/{{ site.indexFile }}">{{ v.title }}</a>{% else %}{{ v.title }}{% endif %}</h3>
+  </div>
+  <p class="ep__summary">{% if featured %}{{ v.summary }}{% else %}{{ v.summary | firstSentence }}{% endif %}</p>
+  <div class="ep__listen ep__listen--quiet"><p class="ep__listen-label">{{ t.fullEpisode }}:</p>{{ listen(v, shows[lang], t, "", false) }}</div>
+  {{ otherVersions(ep, lang, t, i18n, shows, site) }}
 </article>
 {%- endmacro %}
 
@@ -47,33 +56,19 @@
     lista zawsze zwinięta. Okładka 200, 360 albo 720 px (srcset) według szerokości w CSS. -#}
 {% macro book(b, ep, lang, t, i18n, shows, site, root, featured) -%}
 <article class="ep ep--book{% if featured %} ep--featured{% endif %}" id="ep{{ b.number }}" aria-labelledby="ep{{ b.number }}-title">
-  <img class="ep__cover" src="{{ b.cover | rel(root) }}" srcset="{{ b.cover | replace('.webp', '-200.webp') | rel(root) }} 200w, {{ b.cover | replace('.webp', '-360.webp') | rel(root) }} 360w, {{ b.cover | rel(root) }} 720w" sizes="{% if featured %}(min-width: 760px) 340px, 112px{% else %}(min-width: 900px) 136px, 112px{% endif %}" width="720" height="720" alt="{{ t.coverAlt }}: {{ b.title }}" {% if not featured %}loading="lazy" {% endif %}decoding="async">
+  {% if ep and ep.scene %}{{ scene(ep.scene | rel(root), featured) }}{% else %}<img class="ep__cover" src="{{ b.cover | rel(root) }}" srcset="{{ b.cover | replace('.webp', '-200.webp') | rel(root) }} 200w, {{ b.cover | replace('.webp', '-360.webp') | rel(root) }} 360w, {{ b.cover | rel(root) }} 720w" sizes="{% if featured %}(min-width: 760px) 340px, 112px{% else %}(min-width: 900px) 136px, 112px{% endif %}" width="720" height="720" alt="{{ t.coverAlt }}: {{ b.title }}" {% if not featured %}loading="lazy" {% endif %}decoding="async">{% endif %}
   <div class="ep__head">
     <p class="ep__meta"><span class="pill">{{ t.episode }} {{ b.number }}</span><span class="pill pill--soft">{{ t.audiobookPill }}</span><span class="ep__time">{{ b.duration | minutes }} {{ t.minutes }}</span></p>
     <h3 class="ep__title" id="ep{{ b.number }}-title">{{ b.title }}</h3>
   </div>
-  <p class="ep__summary">{{ b.summary }}</p>
-  <div class="ep__listen"><p class="ep__listen-label">{{ t.buyOn }}</p>
+  <p class="ep__summary">{% if featured %}{{ b.summary }}{% else %}{{ b.summary | firstSentence }}{% endif %}</p>
+  <div class="ep__listen ep__listen--quiet"><p class="ep__listen-label">{{ t.buyOn }}</p>
     {%- for s in b.stores %}
 <a class="pbtn" href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ b.title }}: {{ s.name }}, {{ t.newTab }}"><svg aria-hidden="true" focusable="false"><use href="#i-audio"></use></svg>{{ s.name }}</a>
     {%- endfor %}
     {%- if b.moreStores %}
 <p class="ep__stores-more">{{ t.moreStores }}</p>{% endif %}</div>
-  {% set others = (ep | otherLangs(lang, site.langs)) if ep else [] %}
-  {% if others.length %}
-  <details class="ep__langs">
-    <summary><span class="ep__langs-h">{{ t.otherLangs }}</span>
-      <span class="ep__langs-list">{% for code in others %}<span lang="{{ i18n[code].htmlLang }}">{{ i18n[code].langName }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</span></summary>
-    <ul>
-      {% for code in others %}
-      <li>
-        <p class="lrow"><span class="lname" lang="{{ i18n[code].htmlLang }}">{{ i18n[code].langName }}</span> <span class="ltitle" lang="{{ i18n[code].htmlLang }}">{{ ep[code].title }}</span></p>
-        <div class="lbtns">{{ listen(ep[code], shows[code], t, i18n[code].langName, true) }}</div>
-      </li>
-      {% endfor %}
-    </ul>
-  </details>
-  {% endif %}
+  {% if ep %}{{ otherVersions(ep, lang, t, i18n, shows, site) }}{% endif %}
 </article>
 {%- endmacro %}
 

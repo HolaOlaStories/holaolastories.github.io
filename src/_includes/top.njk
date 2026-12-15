@@ -6,6 +6,7 @@
   <symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></symbol>
   <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="3" y="13" width="5" height="7" rx="2" fill="currentColor"/><rect x="16" y="13" width="5" height="7" rx="2" fill="currentColor"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5.5" width="4" height="13" rx="1" fill="currentColor"/><rect x="13.5" y="5.5" width="4" height="13" rx="1" fill="currentColor"/></symbol>
 </svg>
 <a class="skip" href="{{ skipHref }}">{{ t.skipLink }}</a>
 
@@ -15,6 +16,17 @@
       <img src="{{ '/img/logo-holaola-192.webp' | rel(root) }}" width="40" height="40" alt="">
       <span class="brand__name">{{ t.brand }}</span>
     </a>
+    {#- Menu na szerokim ekranie (od 15.12): odcinki i "Dla szkół" na stronie języka, porównanie języków na /edu/. -#}
+    {%- set langHome = "" if sub == "" else root + lang + "/" + site.indexFile %}
+    {%- if t.navEpisodes %}
+    <nav class="menu" aria-label="{{ t.navLabel }}">
+      <ul>
+        <li><a href="{{ langHome }}#odcinki">{{ t.navEpisodes }}</a></li>
+        {% if edu.entries and edu.pages[lang] %}<li><a href="{{ root }}{{ lang }}/{{ edu.slug }}/{{ site.indexFile }}"{% if sub == "edu" %} aria-current="page"{% endif %}>{{ t.navCompare }}</a></li>{% endif %}
+        <li><a href="{{ langHome }}#dla-szkol">{{ t.navSchools }}</a></li>
+      </ul>
+    </nav>
+    {%- endif %}
     <nav class="langs" aria-label="{{ t.switcherLabel }}">
       <ul>
         {% for code in site.langs %}

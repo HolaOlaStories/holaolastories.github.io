@@ -48,21 +48,24 @@ eleventyExcludeFromCollections: true
 <body>
 {%- set brandHref = "#top" -%}{%- set skipHref = "#odcinki" -%}{%- set sub = "" -%}
 {% include "top.njk" %}
+<main id="top">
 {%- set xp = christmas.pages[lang] -%}
 {%- if xp and site.built <= xp.bannerUntil %}
-{#- aria-label (banner) to ten sam tekst co na ekranie, z interpunkcją; strzałka jest tylko ozdobą (aria-hidden), spacja między nadtytułem a tytułem trafia do nazwy dostępnej. #}
-<a class="season" href="{{ xp.slug }}/{{ site.indexFile }}" aria-label="{{ xp.banner }}" data-from="{{ xp.bannerFrom }}" data-until="{{ xp.bannerUntil }}"><span class="wrap season__in">
-  <img class="season__img season__img--a" src="{{ xp.bannerImages[0] | rel(root) }}" width="640" height="320" alt="">
-  <span class="season__text"><span class="season__eyebrow">{{ xp.bannerEyebrow }}</span> <span class="season__title">{{ xp.bannerTitle }}</span></span>
-  <span class="season__cta">{{ xp.bannerCta | replace("→", "") | trim }}<span aria-hidden="true">&nbsp;→</span></span>
-  <img class="season__img season__img--b" src="{{ xp.bannerImages[1] | rel(root) }}" width="640" height="320" alt="">
+{%- set xep = christmas.episodes[0][lang] %}
+{#- Od 15.12 pasek w jednej linii: nadtytuł (od 600 px), tytuł bajki, czas i strzałka. Nazwa dostępna = tekst na ekranie, bez aria-label. #}
+<a class="season" href="{{ xp.slug }}/{{ site.indexFile }}" data-from="{{ xp.bannerFrom }}" data-until="{{ xp.bannerUntil }}"><span class="wrap season__in">
+  <span class="season__text"><span class="season__eyebrow">{{ xp.bannerEyebrow }}</span> <span class="season__title">{{ xp.bannerTitle }}</span>{% if xep %} <span class="season__time">· {{ xep.duration | minutes }} {{ t.minutes }}<span aria-hidden="true">&nbsp;→</span></span>{% endif %}</span>
 </span></a>
 <script>/* Pasek sezonowy: poza datami z data-from/data-until znika, zanim przeglądarka przewinie do kotwicy. */
 (function (b) { var d = new Date(), t = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
   if (t < b.getAttribute("data-from") || t > b.getAttribute("data-until")) b.parentNode.removeChild(b); })(document.currentScript.previousElementSibling);</script>
 {%- endif %}
-
-<main id="top">
+  {#- Otwarcie (od 15.12, plan zmian P0 i P1): granatowy pas, tytuł bez obrysu, zdanie pod H1 zostaje (wyszukiwarki i asystenci AI),
+      jeden wyróżniony przycisk: fragment z Hugiem w języku strony (src/assets/audio/fragmenty/hugo-<język>.mp3, odtwarzanie w site.js).
+      Bez JavaScriptu ten sam przycisk prowadzi do karty #hugo na /edu/. Pod spodem cały odcinek 1 (albo Hörbuch, de). Opis świata Kaja przeszedł do sekcji odcinków. -#}
+  {%- set hugo = fragmenty.fragments | byId("hugo") %}
+  {%- set eduOn = edu.entries and edu.pages[lang] %}
+  {%- set eduHref = edu.slug + "/" + site.indexFile + "#hugo" %}
   <section class="hero">
     <div class="wrap hero__grid">
       <div class="hero__text">
@@ -70,23 +73,46 @@ eleventyExcludeFromCollections: true
         <h1 class="wordmark">{{ t.series }}</h1>
         <p class="slogan">{{ t.slogan }}</p>
         <p class="summary">{{ t.summary | replace("{count}", show.count) }}</p>
-        <p class="lead">{{ t.lead }}</p>
-        <div class="hero__actions">
-          {#- W sezonie (pasek świąteczny) główny przycisk tam, gdzie jest darmowy odcinek, jeśli język ma napis listenSeason (de). Po bannerUntil wraca do #ep1 przy najbliższym wgraniu. -#}
-          {%- if t.listenSeason and xp and site.built <= xp.bannerUntil %}
-          <a class="btn btn--primary" href="{{ xp.slug }}/{{ site.indexFile }}"><svg aria-hidden="true" focusable="false"><use href="#i-play"></use></svg>{{ t.listenSeason }}</a>
-          {%- else %}
-          <a class="btn btn--primary" href="#ep1"><svg aria-hidden="true" focusable="false"><use href="#i-play"></use></svg>{{ t.listen }}</a>
-          {%- endif %}
-          <p class="series-links"><span class="series-links__label">{{ t.seriesOn }}:</span>
-            <a href="https://www.youtube.com/{{ show.youtube }}" target="_blank" rel="noopener">YouTube</a>
-            <a href="https://open.spotify.com/show/{{ show.spotify }}" target="_blank" rel="noopener">Spotify</a>
-            {% if show.apple %}<a href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}" target="_blank" rel="noopener">Apple Podcasts</a>{% endif %}
+        {%- if hugo and hugo.audio[lang] and eduOn %}
+        {%- set secs = hugo.audio[lang].duration_s | round | int %}
+        <div class="sample" data-src="{{ ('/assets/audio/fragmenty/' + hugo.audio[lang].file) | rel(root) }}" data-dur="{{ hugo.audio[lang].duration_s }}" data-error="{{ t.sampleError }}">
+          <div class="hero__actions">
+            <button type="button" class="btn btn--primary sample__play" data-play="{{ t.sampleBtn }}" data-pause="{{ t.samplePause }}" aria-describedby="sample-note" hidden><svg class="i-play" aria-hidden="true" focusable="false"><use href="#i-play"></use></svg><svg class="i-pause" aria-hidden="true" focusable="false"><use href="#i-pause"></use></svg><span class="sample__label">{{ t.sampleBtn }}</span></button>
+            <a class="btn btn--primary sample__nojs" href="{{ eduHref }}">{{ t.sampleBtn }}<span aria-hidden="true">&nbsp;→</span></a>
+            <a class="hero__more" href="#odcinki">{{ t.moreEpisodes }}<span aria-hidden="true">&nbsp;↓</span></a>
+          </div>
+          <div class="sample__ui" hidden>
+            <div class="sample__row"><div class="sample__bar" aria-hidden="true"><span></span></div><span class="sample__time">0:00 / 0:{{ "0" if secs < 10 }}{{ secs }}</span></div>
+            <div class="sample__acts"><button type="button" class="sample__replay">{{ t.sampleReplay }}</button><a href="{{ eduHref }}">{{ t.sampleCompare }}<span aria-hidden="true">&nbsp;→</span></a></div>
+          </div>
+          <p class="sample__note" id="sample-note">{{ t.sampleNote | replace("{s}", secs) }}</p>
+          <p class="sample__error" role="alert"></p>
+        </div>
+        {%- else %}
+        <div class="hero__actions"><a class="hero__more" href="#odcinki">{{ t.moreEpisodes }}<span aria-hidden="true">&nbsp;↓</span></a></div>
+        {%- endif %}
+        {%- if books.length %}
+        {%- set b1 = books[0] %}
+        <div class="hero__full">
+          <p class="hero__full-meta">{{ t.audiobookPill }} · {{ b1.duration | minutes }} {{ t.minutes }}</p>
+          <p class="hero__full-title"><a href="#ep{{ b1.number }}">{{ b1.title }}</a></p>
+          <p class="hero__full-links">{% for st in b1.stores %}{% if loop.index <= 3 %}<a href="{{ st.url }}" target="_blank" rel="noopener" aria-label="{{ b1.title }}: {{ st.name }}, {{ t.newTab }}">{{ st.name }}<span aria-hidden="true">&nbsp;↗</span></a>{% endif %}{% endfor %}</p>
+        </div>
+        {%- elif eps.length %}
+        {%- set v1 = eps[0][lang] %}{%- set s1 = episodePages.pages | epSlug(lang, eps[0].number) %}
+        <div class="hero__full">
+          <p class="hero__full-meta">{{ t.fullEpisode }} · {{ v1.duration | minutes }} {{ t.minutes }}</p>
+          <p class="hero__full-title"><a href="{% if s1 %}{{ s1 }}/{{ site.indexFile }}{% else %}#ep{{ eps[0].number }}{% endif %}">{{ v1.title }}</a></p>
+          <p class="hero__full-links">
+            <a href="https://www.youtube.com/watch?v={{ v1.youtube }}" target="_blank" rel="noopener" aria-label="{{ v1.title }}: YouTube, {{ t.newTab }}">YouTube<span aria-hidden="true">&nbsp;↗</span></a>
+            <a href="https://open.spotify.com/episode/{{ v1.spotify }}" target="_blank" rel="noopener" aria-label="{{ v1.title }}: Spotify, {{ t.newTab }}">Spotify<span aria-hidden="true">&nbsp;↗</span></a>
+            {% if show.apple %}<a href="https://podcasts.apple.com/us/podcast/id{{ show.apple }}?i={{ v1.apple }}" target="_blank" rel="noopener" aria-label="{{ v1.title }}: Apple Podcasts, {{ t.newTab }}">Apple Podcasts<span aria-hidden="true">&nbsp;↗</span></a>{% endif %}
           </p>
         </div>
+        {%- endif %}
       </div>
       <figure class="hero__art">
-        <img src="{{ '/img/kajo-hero-900.webp' | rel(root) }}" srcset="{{ '/img/kajo-hero-900.webp' | rel(root) }} 900w, {{ '/img/kajo-hero-1600.webp' | rel(root) }} 1600w" sizes="(min-width: 960px) 55vw, 100vw" width="1600" height="872" alt="{{ t.heroAlt }}" fetchpriority="high">
+        <img src="{{ '/img/kajo-hero-900.webp' | rel(root) }}" srcset="{{ '/img/kajo-hero-900.webp' | rel(root) }} 900w, {{ '/img/kajo-hero-1600.webp' | rel(root) }} 1600w" sizes="(min-width: 960px) 50vw, 100vw" width="1600" height="872" alt="{{ t.heroAlt }}" fetchpriority="high">
       </figure>
     </div>
   </section>
@@ -97,7 +123,7 @@ eleventyExcludeFromCollections: true
   <section class="start" aria-labelledby="start-h">
     <div class="wrap">
       <h2 id="start-h">{{ t.startHeading }}</h2>
-      <p class="section-note">{{ t.startNote }}</p>
+      <p class="section-note">{{ t.lead }}</p>
       {{ book(books[0], episodes | byNumber(books[0].number), lang, t, i18n, shows, site, root, true) }}
     </div>
   </section>
@@ -117,7 +143,7 @@ eleventyExcludeFromCollections: true
   <section class="start" aria-labelledby="start-h">
     <div class="wrap">
       <h2 id="start-h">{{ t.startHeading }}</h2>
-      <p class="section-note">{{ t.startNote }}</p>
+      <p class="section-note">{{ t.lead }}</p>
       {{ card(eps[0], lang, t, i18n, shows, site, root, true, episodePages.pages) }}
     </div>
   </section>
@@ -189,7 +215,7 @@ eleventyExcludeFromCollections: true
     </div>
   </section>
 
-  <section class="contact" aria-labelledby="ct-h">
+  <section class="contact" id="dla-szkol" aria-labelledby="ct-h">
     <div class="wrap">
       <div class="contact__box">
         <h2 id="ct-h">{{ t.contactHeading }}</h2>

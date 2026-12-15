@@ -274,7 +274,8 @@ function episodeNode(lang, ep, { site, i18n, shows, episodePages }) {
     };
     if (v.published) node.datePublished = v.published;
     Object.assign(node, {
-      image: u + v.cover,
+      // Bez okładki w tym języku (PL 6-10): kadr sceny z karty.
+      image: u + (v.cover || ep.scene + "-400.webp"),
       isAccessibleForFree: true,
       partOfSeries: { "@id": page + "#series" },
       sameAs: [

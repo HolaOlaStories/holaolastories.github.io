@@ -9,13 +9,20 @@
 #   spotify  ID odcinka (to, co jest po open.spotify.com/episode/)
 #   apple    numer odcinka w Apple Podcasts (to, co jest po ?i=)
 #   published data publikacji w kanale RSS pokazu (Spotify for Creators), RRRR-MM-DD
-#   cover    okładka kwadratowa, WebP 720 px
+#   cover    okładka kwadratowa, WebP 720 px (PL 6-10 z okładek AuthorsRepublic_PL/AR_ready, dodane 15.12.2026)
+#
+# Pole odcinka (wspólne dla języków):
+#   scene    kadr sceny do karty, bez końcówki: <scene>-200/300/400.webp (kwadrat), dla odcinka 1 także <scene>-wide-480/800/1200.webp (16:10).
+#            Wycięty z ostatecznej grafiki odcinka bez napisów (Graphics/MainTheme na Dysku, 15.12.2026), Kajo i zwierzę w całości.
 #
 # Stan danych: ID YouTube sprawdzone 31.10.2026 przez oEmbed YouTube (każdy film na właściwym kanale),
 # Spotify odczytane 31.10.2026 ze stron pokazów, Apple i czasy z API Apple 31.10.2026.
 # Daty publikacji: pubDate z kanałów RSS Spotify for Creators, sprawdzone 11.11.2026 (API Apple i bezpośrednio RSS, 20 z 20).
+# PL 6-10 dopisane 15.12.2026: czasy, numery Apple i daty z API Apple, ID Spotify ze strony pokazu, ID YouTube sprawdzone przez oEmbed (kanał HolaOla Bajki).
+# Opisy PL 7-10 od Jakuba (15.12.2026), opis PL 6 na podstawie opisu odcinka z publikacji.
 
 - number: 1
+  scene: "/img/sceny/s01e01"
   pl:
     title: "Kajo i Wieloryb Hugo"
     summary: "Wieloryb Hugo mieszka wszędzie, bo całe morze jest jego domem. Kiedy Kajo go poznaje, Hugo otwiera mu oczy na to, co czeka za horyzontem, i zachęca go do podróży."
@@ -54,6 +61,7 @@
     cover: "/img/covers/s01e01_hi.webp"
 
 - number: 2
+  scene: "/img/sceny/s01e02"
   pl:
     title: "Kajo i Słoń Ed"
     summary: "W indyjskiej dżungli Kajo poznaje słonia Eda, który nigdy nie zapomina. Ratuje małego słonika przed pytonem i odkrywa, że wszystko na świecie jest ze sobą połączone."
@@ -92,6 +100,7 @@
     cover: "/img/covers/s01e02_hi.webp"
 
 - number: 3
+  scene: "/img/sceny/s01e03"
   pl:
     title: "Kajo i Żyrafa Zuza"
     summary: "Na afrykańskiej sawannie Kajo poznaje żyrafę Zuzę, która widzi dalej niż ktokolwiek. Od niej uczy się, że każdy ma swoje \"w sam raz\"."
@@ -130,6 +139,7 @@
     cover: "/img/covers/s01e03_hi.webp"
 
 - number: 4
+  scene: "/img/sceny/s01e04"
   pl:
     title: "Kajo i Koala Kiki"
     summary: "W Australii Kajo poznaje koalę Kiki, która nigdzie się nie spieszy. Uczy się od niej, że czasem najlepiej usiąść i poczekać. Wtedy zaczyna dostrzegać inne odcienie świata, a to, czego wcześniej nie zauważał, przychodzi samo."
@@ -168,6 +178,7 @@
     cover: "/img/covers/s01e04_hi.webp"
 
 - number: 5
+  scene: "/img/sceny/s01e05"
   pl:
     title: "Kajo i Małpka Miko"
     summary: "W Japonii Kajo poznaje małpkę Miko, która kłania się na powitanie i nigdy nie podnosi głosu. Od Miko uczy się, że uprzejmość to coś więcej niż zasady: to robienie czegoś dobrego dla innych z własnej chęci, a nie z obowiązku."
@@ -204,3 +215,63 @@
     apple: "1000789026950"
     published: "2026-09-11"
     cover: "/img/covers/s01e05_hi.webp"
+
+- number: 6
+  scene: "/img/sceny/s01e06"
+  pl:
+    title: "Kajo i Papuga Pepe"
+    summary: "W Amazonii Kajo poznaje papugę Pepe, która mówi tak dużo, że wszystkie zwierzęta uciekają, zanim Kajo zdąży się przywitać. Kiedy Pepe pierwszy raz w życiu milknie, słyszy cały las, a niebieski motyl wraca i zostaje."
+    duration: "17:35"
+    youtube: "XJgr0c2AeLw"
+    spotify: "0KhRTJ0rGgfBaQ6zcojofk"
+    apple: "1000785550640"
+    published: "2026-08-13"
+    cover: "/img/covers/s01e06_pl.webp"
+
+- number: 7
+  scene: "/img/sceny/s01e07"
+  pl:
+    title: "Kajo i Niedźwiedź Borys"
+    summary: "W Arktyce Kajo poznaje niedźwiedzia polarnego Borysa, z którym podzieli cierpliwość, ryby i wreszcie przyjaźń."
+    duration: "20:56"
+    youtube: "65LEMDmt-0k"
+    spotify: "5PkElfvHJUcOhijRetkhay"
+    apple: "1000785550514"
+    published: "2026-08-13"
+    cover: "/img/covers/s01e07_pl.webp"
+
+- number: 8
+  scene: "/img/sceny/s01e08"
+  pl:
+    title: "Kajo i Kot Cosimo"
+    summary: "We włoskim miasteczku nad morzem Kajo poznaje rudego kota Cosimo, który uczy go, jak nie poddawać się emocjom."
+    duration: "19:29"
+    youtube: "TWl2XcKYfKw"
+    spotify: "2E7yPmUELQdmMifZGVpBM6"
+    apple: "1000785550455"
+    published: "2026-08-18"
+    cover: "/img/covers/s01e08_pl.webp"
+
+- number: 9
+  scene: "/img/sceny/s01e09"
+  pl:
+    title: "Kajo i Bocian Bartek"
+    summary: "Na polskiej łące Kajo poznaje bociana Bartka i zaczyna od stania na jednej nodze, a kończy na nauce o przywiązaniu do domu rodzinnego."
+    duration: "17:25"
+    youtube: "5FbC6LWYBec"
+    spotify: "2NNriPfBe7a6hC7vpXDWRI"
+    apple: "1000787139583"
+    published: "2026-09-01"
+    cover: "/img/covers/s01e09_pl.webp"
+
+- number: 10
+  scene: "/img/sceny/s01e10"
+  pl:
+    title: "Droga do domu"
+    summary: "W finale sezonu Kajo wraca z Hugo na swoją lodową wyspę, a po drodze czeka ich niesamowita niespodzianka!"
+    duration: "22:21"
+    youtube: "m5zXmyxdXT4"
+    spotify: "7HdSdQWG3IwrUjSFtIjfCo"
+    apple: "1000789737098"
+    published: "2026-09-15"
+    cover: "/img/covers/s01e10_pl.webp"

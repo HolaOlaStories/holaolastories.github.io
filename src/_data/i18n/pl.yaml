@@ -56,3 +56,18 @@ copied: "Skopiowano"
 
 footerListen: "Pingwinek Kajo w serwisach"
 footerLangs: "Inne języki"
+
+# Otwarcie, menu i karty (plan zmian P0 i P1, 15.12.2026). {s} = długość fragmentu w sekundach.
+navLabel: "Menu"
+navEpisodes: "Odcinki"
+navCompare: "Porównaj języki"
+navSchools: "Dla szkół"
+sampleBtn: "Posłuchaj fragmentu"
+samplePause: "Zatrzymaj"
+sampleReplay: "Od początku"
+sampleNote: "Kajo poznaje wieloryba Hugo. Scena z odcinka 1, {s} sekund."
+sampleCompare: "Porównaj z innym językiem"
+sampleError: "Nie udało się wczytać nagrania. Całego odcinka posłuchacie w serwisach poniżej."
+moreEpisodes: "Poznaj odcinki"
+fullEpisode: "Cały odcinek"
+otherLangsShort: "Inne języki"

@@ -56,3 +56,18 @@ copied: "Copiado"
 
 footerListen: "Kaio el Pingüino en"
 footerLangs: "Otros idiomas"
+
+# Portada, menú y tarjetas (renovación P0 y P1, 15.12.2026). {s} = duración del fragmento en segundos.
+navLabel: "Menú"
+navEpisodes: "Episodios"
+navCompare: "Comparar idiomas"
+navSchools: "Para escuelas"
+sampleBtn: "Escuchar un fragmento"
+samplePause: "Pausa"
+sampleReplay: "Desde el principio"
+sampleNote: "Kaio conoce a la ballena Hugo. Una escena del episodio 1, {s} segundos."
+sampleCompare: "Comparar con otro idioma"
+sampleError: "No se pudo cargar el fragmento. Pueden escuchar el episodio completo más abajo."
+moreEpisodes: "Ver los episodios"
+fullEpisode: "El episodio completo"
+otherLangsShort: "Otros idiomas"

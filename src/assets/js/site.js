@@ -56,9 +56,9 @@
   openTarget();
   window.addEventListener("hashchange", openTarget);
 
-  // Przycisk "Posłuchaj" w otwarciu: płynne przewinięcie do odcinka 1 (tylko ten przycisk).
+  // Link "Poznaj odcinki" i tytuł odcinka 1 w otwarciu: płynne przewinięcie (tylko te linki).
   // Wejścia z linków (#ep3) przewijają od razu, bez animacji.
-  document.querySelectorAll(".hero a[href^='#ep']").forEach(function (a) {
+  document.querySelectorAll(".hero a[href^='#ep'], .hero a[href='#odcinki']").forEach(function (a) {
     a.addEventListener("click", function () {
       if (reduced) return;
       var html = document.documentElement;
@@ -66,6 +66,57 @@
       setTimeout(function () { html.style.scrollBehavior = ""; }, 1000);
     });
   });
+
+  // Fragment z Hugiem w otwarciu (od 15.12). Plik ładuje się dopiero po dotknięciu przycisku (preload none),
+  // bez samoczynnego startu. Ten sam przycisk zatrzymuje i wznawia. Bez JavaScriptu zostaje link do karty #hugo na /edu/.
+  var sample = document.querySelector(".sample");
+  if (sample) {
+    var sBtn = sample.querySelector(".sample__play"), sNojs = sample.querySelector(".sample__nojs");
+    var sUi = sample.querySelector(".sample__ui"), sBar = sample.querySelector(".sample__bar span");
+    var sTime = sample.querySelector(".sample__time"), sReplay = sample.querySelector(".sample__replay");
+    var sErr = sample.querySelector(".sample__error"), sLabel = sample.querySelector(".sample__label");
+    var player = new Audio(), started = false;
+    player.preload = "none";
+    sBtn.hidden = false;
+    if (sNojs) sNojs.parentNode.removeChild(sNojs);
+    var fmt = function (s) { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); };
+    var total = function () { return isFinite(player.duration) && player.duration > 0 ? player.duration : +sample.getAttribute("data-dur"); };
+    var paint = function () {
+      var t = total(), c = player.currentTime || 0;
+      sBar.style.width = (t ? Math.min(100, c / t * 100) : 0) + "%";
+      sTime.textContent = fmt(c) + " / " + fmt(t);
+    };
+    var playing = function (on) {
+      if (on) sBtn.setAttribute("data-playing", "1"); else sBtn.removeAttribute("data-playing");
+      sLabel.textContent = sBtn.getAttribute(on ? "data-pause" : "data-play");
+    };
+    var fail = function () { playing(false); sErr.textContent = sample.getAttribute("data-error"); };
+    var go = function () {
+      sErr.textContent = "";
+      var p = player.play();
+      if (p && p.catch) p.catch(function (err) {
+        if (err && err.name === "AbortError") return;
+        if (err && err.name === "NotAllowedError") { playing(false); return; }
+        fail();
+      });
+    };
+    sBtn.addEventListener("click", function () {
+      if (!started) { player.src = sample.getAttribute("data-src"); started = true; sUi.hidden = false; }
+      if (player.paused) go(); else player.pause();
+    });
+    sReplay.addEventListener("click", function () {
+      if (!started) return;
+      try { player.currentTime = 0; } catch (e) {}
+      paint();
+      if (player.paused) go();
+    });
+    player.addEventListener("play", function () { playing(true); });
+    player.addEventListener("pause", function () { playing(false); });
+    player.addEventListener("ended", function () { playing(false); paint(); });
+    player.addEventListener("timeupdate", paint);
+    player.addEventListener("loadedmetadata", paint);
+    player.addEventListener("error", function () { if (started) fail(); });
+  }
 
   // Kopiowanie (adres e-mail, adres feedu dla Yoto na /en/). Bez dostępu do schowka: zaznacza tekst do skopiowania.
   document.querySelectorAll("button.copy[data-copy]").forEach(function (btn) {
