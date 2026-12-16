@@ -76,7 +76,8 @@
 {#- Karta bajki ze strony świątecznej: ten sam układ co karty 2-5, etykieta zamiast numeru, tytuł jako h2.
     Wersje w innych językach tylko tam, gdzie jest strona świąteczna w tym języku. -#}
 {#- xp.more: dodatkowe akapity pod opisem (HANDOFF SEO, punkt F); wtedy opis to blok z kilkoma akapitami. -#}
-{% macro special(ep, lang, t, xp, i18n, shows, site, root, pages) -%}
+{#- fullText, FT: tekst bajki do czytania (src/_data/episodeTexts.yaml, texts.<lang>.<ep.textKey>) i jego napisy; bez tekstu sekcji nie ma. -#}
+{% macro special(ep, lang, t, xp, i18n, shows, site, root, pages, fullText, FT) -%}
 {% set v = ep[lang] %}
 <article class="ep ep--special" id="{{ ep.id }}" aria-labelledby="{{ ep.id }}-title">
   <img class="ep__cover" src="{{ v.cover | rel(root) }}" width="720" height="720" alt="{{ t.coverAlt }}: {{ v.title }}" fetchpriority="high" decoding="async">
@@ -87,6 +88,17 @@
   {% if xp.more %}<div class="ep__summary ep__summary--more"><p>{{ v.summary }}</p>{% for p in xp.more %}<p>{{ p }}</p>{% endfor %}</div>{% else %}<p class="ep__summary">{{ v.summary }}</p>{% endif %}
   {% if v.credits %}<p class="ep__credits">{{ v.credits }}</p>{% endif %}
   <div class="ep__listen"><p class="ep__listen-label">{{ t.listenOn }}</p>{{ listen(v, shows[lang], t, "", false) }}</div>
+  {% if fullText %}
+  <section id="full-text" class="full-text" aria-labelledby="full-text-h">
+    <h3 id="full-text-h">{{ FT.heading }}</h3>
+    <p class="full-text__note">{{ FT.note }}</p>
+    <details>
+      <summary>{{ FT.toggle }}</summary>
+      {% for para in fullText %}<p>{{ para }}</p>
+      {% endfor %}
+    </details>
+  </section>
+  {% endif %}
   {% set others = ep | otherLangs(lang, site.langs) | withPage(pages) %}
   {% if others.length %}
   <details class="ep__langs" open>

@@ -402,14 +402,14 @@ section { padding-block: 40px; }
 .xmas__h:lang(hi) { line-height: 1.35; }
 .season__title:lang(hi) { line-height: 1.3; }
 .xmas__list { display: grid; gap: 16px; max-width: 760px; }
-.ep.ep--special { grid-template-areas: "cover head" "summary summary" "credits credits" "listen listen" "langs langs"; }
+.ep.ep--special { grid-template-areas: "cover head" "summary summary" "credits credits" "listen listen" "text text" "langs langs"; }
 /* Na telefonie "Posłuchaj" nad opisem, żeby przyciski były na pierwszym ekranie (decyzja Jakuba 20.11). */
 @media (max-width: 759px) {
-  .ep.ep--special { grid-template-areas: "cover head" "listen listen" "summary summary" "credits credits" "langs langs"; }
+  .ep.ep--special { grid-template-areas: "cover head" "listen listen" "summary summary" "credits credits" "text text" "langs langs"; }
 }
 /* Od 15.12 także na komputerze serwisy zaraz pod tytułem i czasem, obok okładki (P1). */
 @media (min-width: 760px) {
-  .ep.ep--special { grid-template-areas: "cover head" "cover listen" "summary summary" "credits credits" "langs langs"; }
+  .ep.ep--special { grid-template-areas: "cover head" "cover listen" "summary summary" "credits credits" "text text" "langs langs"; }
   .ep--special .ep__head { align-self: end; }
   .ep--special .ep__listen { align-self: start; }
 }
@@ -539,6 +539,9 @@ section { padding-block: 40px; }
 .full-text summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 8px; }
 .full-text details > p { margin-top: 0.9em; overflow-wrap: break-word; }
 .full-text details > p:lang(hi) { line-height: 1.9; }
+/* Tekst bajki w karcie na stronie świątecznej (od 16.12): h3 pod tytułem karty, mniejszy odstęp. */
+.ep--special .full-text { grid-area: text; margin-top: 4px; }
+.ep--special .full-text h3 { font-size: 1.375rem; color: var(--ink); }
 .episode__langs { margin-top: 40px; }
 .episode__langs ul { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; }
 .episode__langs a { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; min-height: 44px; padding-block: 8px; }

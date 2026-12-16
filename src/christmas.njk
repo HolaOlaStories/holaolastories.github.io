@@ -57,7 +57,8 @@ eleventyExcludeFromCollections: true
       {% if xp.summary %}<p class="summary summary--xmas">{{ xp.summary | replace("{count}", show.count) }}</p>{% endif %}
       <div class="xmas__list" id="odcinki">
         {% for ep in christmas.episodes %}{% if ep[lang] %}
-        {{ special(ep, lang, t, xp, i18n, shows, site, root, christmas.pages) }}
+        {%- set fullText = ep.textKey and episodeTexts.texts[lang] and episodeTexts.texts[lang][ep.textKey] %}
+        {{ special(ep, lang, t, xp, i18n, shows, site, root, christmas.pages, fullText, episodeTexts.labels[lang]) }}
         {% endif %}{% endfor %}
       </div>
       <div class="xmas__more">

@@ -1,4 +1,4 @@
-# Strony odcinków 1-5 (PL, EN, ES, HI). Czat promocyjny, 4.12.2026. Decyzja Jakuba 4.12: wracamy do stron odcinków (punkt 1B z 10.11).
+# Strony odcinków 1-5 (PL, EN, ES, HI), od 16.12 także PL 6-10. Czat promocyjny, 4.12.2026. Decyzja Jakuba 4.12: wracamy do stron odcinków (punkt 1B z 10.11).
 # Ciekawostki: tekst z końca odcinka, tak jak w nagraniu (PL: skrypty Oli z projektu; EN, ES, HI: Kajo_Skrypty_Finalne_2026-11-13).
 # Zmiany względem skryptu: bez zdania wstępu, długie myślniki zamienione na przecinki, PL "Aborygenów" wielką literą.
 # Tytuł, opis, długość, okładka, linki: z episodes.yaml (nie powtarzamy ich tutaj). clip: id karty z /xx/edu/.
@@ -65,6 +65,60 @@ pages:
     - Czy wiesz, że małe makaki uczą się od mamy jak myć jedzenie? Naukowcy zauważyli, że kiedy jedna małpka zaczęła myć ziemniaki w morzu, inne zaczęły ją naśladować. Teraz wszystkie małpki w grupie myją jedzenie. Mądraki!
     - Czy wiesz, że makaki robią śnieżki? Naprawdę! Młode makaki lepią kulki ze śniegu i bawią się nimi. Turlają je i podrzucają. Zabawa ze śniegiem to ich ulubiona zimowa rozrywka!
     - I jeszcze jedno. Czy wiesz, że makaki japońskie przytulają się wieczorem? Śpią wtulone w siebie, cała rodzina razem, żeby było im ciepło. Zupełnie jak pingwiny na wyspie Kaja!
+  # PL 6-10 (czat strony 16.12): ciekawostki z końca odcinka jak w episodeTexts.yaml, bez stron w innych językach.
+  - number: 6
+    slug: kajo-i-papuga-pepe
+    metaTitle: "Kajo i Papuga Pepe: bajka o papudze | HolaOla Bajki"
+    metaDescription: "Pingwinek Kajo poznaje papugę Pepe. Bajka do słuchania, ok. 18 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o papugach ara."
+    factsHeading: "Czy wiesz, że...? Ciekawostki o papugach ara"
+    facts:
+    - "Czy wiesz, że papugi ara potrafią naśladować ludzkie słowa? Naprawdę! Nie mówią tak jak ludzie, ale uczą się dźwięków, które często słyszą. Jedne znają tylko kilka słów, a inne dużo więcej. Pepe pewnie zna ich mnóstwo, bo tyle mówi!"
+    - "Czy wiesz, że papugi ara mogą żyć bardzo długo? Wiele z nich żyje kilkadziesiąt lat, a niektóre duże ary pod opieką ludzi dożywają sześćdziesięciu, a nawet siedemdziesięciu lat! To tyle, co babcia lub dziadek! Więc Pepe ma mnóstwo czasu, żeby ćwiczyć słuchanie."
+    - "Czy wiesz, że duże papugi ara mają tak silny dziób, że potrafią rozłupać nawet orzech brazylijski? A to bardzo twardy orzech! Dziób papugi działa jak mały, kolorowy dziadek do orzechów."
+    - "I jeszcze jedno. Czy wiesz, że papugi ara często tworzą trwałe pary na całe życie? Dwie papugi, które się polubią, spędzają ze sobą mnóstwo czasu, latają razem, jedzą razem, śpią obok siebie. To taka papuzia przyjaźń na zawsze!"
+  - number: 7
+    slug: kajo-i-niedzwiedz-borys
+    metaTitle: "Kajo i Niedźwiedź Borys: bajka o niedźwiedziu polarnym | HolaOla Bajki"
+    metaDescription: "Pingwinek Kajo poznaje niedźwiedzia polarnego Borysa. Bajka do słuchania, ok. 21 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o Arktyce."
+    factsHeading: "Czy wiesz, że...? Ciekawostki o Arktyce i niedźwiedziach polarnych"
+    facts:
+    - "Czy wiesz, że futro niedźwiedzia polarnego naprawdę nie jest białe? Długie włosy w jego futrze są przezroczyste i puste w środku! Odbijają światło i dlatego futro wygląda biało. Dlatego Kajo prawie nie zauważył Borysa na śniegu."
+    - "A teraz najdziwniejsze. Czy wiesz, jaką skórę ma niedźwiedź polarny pod tym białym futrem? CZARNĄ! Czarną jak noc. Gdyby Borys się ogolił, byłby cały czarny, jak pingwinek! Czarna skóra pomaga mu łapać ciepło słońca i nie marznąć. Więc Borys jest biały na wierzchu i czarny pod spodem. A Kajo jest czarny na wierzchu i biały pod spodem. Pasują do siebie jak dwa kawałki jednej układanki."
+    - "Czy wiesz, że niedźwiedzie polarne potrafią wyczuć fokę z odległości jednego kilometra? Mają jedne z najlepszych nosów wśród zwierząt lądowych. Borys pewnie wiedział, że Kajo nadchodzi, zanim Kajo go zobaczył."
+    - "Czy wiesz, że w Arktyce żyje narwal, wieloryb z długim, prostym kłem, który wygląda jak róg? Zupełnie jak morski jednorożec! Dawno temu ludzie myśleli, że to prawdziwy róg jednorożca."
+    - "Czy wiesz, że jest tam też lis polarny, który zmienia kolor? Latem jest brązowy, a zimą robi się śnieżnobiały, żeby schować się w śniegu. To jakby miał dwa różne płaszcze na dwie różne pory roku."
+    - "I jeszcze jedno, najlepsze na koniec. Czy wiesz, skąd wzięła się nazwa \"Arktyka\"? Od greckiego słowa związanego z niedźwiedziem! Arktyka dostała nazwę od niedźwiedzia z gwiazd, Wielkiej Niedźwiedzicy. A dziś kojarzy się też z niedźwiedziem polarnym na lodzie. Więc kiedy mówisz \"Arktyka\", możesz pomyśleć: \"kraina niedźwiedzia\". Kraina Borysa."
+  - number: 8
+    slug: kajo-i-kot-cosimo
+    metaTitle: "Kajo i Kot Cosimo: bajka o kocie | HolaOla Bajki"
+    metaDescription: "Pingwinek Kajo poznaje kota Cosimo. Bajka do słuchania, ok. 19 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o kotach."
+    factsHeading: "Czy wiesz, że...? Ciekawostki o kotach"
+    facts:
+    - "Czy wiesz, że koty mruczą nie tylko wtedy, kiedy są szczęśliwe? Czasem mruczą też, kiedy się boją, coś je boli albo chcą się uspokoić, trochę jak przy ulubionej piosence. Cosimo mruczy prawie cały czas. Może jest zadowolony. A może po prostu lubi sobie pomruczeć!"
+    - "Czy wiesz, że koty śpią nawet szesnaście godzin dziennie? To prawie tyle co koala! Cosimo i Kiki mieliby o czym rozmawiać, gdyby się obudzili w tym samym czasie. Koty śpią tak długo, bo oszczędzają siły na skakanie, bieganie i polowanie, nawet jeśli polują tylko na zabawkową myszkę."
+    - "Czy wiesz, że koty mają wąsy, które działają jak czułki? Wąsy wyczuwają delikatne ruchy powietrza. Dzięki nim kot lepiej omija przeszkody, nawet po ciemku. Cosimo na pewno używa wąsów, kiedy wraca do babci wieczorem."
+    - "I jeszcze jedno. Czy wiesz, że we Włoszech koty są chronione? W Rzymie koty, które mieszkają na ulicy, mają prawo zostać tam, gdzie żyją. Nie wolno ich tak po prostu przeganiać. Dlatego Cosimo chodzi po uliczkach jak u siebie. Bo to naprawdę jest jego dom."
+  - number: 9
+    slug: kajo-i-bocian-bartek
+    metaTitle: "Kajo i Bocian Bartek: bajka o bocianie | HolaOla Bajki"
+    metaDescription: "Pingwinek Kajo poznaje bociana Bartka. Bajka do słuchania, ok. 17 minut, za darmo na YouTube, Spotify i Apple Podcasts. Na końcu ciekawostki o bocianach."
+    factsHeading: "Czy wiesz, że...? Ciekawostki o bocianach"
+    facts:
+    - "Czy wiesz, że bocian biały stuka dziobem, aby się pozdrawiać? Zwie się to klekotaniem. Bocian otwiera i zamyka dziób, kle-klo-kle-klo, bardzo szybko. To jest jego sposób na mówienie!"
+    - "Czy wiesz, że bocian wraca każdego roku do tego samego gniazda? Naprawdę! Bocian, który zbudował gniazdo, wraca co rok do tego samego miejsca, czasem przez pięćdziesiąt lat! Niektóre gniazda bocianów są tak duże i ciężkie, że ważą tyle, co małe dziecko."
+    - "Czy wiesz, że bocian może latać bardzo wysoko? Bocian potrafi latać na wysokości dwóch kilometrów nad ziemią, tak wysoko, że z ziemi jest niewidoczny! Lecą do Afryki na zimę i wracają do Polski na wiosnę. To jest podróż przez pół świata!"
+    - "Czy wiesz, że w Polsce żyje więcej bocianów białych niż w jakimkolwiek innym kraju na świecie? Polska jest domem bocianów! Polska jest magicznym krajem, gdzie bocian to znak szczęścia."
+    - "I jeszcze jedno. Czy wiesz, że bocian stoi na jednej nodze, ponieważ to oszczędza ciepło? Kiedy bocian schowa jedną nogę w piórach, jego ciało nie musi pracować tak ciężko, aby utrzymać ciepło. To jest bycie mądrym i leniwym naraz! Coś, czego Bartek chciałby nauczyć Kaja."
+  - number: 10
+    slug: kajo-droga-do-domu
+    metaTitle: "Droga do domu: finał sezonu Pingwinka Kajo | HolaOla Bajki"
+    metaDescription: "Finał pierwszego sezonu: Pingwinek Kajo wraca z Hugo na lodową wyspę. Bajka do słuchania, ok. 22 minuty, za darmo na YouTube, Spotify i Apple Podcasts."
+    factsHeading: "Czy wiesz, że...? Ciekawostki o świecącym morzu i przyjaźni"
+    facts:
+    - "Czy wiesz, że morze naprawdę potrafi świecić? To prawda! W wodzie żyją maleńkie stworzonka, tak małe, że nie widać ich gołym okiem. Należą do planktonu. Kiedy woda się porusza, niektóre z nich świecą na niebiesko. Naukowcy nazywają to bioluminescencją. A dzieci nazywają to po prostu: morze gwiazd."
+    - "Czy wiesz, że wieloryby naprawdę mają przyjaciół? Wieloryby pływają w grupach, pomagają sobie nawzajem i rozpoznają się po głosie. Każdy wieloryb brzmi trochę inaczej. A humbaki potrafią nawet śpiewać, długie, piękne pieśni, które niosą się przez cały ocean. Czasem inne wieloryby słyszą je z bardzo, bardzo daleka."
+    - "Czy wiesz, że pingwiny machają skrzydełkami, kiedy są szczęśliwe? Kiedy pingwinek widzi kogoś, kogo kocha, macha swoimi małymi skrzydełkami i piszczy z radości. Zupełnie jak Kajo, kiedy zobaczył mamę."
+    - "I jeszcze jedno. Najważniejsze. Czy wiesz, że przyjaźń sprawia, że jesteśmy szczęśliwsi i zdrowsi? Naukowcy odkryli, że ci, którzy mają przyjaciół, śmieją się więcej i łatwiej radzą sobie z trudnościami. Więc pamiętaj, tak jak Kajo, żeby mieć przyjaciół. I żeby samemu być dobrym przyjacielem."
   en:
   - number: 1
     slug: kayo-and-hugo-the-whale
@@ -227,6 +281,8 @@ labels:
     prev: Poprzedni odcinek
     next: Następny odcinek
     summary: "Bajka do słuchania dla dzieci, odcinek {n} serii Pingwinek Kajo. Około {min} min, za darmo na YouTube, Spotify i w Apple Podcasts, także po angielsku, hiszpańsku i w hindi."
+    # Odcinek bez stron w innych językach (PL 6-10): to samo zdanie bez "także po...".
+    summaryOnly: "Bajka do słuchania dla dzieci, odcinek {n} serii Pingwinek Kajo. Około {min} min, za darmo na YouTube, Spotify i w Apple Podcasts."
   en:
     allEpisodes: All episodes
     clipLabel: 'A clip from this story in five languages:'

@@ -6,7 +6,7 @@ pagination:
 permalink: "/{{ p.lang }}/{{ p.slug }}/index.html"
 eleventyExcludeFromCollections: true
 ---
-{#- Strona odcinka (pl, en, es, hi; odcinki 1-5). Teksty strony: src/_data/episodePages.yaml.
+{#- Strona odcinka (pl, en, es, hi; odcinki 1-5, PL także 6-10). Teksty strony: src/_data/episodePages.yaml.
     Tytuł, opis, długość, okładka i linki: src/_data/episodes.yaml. Ciekawostki: tekst z końca odcinka. -#}
 {%- from "links.njk" import listen -%}
 {%- set lang = p.lang -%}
@@ -24,6 +24,10 @@ eleventyExcludeFromCollections: true
 {%- set epCtx = { n: n, pages: episodePages.pages, audiobooks: audiobooks } -%}
 {%- set prev = episodePages.pages[lang] | byNumber(n - 1) -%}
 {%- set next = episodePages.pages[lang] | byNumber(n + 1) -%}
+{%- set others = [] %}{% for code in site.langs %}{% if code != lang and (episodePages.pages | epSlug(code, n)) %}{% set others = (others.push(code), others) %}{% endif %}{% endfor -%}
+{#- x-default: wersja angielska, a gdy jej nie ma (PL 6-10), ta sama strona. -#}
+{%- set enSlug = episodePages.pages | epSlug("en", n) -%}
+{%- set xDefault = (site.url + "/en/" + enSlug + "/") if enSlug else pageUrl -%}
 <!doctype html>
 <html lang="{{ t.htmlLang }}">
 <head>
@@ -34,7 +38,7 @@ eleventyExcludeFromCollections: true
 {% if site.noindex %}<meta name="robots" content="noindex">
 {% endif %}<link rel="canonical" href="{{ pageUrl }}">
 {% for code in site.langs %}{% set s = episodePages.pages | epSlug(code, n) %}{% if s %}<link rel="alternate" hreflang="{{ i18n[code].htmlLang }}" href="{{ site.url }}/{{ code }}/{{ s }}/">
-{% endif %}{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}/en/{{ episodePages.pages | epSlug('en', n) }}/">
+{% endif %}{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ xDefault }}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{{ p.metaTitle.split(' | ')[0] }}">
@@ -68,7 +72,7 @@ eleventyExcludeFromCollections: true
       <div class="episode__head">
         <p class="ep__meta"><span class="pill">{{ t.episode }} {{ n }}</span><span class="ep__time">{{ mins }} {{ t.minutes }}</span></p>
         <h1 class="episode__h" id="episode-h">{{ v.title }}</h1>
-        <p class="summary">{{ L.summary | replace("{n}", n) | replace("{min}", mins) }}</p>
+        <p class="summary">{{ (L.summary if (others.length or not L.summaryOnly) else L.summaryOnly) | replace("{n}", n) | replace("{min}", mins) }}</p>
       </div>
       {#- Na telefonie przyciski słuchania nad okładką i opisem, żeby były na pierwszym ekranie (jak na stronie świątecznej). -#}
       <div class="ep__listen episode__listen"><p class="ep__listen-label">{{ t.listenOn }}</p>{{ listen(v, show, t, "", false) }}</div>
@@ -101,7 +105,6 @@ eleventyExcludeFromCollections: true
     </section>
     {% endif %}
 
-    {%- set others = [] %}{% for code in site.langs %}{% if code != lang and (episodePages.pages | epSlug(code, n)) %}{% set others = (others.push(code), others) %}{% endif %}{% endfor %}
     {% if others.length %}
     <section class="episode__langs" aria-labelledby="langs-h">
       <h2 id="langs-h">{{ t.otherLangs }}</h2>

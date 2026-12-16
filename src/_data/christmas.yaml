@@ -131,6 +131,8 @@ pages:
 
 episodes:
   - id: "mikolaj"
+    # Pełny tekst do czytania: src/_data/episodeTexts.yaml, texts.<lang>.christmas (od 16.12 PL i HI; EN i DE bez, transkrypcje robi Apple).
+    textKey: "christmas"
     pl:
       title: "Kajo i zaginiony Mikołaj"
       summary: "W noc przed Wigilią nad lodową wyspę Kaja nadchodzi burza śnieżna. Rano do pingwinków przychodzi nietypowy renifer Radek z niepokojącą wiadomością: Mikołaj zniknął, a bez niego renifery nie potrafią latać. Kajo i Radek ruszają na grzbiecie wieloryba Huga, żeby go odnaleźć."
@@ -162,7 +164,7 @@ episodes:
       apple: "1000805322419"
       published: "2026-12-02"
       cover: "/img/covers/swieta26_de.webp"
-      credits: "Geschrieben von Jakub Leśniak. Erzählt mit dem lizenzierten Stimmmodell von Ola Stalmach."
+      credits: "Geschrieben von Jakub Leśniak. Ola Stalmach liest die polnische Fassung. Die deutsche entstand mit einem Klon von Olas Stimme."
     hi:
       title: "कायो और लापता सांता"
       summary: "क्रिसमस से ठीक पहले कायो के बर्फ़ीले द्वीप पर रात भर बर्फ़ीला तूफ़ान चलता रहता है। सुबह रादेक नाम का एक अनोखा रेनडियर चिंता भरी ख़बर लेकर आता है: सांता लापता हैं, और सांता के बिना रेनडियर उड़ नहीं सकते। कायो और रादेक व्हेल हूगो की पीठ पर सांता को ढूँढने निकलते हैं।"
@@ -172,4 +174,4 @@ episodes:
       apple: "1000806458980"       # Apple pokazał odcinek 9.12 rano
       published: "2026-12-08"      # YouTube publiczny 8.12 22:53, Spotify 8.12 (sprawdzone 8.12)
       cover: "/img/covers/swieta26_hi.webp"
-      credits: "लिखा: याकुब लेश्न्याक। यह कहानी ओला स्तालमाख की आवाज़ के लाइसेंस प्राप्त मॉडल से बनाई गई है और इंसान की लिखी स्क्रिप्ट पर आधारित है।"
+      credits: "लिखा: याकुब लेश्न्याक। ओला स्तालमाख पोलिश संस्करण पढ़ती हैं। हिंदी संस्करण उनकी आवाज़ के क्लोन से बनाया गया है।"

@@ -1,14 +1,16 @@
-# Pełne teksty odcinków 1-5 po polsku i w hindi, do stron odcinków.
-# Czat widoczności, 9.12.2026. HANDOFF: claude/HANDOFF_Strona_WWW_Pelne_Teksty_PL_HI_2026-12-09.md
+# Pełne teksty odcinków do stron odcinków i stron świątecznych (PL, HI).
+# Czat widoczności, 9.12.2026; rozszerzone 11.12.2026 (decyzja Jakuba 11.12): PL 6-10, świąteczny PL i HI, przycisk PL "Tekst bajki".
+# HANDOFF: claude/HANDOFF_Strona_WWW_Pelne_Teksty_Swieta_PL6-10_2026-12-11.md (wcześniej claude/HANDOFF_Strona_WWW_Pelne_Teksty_PL_HI_2026-12-09.md)
 # Źródło: ostateczne skrypty (PL: RecordedScripts w Google Docs, z których czytała Ola; HI: HINDI_version),
 # te same co napisy YouTube w Scripts\YT_Napisy. Bez napisów końcowych, uwag dla lektorki i znaczników dźwięku.
-# Cudzysłowy proste, bez długich myślników. texts.<lang>.<n> = lista akapitów, każdy do osobnego <p>.
+# Świąteczne PL i HI: bez zdania o guzie Mikołaja ("pomyślała babcia"), bo nie ma go w nagraniach.
+# Cudzysłowy proste, bez długich myślników. texts.<lang>.<n> = lista akapitów, każdy do osobnego <p>; klucz christmas = odcinek świąteczny.
 # labels.hi po crosschecku Codexa 9.12 (heading PASS, note i toggle w wersji Codexa); teksty HI to skrypty nagrań, bez zmian.
 labels:
   pl:
     heading: Cała bajka do czytania
     note: Tekst odcinka, taki jak w nagraniu.
-    toggle: Pokaż cały tekst
+    toggle: Tekst bajki
   hi:
     heading: पूरी कहानी पढ़िए
     note: यहाँ इस एपिसोड की पूरी कहानी उन्हीं शब्दों में लिखी है जो आप रिकॉर्डिंग में सुनते हैं।
@@ -664,6 +666,749 @@ texts:
     - W następnym odcinku Kajo trafi do wielkiego, zielonego lasu, gdzie drzewa rosną tak wysoko, że nie widać nieba. Spotka tam kogoś kolorowego, głośnego i bardzo gadatliwego. Kogoś, kto mówi tak dużo, że aż zapomina słuchać.
     - Ale o tym następnym razem.
     - Do następnej przygody, mały odkrywco!
+    6:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, przygoda w najgłośniejszym lesie na Ziemi.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma już pięciu przyjaciół. Hugo, wieloryba, który mieszka wszędzie. Eda, słonia z dżungli, który nigdy nie zapomina. Zuzę, żyrafę z sawanny, która widzi dalej niż ktokolwiek. Kiki, koalę z Australii, od której nauczył się, że warto poczekać. I Miko, małpkę z Japonii, od której nauczył się, że warto być grzecznym.
+    - A dzisiaj Hugo płynął na zachód. Przez ciepłe, ciemnozielone morze.
+    - Hugo powiedział, że płyną do Amazonii. Że to największy las na świecie. Tak wielki, że gdyby był krajem, byłby jednym z największych krajów na Ziemi.
+    - I jeszcze jedno, powiedział Hugo. Słuchaj uważnie. W tym lesie jest dużo hałasu. Ale nie wszystko, co głośne, jest ważne.
+    - Kajo usłyszał las, zanim go zobaczył.
+    - Najpierw, bzyczenie. Potem, skrzeczenie. Potem, pohukiwanie. Potem, wrzask, który brzmiał, jakby ktoś usiadł na kaktusie.
+    - Kajo zobaczył ścianę drzew. Zieloną ścianę. Tak gęstą, że nie było widać, co jest za nią. Drzewa rosły jedno na drugim. Z gałęzi zwisały liany. Liście były wielkie, niektóre większe niż Kajo.
+    - Kajo zeskoczył na brzeg. Ziemia była miękka i mokra. Pachniało wilgocią, liśćmi i czymś słodkim, jak dojrzałe owoce.
+    - I wszedł do lasu.
+    - Las był jak labirynt. Pnie drzew grubsze niż Hugo. Pod stopami chrzęściły liście. Z góry kapała woda, chociaż nie padał deszcz. W lesie deszczowym zawsze coś kapie.
+    - Było gorąco. Gorąco i wilgotno. Jak w łazience po ciepłej kąpieli.
+    - I nagle, coś przeleciało Kajowi przed oczami. Coś kolorowego. Coś szybkiego. Niebieskiego, czerwonego, żółtego, wszystkiego naraz.
+    - I to coś WRZESZCZAŁO!
+    - Kolorowe coś usiadło na gałęzi nad Kajem.
+    - To był ptak. Ale nie taki ptak, jakiego Kajo znał. Ten ptak był, wszystkim.
+    - Czerwona głowa. Niebieskie skrzydła. Żółty brzuch. Zielony ogon. Pomarańczowy dziób. Wyglądał, jakby ktoś wziął wszystkie kredki i pomalował jednego ptaka.
+    - I mówił. Dużo mówił. Bardzo dużo.
+    - Cześć! Kim jesteś? Nigdy tu nie byłeś! Widzę, że nie! Bo bym cię widział! A ja tu widzę wszystko! Znaczy prawie wszystko! Bo las jest wielki! Ale ja jestem szybki! I mam dobre oczy! I...
+    - To był Pepe. Papuga ara. I miał coś do powiedzenia. W zasadzie, miał wszystko do powiedzenia. O wszystkim. Naraz.
+    - Kajo otworzył dziób.
+    - Jestem Ka...
+    - O! Masz frak! krzyknął Pepe. Widziałem kiedyś mrówkojada w czarnym futerku, ale frak to co innego! Mrówkojad nie miał fraka! Miał język! Bardzo długi język! Dłuższy niż mój ogon! A mój ogon jest bardzo długi! Chcesz zobaczyć?
+    - Chętnie, ale...
+    - I raz widziałem węża! kontynuował Pepe, jakby Kajo nic nie powiedział. Był TAAAKI długi! Ale uciekł! Bo tak głośno krzyczałem, że się przestraszył! Węże nie lubią hałasu! A ja lubię hałas! Hałas to moja specjalność!
+    - To była prawda. Hałas był zdecydowanie specjalnością Pepe.
+    - Jestem Kajo, powiedział Kajo, korzystając z momentu, gdy Pepe brał oddech. Jestem pingwinkiem. Przyjechałem z lodowej wyspy.
+    - LODOWA WYSPA! wrzasnął Pepe. Ja bym tam nie mógł mieszkać! Za zimno! Za cicho! Ja potrzebuję ciepła! I drzew! I kogoś do gadania! Choć tak naprawdę nie potrzebuję kogoś do gadania, bo mogę gadać sam! I gadam! Cały czas! Nawet kiedy śpię!
+    - Naprawdę gadasz przez sen? zapytał Kajo.
+    - Skąd mam wiedzieć? powiedział Pepe. Śpię!
+    - Kajo nie mógł się nie uśmiechnąć. Pepe był głośny. Był szalony. Był jak kolorowa burza w piórach.
+    - Ale też był trochę samotny. Bo kiedy mówisz cały czas, nikt nie ma okazji ci odpowiedzieć.
+    - Kajo szedł za Pepe przez las. Pepe leciał z drzewa na drzewo i komentował wszystko.
+    - I wtedy Kajo zobaczył coś. Na gałęzi, tuż przed nimi, siedział motyl. Wielki motyl. Niebieski jak niebo nad lodową wyspą. Ze skrzydłami większymi niż dłoń. Siedział nieruchomo i powoli otwierał i zamykał skrzydła.
+    - Kajo zatrzymał się. Chciał go obejrzeć.
+    - Pepe, szepnął, patrz, mot...
+    - O! Ta gałąź! wrzasnął Pepe. Na tej gałęzi raz siedział pelikan! Pelikan w Amazonii! Wyobrażasz sobie?!
+    - Motyl poderwał się i odleciał. Kajo zobaczył jeszcze błysk niebieskich skrzydeł, i motyla nie było.
+    - Pepe, powiedział Kajo. Tu był motyl.
+    - MOTYL? Gdzie?! Ja kocham motyle! Są takie ładne! I ciche! I kolorowe! Prawie tak kolorowe jak ja! Ale nie tak kolorowe! Bo JA jestem najkolorowniejszy!
+    - Motyla dawno już nie było.
+    - Poszli dalej. Kajo usłyszał coś w krzakach. Szelest. Coś małego i zielonego poruszało się między liśćmi.
+    - Pepe, szepnął Kajo, tu jest coś w krza...
+    - O! KRZAK! krzyknął Pepe. Ten krzak ma owoce! Kiedyś zjadłem trzy takie owoce naraz i miałem czkawkę przez dwa dni!
+    - Coś zielonego zniknęło w liściach. Kajo usłyszał jeszcze cichy plusk, i nic.
+    - Potem zobaczyli tukana. Pięknego ptaka z ogromnym, kolorowym dziobem. Tukan siedział na gałęzi i patrzył na Kaja ciekawie. Przechylił głowę.
+    - Pepe, powiedział Kajo normalnym głosem, bo wiedział, że szept i tak nie pomoże, tu jest tu...
+    - TUKAN! wrzasnął Pepe. Tomek! Hej, Tomek! Tomek, to mój kolega! Znaczy, ja mówię, że kolega, ale on nigdy się nie odzywa! Chyba jest nieśmiały! Tomek! TOOOMEK!
+    - Tukan odleciał, zanim Pepe skończył krzyczeć jego imię.
+    - Ojej, powiedział Pepe. Tomek znowu uciekł. Zawsze ucieka. Nie wiem dlaczego.
+    - Kajo wiedział dlaczego. Ale nie powiedział.
+    - Pepe ruszył dalej. Leciał między drzewami i gadał. Gadał o owocach, o deszczu, o tym, że raz widział tęczę podwójną, nie, potrójną, no może podwójną, ale bardzo szeroką.
+    - I patrzył na Kaja.
+    - Cały czas patrzył na Kaja. Odwrócony do niego. Lecąc do tyłu.
+    - Pepe, powiedział Kajo. Patrz przed siebie.
+    - I wiesz co? kontynuował Pepe, nie słysząc go. Ta tęcza miała siedem kolorów! Nie, osiem! Bo ja dodaję zawsze jeden kolor, bo uważam, że tęcza powinna mieć...
+    - PEPE! krzyknął Kajo. DRZEWO!
+    - Pepe nie usłyszał. Pepe słyszał tylko siebie.
+    - TRZASK!
+    - Pepe uderzył w pień drzewa. W ogromny, gruby pień. Z całym rozpędem.
+    - I zaczął spadać.
+    - Najpierw uderzył w pierwszą gałąź. ŁUPS! Odbił się na drugą. TRZASK! Z trzeciej zsunął się po liściach. SZUUUR! Czwarta gałąź złamała się pod nim. PĘKNIĘCIE! A z piątej spadł prosto na stertę mokrych liści na ziemi.
+    - PLASK!
+    - Kajo podbiegł.
+    - Pepe leżał na plecach na stercie liści. Piórka w nieładzie. Skrzydła rozczapierzone. Oczy kręciły się jak karuzela.
+    - Pepe! Kajo pochylił się nad nim. Pepe, nic ci nie jest?!
+    - Pepe nie odpowiadał. Kajo rozejrzał się. Obok był strumyk. Nabrał wody w skrzydełko i polewał Pepe po głowie.
+    - CHLUP!
+    - Pepe zamrugał. Otworzył jedno oko. Potem drugie.
+    - Pepe! powiedział Kajo. Powiedz coś!
+    - Pepe otworzył dziób.
+    - I zamknął.
+    - I otworzył.
+    - I zamknął.
+    - Nic nie wychodziło.
+    - Bo dziób Pepe był opuchnięty. Obity. Posiniaczony. Bolał tak bardzo, że Pepe nie mógł go otworzyć szerzej niż na milimetr.
+    - Pepe, ptak, który gadał bez przerwy od urodzenia, nie mógł mówić.
+    - Jego oczy zrobiły się wielkie. Ogromne. Okrągłe jak talerze.
+    - Kajo pomógł mu wstać. Otrzepał mu piórka z liści.
+    - Chodź, powiedział cicho. Usiądź. Odpoczniemy.
+    - Pepe usiadł na gałęzi. Kajo usiadł obok. Pepe otwierał i zamykał dziób. Ciągle próbował. Nic. Żadnego słowa.
+    - I wtedy stało się coś dziwnego.
+    - Pepe zaczął słuchać.
+    - Najpierw usłyszał żaby. Niski, rytmiczny rechot. Jak maleńkie bębenki gdzieś na dole.
+    - Potem cykady. Wysoki, metaliczny dźwięk. Jak tysiąc maleńkich dzwoneczków.
+    - 'Potem ptaka. Gdzieś daleko. Śpiewał trzy nuty w kółko. Ta sama melodia. Ciągle. Jak gdyby chciał powiedzieć: słuchaj, to jest ważne.'
+    - I rzekę. Ciche, głębokie szumienie. Jak oddech lasu.
+    - Oczy Pepe robiły się coraz większe. I coraz bardziej mokre.
+    - Bo Pepe nigdy nie słyszał tych dźwięków. Były tu cały czas. Codziennie. Od zawsze. Ale Pepe ich nie słyszał, bo jego własny głos je zagłuszał.
+    - Pepe siedział na gałęzi. I słuchał. Po raz pierwszy w życiu, po prostu słuchał.
+    - I na jego gałąź usiadł motyl. Ten sam niebieski motyl. Usiadł tuż obok niego. Otworzył i zamknął skrzydła. Powoli. Spokojnie. Nie uciekł.
+    - Bo Pepe był cichy.
+    - Pepe popatrzył na motyla. Na jego niebieskie skrzydła. Na maleńkie wzory jak namalowane pędzelkiem. Popatrzył tak blisko, jak nigdy wcześniej.
+    - I z jego oka spadła jedna łza.
+    - Kajo nie powiedział nic. Tylko siedział obok.
+    - Ruszyli powoli w stronę rzeki. Kajo szedł. Pepe leciał obok, nisko, cicho. Rozglądał się. Patrzył na każde drzewo, na każdy liść, na każdego owada. Jakby widział swój las po raz pierwszy.
+    - Usiedli na gałęzi nad rzeką. Słońce zachodziło. Ciemność spadała na las jak kurtyna.
+    - I wtedy, rzeka zaczęła świecić.
+    - Nie cała. Ale w niektórych miejscach, tuż pod powierzchnią, pojawiły się błyski. Niebieskie, zielone, białe. Maleńkie światełka pod wodą.
+    - Plankton. Malutkie stworzonka, tak małe, że nie widać ich w dzień. Ale w nocy, świecą.
+    - Kajo patrzył. I przypomniał sobie. Świecące rybki w morzu. Świetliki w dżungli. Gwiazdy nad sawanną. Świecące drzewa w Australii. Lampiony w Japonii.
+    - I teraz, świecąca rzeka w Amazonii.
+    - Wszystko świeci, pomyślał Kajo. Pod wodą, w dżungli, na niebie, w lesie, na ścieżkach i w rzece.
+    - A obok niego Pepe siedział cicho. I patrzył. Oczy wielkie jak spodki.
+    - Pepe otworzył dziób. Bardzo powoli. Bardzo ostrożnie. I wyszeptał jedno słowo. Ledwo słyszalne.
+    - Piękne.
+    - I zamknął dziób. Bo to wystarczyło.
+    - Kajo szedł w stronę brzegu morza przez ciemny las. Pepe leciał obok. Cicho. Rozglądał się na wszystkie strony. Patrzył na każdą żabę, na każdego świerszcza, na każdy liść.
+    - Na brzegu czekał Hugo.
+    - 'Pepe usiadł na gałęzi i popatrzył na Kaja. Otworzył dziób. Powoli. I powiedział, cichym, ostrożnym głosem:'
+    - Dziękuję. Za ciszę.
+    - Trzy słowa. Trzy słowa to dla Pepe jak trzy zdania dla kogokolwiek innego.
+    - Kajo uśmiechnął się.
+    - Czy z twoim dziobem będzie dobrze? zapytał.
+    - Pepe pokiwał głową.
+    - Ale chyba nie będę gadać przez tydzień, wyszeptał.
+    - Las ci podziękuje, powiedział Kajo.
+    - Pepe otworzył dziób, żeby coś odpowiedzieć, ale się powstrzymał. I po raz pierwszy w życiu uśmiechnął się z zamkniętym dziobem.
+    - Kajo wskoczył do morza i popłynął do Huga.
+    - Hugo! zawołał. Tam jest papuga! Ma na imię Pepe i jest kolorowy jak wszystkie kredki naraz! I gada tak dużo, że wystraszył tukana! I motyla! I żabę! I leciał do tyłu! I wjechał w drzewo! TRZASK! I spadał po gałęziach! ŁUPS-TRZASK-PĘKNIĘCIE! I nie mógł mówić! I wtedy dopiero usłyszał las! I rzeka świeciła!
+    - Hugo poczekał, aż Kajo skończy oddychać.
+    - A co cię najbardziej zaskoczyło?
+    - Kajo pomyślał.
+    - Że Pepe mieszka w najpiękniejszym lesie na świecie, powiedział. I nigdy go nie słyszał. Bo jego własny głos był głośniejszy niż cały las.
+    - Hugo uśmiechnął się.
+    - Mądrzejszy wracasz, powiedział.
+    - Niż wyjechałem, dokończył Kajo. I cichszy. Bo czasem cisza mówi więcej niż tysiąc słów.
+    - I popłynęli w noc. A w lesie za nimi Pepe siedział na gałęzi nad świecącą rzeką. Z zamkniętym dziobem. Z otwartymi uszami. I z oczami pełnymi gwiazd.
+    - A teraz, na koniec przygody, Kajo chciałby ci opowiedzieć kilka ciekawostek o swoim nowym przyjacielu Pepe.
+    - Czy wiesz, że papugi ara potrafią naśladować ludzkie słowa? Naprawdę! Nie mówią tak jak ludzie, ale uczą się dźwięków, które często słyszą. Jedne znają tylko kilka słów, a inne dużo więcej. Pepe pewnie zna ich mnóstwo, bo tyle mówi!
+    - Czy wiesz, że papugi ara mogą żyć bardzo długo? Wiele z nich żyje kilkadziesiąt lat, a niektóre duże ary pod opieką ludzi dożywają sześćdziesięciu, a nawet siedemdziesięciu lat! To tyle, co babcia lub dziadek! Więc Pepe ma mnóstwo czasu, żeby ćwiczyć słuchanie.
+    - Czy wiesz, że duże papugi ara mają tak silny dziób, że potrafią rozłupać nawet orzech brazylijski? A to bardzo twardy orzech! Dziób papugi działa jak mały, kolorowy dziadek do orzechów.
+    - I jeszcze jedno. Czy wiesz, że papugi ara często tworzą trwałe pary na całe życie? Dwie papugi, które się polubią, spędzają ze sobą mnóstwo czasu, latają razem, jedzą razem, śpią obok siebie. To taka papuzia przyjaźń na zawsze!
+    - To był szósty odcinek przygód Pingwinka Kaja. Kajo spotkał papugę Pepe i nauczył się, że kiedy milczysz, słyszysz piękne rzeczy, które były tuż obok ciebie przez cały czas. Nawet jeśli potrzebujesz do tego jednego dużego drzewa.
+    - Ale podróż trwa dalej.
+    - W następnym odcinku Kajo trafi gdzieś, gdzie już kiedyś był. Ale z drugiej strony świata. Gdzie jest lód, śnieg i mróz, ale nie taki jak w domu. Spotka tam kogoś wielkiego, białego i bardzo głodnego. Kogoś, kto wygląda jak miś, ale jest dużo, dużo większy.
+    - Ale o tym następnym razem.
+    - Do następnej przygody, mały odkrywco!
+    7:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, przygoda na biegunie północnym.
+    - Kajo i Niedźwiedź Borys.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma już sześciu przyjaciół. Huga, wieloryba, który mieszka wszędzie. Eda, słonia z dżungli, który nigdy nie zapomina. Zuzę, żyrafę z sawanny, która widzi dalej niż ktokolwiek. Kiki, koalę z Australii, od której nauczył się, że warto poczekać. Miko, małpkę z Japonii, od której nauczył się, że warto być grzecznym. I Pepe, papugę z Amazonii, od której nauczył się, że warto słuchać.
+    - A dzisiaj Hugo płynął na północ. Bardzo daleko na północ.
+    - Jest jeszcze jedno miejsce, które musisz zobaczyć, powiedział Hugo. Miejsce, gdzie noc nie kończy się przez pół roku. I gdzie światło tańczy na niebie.
+    - Tańczące światło? zapytał Kajo. Jak świetliki?
+    - Zobaczysz sam, powiedział Hugo.
+    - Morze robiło się coraz zimniejsze. Potem jeszcze zimniejsze. A potem, zaczęły się kry. Białe, wielkie, pływające kawałki lodu.
+    - Kajo patrzył i nie mógł uwierzyć.
+    - Bo to wyglądało jak jego dom. Jak lodowa wyspa, tyle że z drugiej strony świata. Lód pod stopami. Śnieg na horyzoncie. Białe niebo. I zapach, czysty, zimny, znajomy.
+    - Tu jest zimno jak u mnie, powiedział Kajo.
+    - Prawie, powiedział Hugo. Ale nie tak samo. Tu mieszkają inne zwierzęta. I obowiązują inne reguły.
+    - Kajo nie zdążył zapytać, jakie reguły.
+    - Bo wtedy Hugo wpłynął prosto w sam środek czegoś ogromnego.
+    - Morze KIPIAŁO.
+    - Wszędzie były ryby. Tysiące ryb. Dziesiątki tysięcy. Wielka, srebrna chmura ryb wirowała pod wodą jak żywe, błyszczące tornado. To były dorsze, grube, srebrne, smakowite.
+    - A wokół ryb było zamieszanie, jakiego Kajo nigdy nie widział.
+    - Foki śmigały przez wodę jak torpedy. Ptaki spadały z nieba jak strzały
+    - PLASK! PLASK! PLASK!
+    - nurkowały, łapały rybę i wylatywały z powrotem. Woda się pieniła. Wszystko się ruszało. Wszystko polowało.
+    - Co to JEST?! krzyknął Kajo.
+    - To wielkie polowanie, powiedział Hugo. Kiedy ryb jest tak dużo, wszyscy przychodzą jeść. Foki. Ptaki. Czasem nawet wieloryby jak ja.
+    - Kajo patrzył na ryby. Na tysiące grubych, srebrnych, smakowitych ryb.
+    - I poczuł, jak burczy mu w brzuszku.
+    - A ciekawskie i głodne pingwinki zawsze robią dokładnie to samo.
+    - Skaczą do wody bez zastanowienia.
+    - PLUSK!
+    - Kajo wpadł do lodowatego morza. Woda była tak zimna, że aż gorąca. Ale wokół były ryby! Wszędzie ryby! Kajo nie musiał nawet ich szukać. Wystarczyło otworzyć dziób!
+    - Albo tak mu się wydawało.
+    - Kajo rzucił się na pierwszą rybę. Ale rybę sprzed nosa porwała foka.
+    - ŚWIST! Foka była szybsza.
+    - Kajo rzucił się na drugą rybę. Ale z góry spadł ptak
+    - PLASK!
+    - i porwał ją Kajowi sprzed dzioba.
+    - Kajo rzucił się na trzecią rybę. Tym razem na pewno ją złapie! Wyciągnął skrzydełka, otworzył dziób...
+    - '...i zderzył się z foką, która łowiła tę samą rybę.'
+    - Foka popatrzyła na Kaja. Kajo popatrzył na fokę. Ryba odpłynęła. Oboje zostali z niczym.
+    - Przepraszam, powiedział Kajo.
+    - Ale foka już śmigała za następną rybą.
+    - Kajo próbował dalej. Rzucał się w lewo, ryby uciekały w prawo. Nurkował w dół, foki były szybsze. Wynurzał się, ptaki zabierały wszystko z góry. Każda ryba, którą Kajo namierzył, znikała sprzed nosa. Raz porwała ją foka. Raz ptak. Raz druga foka. A raz Kajo rzucił się na coś białego, co mignęło w wodzie, i myślał przez chwilę, że złapał rybę. To nie była ryba. To był kawałek lodu.
+    - Po pięciu minutach Kajo był wyczerpany. Mokry. Zmrożony. I głodny jak nigdy.
+    - Wygramolił się na lód. Usiadł. I mógł tylko patrzeć.
+    - Patrzeć, jak dookoła foki pałaszują smakowite ryby. Jak ptaki łapią je w locie. Jak wszyscy jedzą, wszyscy oprócz jednego małego, mokrego pingwinka.
+    - To było bardzo smutne. I trwało dokładnie do momentu, aż stało się coś dziwnego.
+    - Nagle wszyscy zaczęli uciekać!
+    - Foki przestały jeść ryby. Wślizgnęły się do dziur w lodzie
+    - FRRR! FRRR! FRRR!
+    - i zniknęły pod wodą. Ptaki poderwały się z krzykiem i odleciały. W jednej chwili całe wielkie polowanie po prostu... się skończyło.
+    - Zostały tylko resztki. I jeden mokry pingwinek.
+    - Kajo nie wiedział, co się stało. Rozejrzał się. Lód był pusty. Cichy.
+    - No... prawie pusty.
+    - Bo tuż obok Kaja stało coś wielkiego. Coś białego. Tak białego, że Kajo prawie tego nie zauważył, bo było białe jak śnieg, na którym stało.
+    - Kajo powoli podniósł głowę.
+    - W górę. W górę. I jeszcze wyżej.
+    - Nad nim stał niedźwiedź. OGROMNY biały niedźwiedź. Tak wielki, że Kajo zmieściłby się w jednej jego łapie. Miał futro białe jak śnieg, czarny nos jak guzik i oczy, ciemne, mądre i bardzo, bardzo zdziwione.
+    - Bo niedźwiedź patrzył na Kaja tak, jakby zobaczył coś zupełnie niemożliwego.
+    - Przez chwilę żaden z nich się nie ruszał.
+    - Ty... powiedział wreszcie niedźwiedź. Ty nie uciekasz?
+    - A powinienem? zapytał Kajo.
+    - Niedźwiedź nie odpowiedział od razu. Bo wszyscy zawsze uciekali. Foki znikały pod lodem. Ptaki odlatywały. Nawet ryby się chowały. A ten mały, czarno-biały ktoś po prostu siedział i patrzył na niego.
+    - Jestem za bardzo zmęczony, żeby uciekać, przyznał Kajo. I za bardzo głodny.
+    - Niedźwiedź wstał. Aż lód jęknął pod jego ciężarem. Obszedł Kaja dookoła. Powąchał go. Przyjrzał mu się z bardzo bliska. Kajo nie był foką, foki są grube. Nie był ptakiem, choć miał dziób. Nie przypominał niczego, co niedźwiedź kiedykolwiek widział.
+    - Kim ty właściwie jesteś? zapytał wreszcie.
+    - Jestem pingwinkiem, powiedział Kajo. Jestem Kajo.
+    - Pin-gwi-nek, powtórzył niedźwiedź powoli, jakby smakował to słowo. A ja jestem Borys. Opowiedz mi proszę coś o sobie, Kajo!
+    - 'I tak Kajo opowiedział. O lodowej wyspie na drugim końcu świata. O Hugu. O wszystkich przyjaciołach. A Borys słuchał z otwartym pyskiem i co chwilę przerywał: "Naprawdę?" i "Niemożliwe!" i "Żyrafa? Co to jest żyrafa?"'
+    - Bo Borys był najbardziej ciekawskim niedźwiedziem na całym biegunie północnym!
+    - I nagle, w samym środku opowieści, brzuszek Kaja zaburczał. Głośno. Bardzo głośno.
+    - Kajo przestał mówić.
+    - Jesteś głodny, stwierdził Borys.
+    - Kajo skinął głową. Próbował łapać ryby, ale wszystko mu uciekało. Foki były szybsze. Ptaki były szybsze. Nawet kawałek lodu go oszukał.
+    - Bo gonisz ryby, powiedział Borys. A ryby zawsze są szybsze, kiedy je gonisz. Chodź.
+    - Borys podszedł do małej dziury w lodzie. Gładkiej. Okrągłej. I usiadł przy niej.
+    - Po prostu usiadł.
+    - Teraz czekamy, powiedział cicho.
+    - Czekali. Minutę. Dwie. Kajo wiercił się. Borys był nieruchomy jak biała góra. Mówił mało, ale pokazywał dużo, trochę jak Miko.
+    - I wtedy, błysk pod lodem. Ryba. Gruba. Srebrna.
+    - Borys czekał. Jeszcze sekundę. I jeszcze jedną.
+    - Nagle, szybko, jednym ruchem łapy, wyciągnął rybę z wody. Całą.
+    - Kajo otworzył dziób ze zdumienia.
+    - A potem Borys zrobił coś, czego Kajo zupełnie się nie spodziewał.
+    - Przełamał rybę na pół. I podał połowę Kajowi.
+    - Dla mnie? zapytał Kajo. Naprawdę?
+    - Mam jeden pysk, powiedział Borys. I potrzebuję tylko jednej ryby.
+    - Kajo wziął rybę. Była najlepszą rybą, jaką kiedykolwiek jadł. A może po prostu był bardzo głodny. Ale w sumie, to było to samo.
+    - Potem Borys nauczył Kaja czekać przy dziurze. Cicho. Cierpliwie. I po wielu próbach, Kajo złapał swoją pierwszą rybę. Sam.
+    - A potem przełamał ją na pół. I podał połowę Borysowi.
+    - Borys popatrzył na połowę ryby. Potem na Kaja. I uśmiechnął się, a kiedy niedźwiedź polarny się uśmiecha, jego uśmiech wygląda jak wielki, biały półksiężyc.
+    - Widzę, że szybko się uczysz, powiedział.
+    - Wieczorem Borys zabrał Kaja na lodową górę. Siedzieli obok siebie, malutki czarny pingwinek i ogromny biały niedźwiedź. Wyglądali jak guzik obok poduszki.
+    - Niebo było ciemne. Ale nie zwyczajnie ciemne. Ciemne inaczej. Ciemne, jakby na coś czekało.
+    - I wtedy niebo się zmieniło.
+    - To nie był zachód słońca. To nie było pomarańczowe ani złote.
+    - To było zielone.
+    - Niebo rozświetliło się zielenią.
+    - Zielone światło tańczyło jak wstążka na wietrze. Wiło się, falowało, znikało i pojawiało się znowu. A potem przyszedł fiolet. I złoto. I błękit. Kolory mieszały się ze sobą jak farby w wodzie.
+    - Zorza polarna.
+    - Kajo otworzył dziób. I nie zamknął go przez bardzo długi czas.
+    - I przypomniał sobie. Świecące rybki w morzu, kiedy był z Hugiem. Świetliki w dżungli, kiedy był z Edem. Gwiazdy nad sawanną, kiedy jechał na głowie Zuzy. Świecące drzewa w Australii, kiedy siedział z Kiki. Lampiony w Japonii, kiedy był z Miko. Świecąca rzeka w Amazonii, kiedy siedział z Pepe.
+    - I teraz, zorza polarna. Światło, które tańczyło na niebie jak żywe stworzenie.
+    - Wszystko świeci, pomyślał Kajo. Pod wodą, w dżungli, na niebie, w lesie, na ścieżkach, w rzece i na lodzie.
+    - Borys, powiedział Kajo, na całym świecie coś świeci. Wszędzie inaczej. Ale wszędzie.
+    - Borys pokiwał łbem. A potem podniósł łapę i wskazał na gwiazdy nad nimi. Siedem jasnych gwiazd, ułożonych jak wielka łyżka.
+    - Widzisz te siedem gwiazd? To Wielki Wóz, powiedział Borys. A Wielki Wóz to część wielkiego niedźwiedzia na niebie. Wielkiej Niedźwiedzicy.
+    - Niedźwiedzia? szepnął Kajo. Takiego jak ty?
+    - Takiego jak ja, powiedział Borys. I ten niedźwiedź zna pewien sekret. Popatrz na dwie gwiazdy na końcu łyżki. One pokazują jeszcze jedną gwiazdę, tam, wysoko. To Gwiazda Polarna. Ona nigdy się nie rusza. Zawsze stoi nad północą. Zawsze wskazuje drogę do domu.
+    - Kajo patrzył na zielone niebo i na gwiezdnego niedźwiedzia. I pomyślał, że to dobrze, mieć niedźwiedzia, który wskazuje drogę do domu. Na niebie. I na lodzie.
+    - I siedzieli. Razem. Nie musieli mówić. Bo niektóre rzeczy są za piękne na słowa.
+    - Rano Hugo czekał w ciemnej wodzie. Cierpliwy jak zawsze.
+    - Kajo stanął na brzegu lodu.
+    - Do widzenia, Borysie, powiedział. Dziękuję. Za rybę. I za wszystko.
+    - Wróć kiedyś, powiedział Borys. Tu rzadko ktoś nie ucieka ode mnie. Miło mieć towarzysza.
+    - Kajo wskoczył do morza i popłynął do Huga.
+    - Hugo! zawołał. Wpłynęliśmy w wielkie polowanie! I wszystkie ryby mi uciekały! Foki je brały! I ptaki! A potem przyszedł niedźwiedź i wszyscy uciekli, tylko nie ja, bo byłem za bardzo zmęczony! I niedźwiedź się zdziwił! I nauczył mnie łapać ryby! I dał mi połowę! I pokazał mi niedźwiedzia na niebie!
+    - Hugo poczekał, aż Kajo nabierze oddechu.
+    - A co cię najbardziej zaskoczyło?
+    - Kajo pomyślał.
+    - Że wszyscy uciekali przed Borysem, powiedział. A on wcale nie chciał być straszny. On chciał mieć przyjaciela. Tylko nikt nie został wystarczająco długo, żeby to zobaczyć.
+    - Hugo uśmiechnął się.
+    - Mądrzejszy wracasz, powiedział.
+    - Niż wyjechałem, dokończył Kajo. I mniej głodny. Bo niedźwiedzie polarne dzielą się rybami. A czasem nawet najwięksi potrzebują kogoś, kto nie ucieknie.
+    - I popłynęli w noc. Za nimi, na górze lodowej, wielka biała sylwetka Borysa stała nieruchomo na tle zielonego nieba. A nad nim świecił Wielki Wóz, siedem gwiazd, które pokazują Gwiazdę Polarną. Tę, która zawsze wskazuje drogę do domu.
+    - A teraz, na koniec przygody, Kajo chciałby ci opowiedzieć kilka ciekawostek o Arktyce i o swoim nowym przyjacielu Borysie.
+    - Czy wiesz, że futro niedźwiedzia polarnego naprawdę nie jest białe? Długie włosy w jego futrze są przezroczyste i puste w środku! Odbijają światło i dlatego futro wygląda biało. Dlatego Kajo prawie nie zauważył Borysa na śniegu.
+    - A teraz najdziwniejsze. Czy wiesz, jaką skórę ma niedźwiedź polarny pod tym białym futrem? CZARNĄ! Czarną jak noc. Gdyby Borys się ogolił, byłby cały czarny, jak pingwinek! Czarna skóra pomaga mu łapać ciepło słońca i nie marznąć. Więc Borys jest biały na wierzchu i czarny pod spodem. A Kajo jest czarny na wierzchu i biały pod spodem. Pasują do siebie jak dwa kawałki jednej układanki.
+    - Czy wiesz, że niedźwiedzie polarne potrafią wyczuć fokę z odległości jednego kilometra? Mają jedne z najlepszych nosów wśród zwierząt lądowych. Borys pewnie wiedział, że Kajo nadchodzi, zanim Kajo go zobaczył.
+    - Czy wiesz, że w Arktyce żyje narwal, wieloryb z długim, prostym kłem, który wygląda jak róg? Zupełnie jak morski jednorożec! Dawno temu ludzie myśleli, że to prawdziwy róg jednorożca.
+    - Czy wiesz, że jest tam też lis polarny, który zmienia kolor? Latem jest brązowy, a zimą robi się śnieżnobiały, żeby schować się w śniegu. To jakby miał dwa różne płaszcze na dwie różne pory roku.
+    - 'I jeszcze jedno, najlepsze na koniec. Czy wiesz, skąd wzięła się nazwa "Arktyka"? Od greckiego słowa związanego z niedźwiedziem! Arktyka dostała nazwę od niedźwiedzia z gwiazd, Wielkiej Niedźwiedzicy. A dziś kojarzy się też z niedźwiedziem polarnym na lodzie. Więc kiedy mówisz "Arktyka", możesz pomyśleć: "kraina niedźwiedzia". Kraina Borysa.'
+    - To był siódmy odcinek przygód Pingwinka Kaja. Kajo spotkał niedźwiedzia Borysa i nauczył się, że dzielenie się nie wymaga słów. I że ktoś, przed kim wszyscy uciekają, może po prostu szukać przyjaciela.
+    - 'W następnym odcinku Kajo trafi do ciepłego miejsca, które pachnie pomidorami i bazylią. Spotka tam kogoś małego, rudego i bardzo wybrednego. Kogoś, kto ma oczy jak księżyc. I mówi: "Miau."'
+    - Ale o tym następnym razem.
+    - Do następnej przygody, mały odkrywco!
+    8:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, przygoda w krainie, gdzie wszystko pachnie obiadem.
+    - Kajo i kot Cosimo.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma już siedmiu przyjaciół. Huga, wieloryba, który mieszka wszędzie. Eda, słonia z dżungli, który nigdy nie zapomina. Zuzę, żyrafę z sawanny, która widzi dalej niż ktokolwiek. Kiki, koalę z Australii, od której nauczył się, że warto poczekać. Miko, małpkę z Japonii, od której nauczył się, że warto być grzecznym. Pepe, papugę z Amazonii, od której nauczył się, że warto słuchać. I Borysa, niedźwiedzia z Arktyki, z którym łowił ryby na lodzie.
+    - A dzisiaj Hugo płynął przez ciepłe, błękitne morze.
+    - Płyniemy do Włoch, powiedział Hugo. To kraj, gdzie ludzie kochają dwie rzeczy. Piękno i jedzenie.
+    - Jedzenie? zapytał Kajo. Brzuszek od razu mu się obudził.
+    - 'Ale pamiętaj, powiedział Hugo. We Włoszech jedzenie to nie tylko jedzenie. To sposób, żeby powiedzieć: lubię cię. Usiądź ze mną. Jesteś u siebie.'
+    - Kajo nie bardzo zrozumiał. Jak jedzenie może coś mówić?
+    - Kajo poczuł Włochy, zanim je zobaczył.
+    - Najpierw, zapach. Ciepły, maślany, ziołowy zapach, który płynął po wodzie jak niewidzialna chmura. Pachniało czosnkiem. Czymś słodkim. Czymś, co sprawiło, że brzuszek Kaja zaczął burczeć jak mały silnik.
+    - Potem, kolory. Na brzegu stały domki. Żółte, różowe, pomarańczowe, jak pudełka z kredkami postawione jedno na drugim. Na dachach rosły kwiaty. Między domkami biegły wąskie uliczki. A nad wszystkim wisiało niebo tak niebieskie, że wyglądało jak namalowane.
+    - Kajo zeskoczył na kamienisty brzeg. Kamienie były ciepłe od słońca. Powietrze było ciepłe. Nawet cienie były ciepłe.
+    - Kajo ruszył w wąską uliczkę między domkami. Szedł za nosem. A nos prowadził go prosto do czegoś niesamowitego.
+    - Z jednego domku wychodził zapach tak pyszny, że Kajo zatrzymał się jak wryty. Na małym stoliku przed drzwiami stał talerz. Na talerzu leżały żółte, długie, cienkie nitki w czerwonym sosie. Z zielonymi listkami na wierzchu.
+    - Kajo był ciekawy. A ciekawskie pingwinki zawsze próbują rzeczy, których potem żałują.
+    - Kajo podszedł do talerza. Nitki wyglądały jak robaki. Ale pachniały jak raj. Kajo wyciągnął skrzydełko i chwycił jedną nitkę.
+    - Nitka była śliska. Bardzo śliska. Jak mokry lód na zjeżdżalni.
+    - Wyślizgnęła się ze skrzydełka. Poleciała w górę. I wylądowała Kajowi na głowie. Razem z czerwonym sosem.
+    - PLASK!
+    - Kajo wyglądał jak pingwinek w czerwonym berecie.
+    - Nie szkodzi, pomyślał Kajo. Trzeba inaczej.
+    - To był nowy pomysł. I jak większość nowych pomysłów Kaja, był gorszy od poprzedniego.
+    - Kajo widział, jak ludzie wciągają nitki do ust. To wyglądało łatwo. Kajo pochylił się nad talerzem, złapał dziobem końcówkę jednej nitki i wciągnął.
+    - SSSLUUURP!
+    - Nitka wjechała do dzioba. Ale nie sama. Za nią leciała druga. I trzecia. Cały kłąb nitek wskoczył Kajowi do dzioba naraz. Sos kapał na brzuszek. Nitki zwisały mu z głowy.
+    - I właśnie wtedy Kajo zrobił rzecz, którą robią tylko bardzo głodne pingwinki.
+    - Wsadził całą głowę w talerz.
+    - A potem szarpnął.
+    - I talerz zjechał ze stolika.
+    - ŁUPS!
+    - Talerz nie spadł na ziemię. Talerz poleciał. Prosto na środek wąskiej uliczki. I wylądował na bruku, dokładnie tam, gdzie spotykały się dwie drogi.
+    - W tej samej chwili Kajo usłyszał warkot.
+    - Z jednej strony uliczki nadjeżdżał czerwony skuter. Z drugiej strony, drugi czerwony skuter. Oba szybko. Oba głośno. Oba prosto na talerz ze spaghetti.
+    - Uwaga! pisnął Kajo. Ale było za późno.
+    - WRRRUM! WRRRUM!
+    - Skutery wpadły w wąską uliczkę z dwóch stron. Mijały się o włos. Jeden zahaczył kołem o talerz, i cały makaron wystrzelił w powietrze.
+    - PLAŚĆ!
+    - Spaghetti wylądowało na głowie jednego z kierowców. Czerwony sos spłynął mu po twarzy. Z kasku zwisała żółta nitka. Na nosie usiadł listek bazylii.
+    - Oba skutery zatrzymały się z piskiem.
+    - I wtedy zaczęło się prawdziwe przedstawienie.
+    - Kierowca ze spaghetti na głowie zeskoczył ze skutera. Wyrzucił ręce w górę. Potem złapał się za głowę. Potem pokazał na drugiego kierowcę. Potem na niebo. Potem znowu na głowę.
+    - Drugi kierowca też zeskoczył. I też wyrzucił ręce w górę. Potem rozłożył je szeroko, jakby pytał, gdzie się podziało pół świata. Potem przyłożył palce do ust, jakby całował powietrze. Potem machał obiema rękami tak szybko, że wyglądał jak wiatrak.
+    - Krzyczeli. Obaj naraz. Bardzo głośno. Ale dziwna rzecz, w tym krzyku było więcej rąk niż słów. Ręce latały w górę, w dół, w bok. Palce się składały, prostowały, wskazywały.
+    - Kajo stał z boku. Z makaronem na głowie. I kompletnie nic nie rozumiał.
+    - Czy oni się kłócą? Czy zaraz się pobiją? Czy to przez niego?
+    - Kajo zrobił się malutki.
+    - Aż tu nagle, jakby znikąd, obok Kaja usiadł kot.
+    - Rudy kot. Rudy jak zachód słońca. Z białymi łapkami i zielonymi oczami. Usiadł spokojnie. Owinął ogon wokół łapek. I patrzył na kierowców tak, jakby oglądał coś, co widział już tysiąc razy.
+    - Cosimo, powiedział kot, nie odwracając wzroku.
+    - Kajo nie wiedział, czy to imię, czy powitanie. Ale kot mówił dalej. Spokojnie. Cicho. Jakby tłumaczył pogodę.
+    - Ten z makaronem mówi, że tamten jechał za szybko, powiedział Cosimo. A tamten mówi, że to nie jego wina, tylko talerza. A teraz pierwszy mówi, że taki makaron robiła jego mama. A drugi pyta, czy mama miała przepis.
+    - Kajo popatrzył na kierowców. Rzeczywiście, krzyk robił się jakby cieplejszy.
+    - A teraz? zapytał Kajo.
+    - A teraz pierwszy mówi, że jego mama gotowała najlepszy makaron na całym wybrzeżu, powiedział Cosimo. A drugi mówi, że jego babcia też. I że powinni kiedyś zjeść razem.
+    - Naraz stało się coś dziwnego.
+    - Dwaj kierowcy przestali krzyczeć. Popatrzyli na siebie. I się objęli. Mocno. Poklepali się po plecach, raz, drugi, trzeci. Jeden otarł sos z twarzy i się roześmiał. Drugi podał mu chusteczkę.
+    - Potem każdy wsiadł na swój skuter. Pomachali sobie. I odjechali w swoje strony, jakby przed chwilą wcale się nie kłócili.
+    - Kajo patrzył z otwartym dziobem.
+    - Oni się... lubią? zapytał.
+    - Teraz tak, powiedział Cosimo. Tu kłótnia o makaron zawsze kończy się zaproszeniem na makaron. Chodź. Pokażę ci coś.
+    - I ruszył uliczką. Z wysoko postawionym ogonem.
+    - Kajo otrzepał nitkę z głowy. I poszedł za nim.
+    - Cosimo prowadził Kaja przez wąskie uliczki. Szedł powoli. Jakby cała ulica należała do niego. Prawdę mówiąc, pewnie należała.
+    - Witał się z każdym. Ale nie słowami. Ogonem. Mruknięciem. Otarciem się o nogę. Piekarz na rogu dał mu kawałek skórki. Stary pan na ławce podrapał go za uchem. Cosimo o nic nie prosił. A dostawał wszystko. Bo dawał coś w zamian, siebie. Przyszedł, usiadł, pomruczał, i świat był odrobinę lepszy.
+    - Doszli do domku z niebieskimi okiennicami. Na progu siedziała starsza pani. Miała siwe włosy, fartuch w kwiaty i ręce białe od mąki.
+    - Cosimo otarł się o jej nogę i zamruczał.
+    - 'Starsza pani popatrzyła na Kaja. Na sos na jego piórach. Na nitkę za jego uchem. I roześmiała się, głośno, ciepło, tak jak śmieją się babcie, które widziały już wszystko. Bo wszyscy w miasteczku mówili na nią właśnie tak: babcia.'
+    - Zniknęła w domku. Wróciła z talerzem.
+    - Ale na talerzu nie było spaghetti. Był chleb. Ciepły, chrupiący chleb. Oliwa w miseczce. Małe pomidorki, czerwone jak guziki.
+    - Kajo zobaczył jedzenie. I zrobił to, co zawsze. Wyciągnął skrzydełko, żeby chwycić.
+    - Ale babcia delikatnie odsunęła jego skrzydełko. Uśmiechnęła się. Odłamała kawałek chleba. Zanurzyła go w oliwie. I sama podała Kajowi prosto do dzioba.
+    - Mangia, powiedziała cicho. Jedz.
+    - I to było inne.
+    - Kajo nie chwycił. Nie wciągnął. Nie nurkował. Po prostu zjadł kawałek, który ktoś dla niego przygotował i podał.
+    - I zamknął oczy.
+    - Bo to był najlepszy kęs, jaki Kajo jadł w całej podróży. Nie dlatego, że chleb był lepszy od spaghetti. Ale dlatego, że ktoś mu go podał.
+    - Babcia pogłaskała Kaja po głowie. Delikatnie. Jak mama na lodowej wyspie. Potem odłamała kawałek chleba dla Cosimo. I kawałek dla siebie. I usiedli we trójkę na progu, kot, pingwinek i babcia, i jedli razem, w ciepłym słońcu.
+    - Nikt się nie spieszył. Nikt nie chwytał. Po prostu byli razem. I dzielili się chlebem.
+    - 'Kajo pomyślał, że teraz rozumie, co miał na myśli Hugo. Jedzenie to nie tylko jedzenie. To sposób, żeby powiedzieć: lubię cię. Usiądź ze mną. Jesteś u siebie.'
+    - Pod wieczór Cosimo zaprowadził Kaja na dach.
+    - Wskoczyli po schodach, Cosimo jednym susem, Kajo sześcioma krokami i jednym potknięciem. Na dachu było ciepło. Gliniane dachówki pachniały słońcem. W doniczkach rosły kwiaty, czerwone, białe, fioletowe.
+    - I widać było wszystko.
+    - Morze. Kolorowe domki spadające kaskadą do wody. Łódki w małym porcie. I słońce, wielkie, złote, siadające powoli na morzu jak żółta piłka.
+    - Cosimo wskoczył na barierkę i owinął ogon wokół łap. Kajo usiadł obok.
+    - Słońce zachodziło. Niebo robiło się pomarańczowe. Potem różowe. Potem fioletowe.
+    - I wtedy, jedno po drugim, w oknach domków zaczęły się zapalać światła.
+    - Małe, ciepłe, żółte światła. W piekarni. W domu starego pana. W domku babci. Na łódkach w porcie.
+    - Całe miasteczko rozświetliło się. Jak niebo pełne gwiazd, ale na ziemi.
+    - Świecące rybki w morzu. Świetliki w dżungli. Gwiazdy nad sawanną. Drzewa w Australii. Lampiony w Japonii. Rzeka w Amazonii. Zorza polarna. I teraz, światła w oknach.
+    - Kajo patrzył na świecące miasteczko. I zrozumiał coś jeszcze.
+    - W każdym oknie ktoś przygotowywał kolację. Ktoś nakrywał do stołu. Ktoś czekał, aż rodzina wróci do domu. Ktoś gotował dla kogoś, kogo kochał.
+    - Bo to było to samo, co chleb babci. Tylko sto razy. W całym miasteczku.
+    - 'Babcia zapaliła lampę w swoim oknie. Cosimo podniósł głowę. Zeskoczył z dachu. I poszedł do niej. Bo lampa w oknie znaczyła: jest kolacja. Jest dom. Ktoś czeka, żeby zjeść razem.'
+    - Kajo schodził do brzegu. Cosimo szedł obok, cicho, z wysoko postawionym ogonem.
+    - Na kamienistej plaży czekał Hugo. Wielki i spokojny na tle fioletowego nieba.
+    - 'Cosimo usiadł. Oblizał łapkę. Popatrzył na Kaja. I zamruczał, głośno, ciepło. Jakby mówił: wracaj kiedyś.'
+    - Kajo dotknął skrzydełkiem rudego futerka. Było miękkie. I ciepłe. Jak chleb babci.
+    - I wskoczył do morza.
+    - Hugo! zawołał. Najpierw zrobiłem bałagan ze spaghetti! I talerz spadł na ulicę! I nadjechały dwa skutery! I makaron wylądował na głowie kierowcy! I oni krzyczeli rękami! A Cosimo mi wszystko tłumaczył! A potem się objęli! I babcia dała mi chleb prosto do dzioba!
+    - Hugo poczekał, aż Kajo nabierze oddechu.
+    - A co cię najbardziej zaskoczyło?
+    - Kajo pomyślał.
+    - Że tu jedzenie nie jest po to, żeby je złapać, powiedział. Tu jedzenie jest po to, żeby je dzielić. Kierowcy się pogodzili przez makaron. Babcia nakarmiła mnie chlebem. Całe miasteczko gotowało dla siebie nawzajem. Jedzenie ich łączyło.
+    - Hugo uśmiechnął się.
+    - Mądrzejszy wracasz, powiedział.
+    - Niż wyjechałem, dokończył Kajo. I najedzony. Bo wiesz co, Hugo? Najlepszy kęs to nie ten, który złapiesz. To ten, który ktoś ci poda.
+    - I popłynęli w noc. A za nimi, na dachu włoskiego domku, rudy kot siedział w świetle latarni. I mruczał. Do gwiazd. Do morza. Do ciepłego powietrza, które pachniało bazylią.
+    - A teraz, na koniec przygody, Kajo chciałby ci opowiedzieć kilka ciekawostek o swoim nowym przyjacielu Cosimo.
+    - Czy wiesz, że koty mruczą nie tylko wtedy, kiedy są szczęśliwe? Czasem mruczą też, kiedy się boją, coś je boli albo chcą się uspokoić, trochę jak przy ulubionej piosence. Cosimo mruczy prawie cały czas. Może jest zadowolony. A może po prostu lubi sobie pomruczeć!
+    - Czy wiesz, że koty śpią nawet szesnaście godzin dziennie? To prawie tyle co koala! Cosimo i Kiki mieliby o czym rozmawiać, gdyby się obudzili w tym samym czasie. Koty śpią tak długo, bo oszczędzają siły na skakanie, bieganie i polowanie, nawet jeśli polują tylko na zabawkową myszkę.
+    - Czy wiesz, że koty mają wąsy, które działają jak czułki? Wąsy wyczuwają delikatne ruchy powietrza. Dzięki nim kot lepiej omija przeszkody, nawet po ciemku. Cosimo na pewno używa wąsów, kiedy wraca do babci wieczorem.
+    - I jeszcze jedno. Czy wiesz, że we Włoszech koty są chronione? W Rzymie koty, które mieszkają na ulicy, mają prawo zostać tam, gdzie żyją. Nie wolno ich tak po prostu przeganiać. Dlatego Cosimo chodzi po uliczkach jak u siebie. Bo to naprawdę jest jego dom.
+    - To był ósmy odcinek przygód Pingwinka Kaja. Kajo spotkał kota Cosimo i odkrył, że jedzenie smakuje najlepiej, kiedy ktoś ci je daje, i kiedy dzielisz się nim z innymi.
+    - W następnym odcinku Kajo trafi do kraju zielonych pól i szerokich łąk. Spotka tam kogoś wysokiego, na czerwonych nogach, kto co roku leci bardzo, bardzo daleko. I kto zawsze wraca. Zawsze.
+    - Ale o tym następnym razem.
+    - Do następnej przygody, mały odkrywco!
+    9:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, przygoda w kraju, gdzie bociany wracają do domu.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma już ośmiu przyjaciół. Hugo, wieloryba, który mieszka wszędzie. Eda, słonia z dżungli, który nigdy nie zapomina. Zuzę, żyrafę z sawanny, która widzi dalej niż ktokolwiek. Kiki, koalę z Australii, od której nauczył się, że warto poczekać. Miko, małpkę z Japonii, od której nauczył się, że warto być grzecznym. Pepe, papugę z Amazonii, od której nauczył się, że warto słuchać. Borysa, niedźwiedzia z Arktyki, z którym łowił ryby na lodzie. I Cosimo, kota z Włoch, od którego nauczył się, że jedzenie to miłość.
+    - A dzisiaj Hugo płynął na północ. Bardzo daleko na północ.
+    - Hugo powiedział, że płyną do Polski. Że to taki kraj, gdzie bociany wracają co roku do domu. Wracają, zawsze w to samo miejsce. Na to samo gniazdo. W to samo miejsce na świecie. Kajo nie rozumiał, dlaczego coś by wracało. Dlaczego nie płynęło dalej? Była przecież cała planeta do zwiedzenia.
+    - Morze było coraz chłodniejsze. A niebo, coraz wyraźniejsze. Żadnych mgieł. Żadnych mgławic. Wszystko było ostre, jak narysowane ołówkiem.
+    - I wtedy Kajo zobaczył ląd.
+    - Brzeg był zupełnie inny niż wszystkie, które Kajo znał. Nie było piasku. Nie było plaż. Były pola. Ogromne, zielone pola, które falowały jak morze, ale nie miały wody. Między polami, białe lipy i brzozy, cienkie jak nogi bocianów. Pachniało sosnami i kwiatami łąkowymi, słodko i ostro naraz.
+    - Daleko na polu Kajo zobaczył coś. Czerwone. Wysokie. Na szczycie gospodarstwa, na dachu, coś białego z czerwonymi nogami.
+    - Hugo powiedział, że to bocian. Że bocian buduje gniazdo, a gniazdo buduje dom, a dom buduje powód, by zawsze wrócić.
+    - Kajo nadal nie rozumiał.
+    - Kajo wkroczył na polskie pola. Trawa była miękka pod nogami. Wysoka. Sięgała mu do piersi.
+    - I wtedy zobaczył bociana z bliska.
+    - Bocian siedział na dachu, nieruchomo, na jednej nodze. Druga noga, wysunięta do tyłu, ukryta w piórach. Stał tak, jakby zastygł w tej pozie. Albo zasnął. Albo właśnie obmyślał coś bardzo ważnego.
+    - Kajo był ciekawy. A ciekawskie pingwinki zawsze muszą wiedzieć więcej.
+    - Bocian miał długie, czerwone nogi. Długi, czerwony dziób. I białe pióra tak czyste, że wyglądały jak papier do rysowania.
+    - Bocian, to musiało być imię Bartek, otworzył jedno oko. Przyjrzał się Kajowi. Zamknął oko.
+    - I wciąż stał na jednej nodze.
+    - 'Kajo pomyślał: jeśli bocian może stać na jednej nóżce, to może i pingwinek.'
+    - Kajo stanął na jednej nóżce.
+    - To był plan. I jak większość planów Kaja, trwał bardzo krótko.
+    - Noga Kaja trzęsła się. Druga noga, wysunięta do tyłu, traciła równowagę. Kajo machał skrzydełkami, wirując jak tancerka na lodzie.
+    - Jeszcze sekunda.
+    - Nie było jeszcze sekundy.
+    - Kajo przewrócił się na lewo, prosto w błoto.
+    - Bartek otworzył jedno oko. Powoli. Jak ktoś, kto wie, co będzie dalej.
+    - Kajo się podniósł. Błoto wszędzie. Na piórach, na brzuszku, w uszach. Pingwinek wyglądał jak mały, czarno-biały kopiec.
+    - Kajo spróbował jeszcze raz.
+    - Stanął na jednej nóżce. Bardzo zdecydowanie. Druga noga wysunięta. Skrzydełka rozprostowane do równowagi.
+    - Przytrzymał równowagę. Dwie sekundy. Trzy sekundy.
+    - Cztery sekundy, noga zaczęła drżeć jak gałąź na wietrze. Pięć sekund, Kajo zaczął się przechylać. Sześć sekund, opadł na drugi bok.
+    - Drewno rozsypało się wszędzie.
+    - Bartek patrzył. Wciąż na jednej nodze.
+    - Kajo się podniósł. Drewno w piórach. Błoto na grzbiecie. Wyglądał jak mały, czarno-biały stos śmieci.
+    - 'Trzecia próba. Kajo stanął na jednej nóżce. Skrzydełka rozłożone szeroko. Oczy wytężone. Całe ciało Kaja mówiło: tym razem się uda.'
+    - Utrzymywał równowagę. Jedna sekunda. Dwie sekundy. Trzy sekundy.
+    - I wtedy Kajo zobaczył trzecią rzecz, którą mógłby próbować.
+    - Klekot bociana.
+    - Długi, czerwony dziób Bartka wydawał dziwne dźwięki, kle-klo-kle-klo, jak drewienko o drewienko.
+    - 'Kajo pomyślał: mogę to zrobić.'
+    - I otworzył dziób.
+    - Spróbował.
+    - Z dzioba Kaja wyszedł dźwięk, który brzmiał jak skrzypce spadające ze schodów. Raczej kwik niż klekot.
+    - Równowaga przepadła. Noga osunęła się. Pingwinek przewrócił się do przodu, wprost w pole żyta, które sięgało mu powyżej głowy.
+    - Żyto rozstąpiło się jak wystraszone gęsi.
+    - Kajo wychylił się z żyta. W piórach żyto. Na czarnym fraczku biały pył. A co najgorsze, nie miał pojęcia, gdzie jest droga powrotna.
+    - Bartek otworzył oboje oczu. Po raz pierwszy. I wydał dźwięk.
+    - Taki dziwny, głęboki, zadowolony dźwięk. Może to był bociani śmiech.
+    - Bartek schował drugą nogę. I powoli, z godnością, zszedł z dachu.
+    - Wszystkie kroki były dokładne. Każdy ruch, zaplanowany. Długie, czerwone nogi poruszały się jak trybiki w zegarku. Raz-dwa. Raz-dwa.
+    - Przeszedł przez podwórze. Dotarł do żyta. I przechylił głowę.
+    - Bartek miał długi, czerwony dziób, który był jak strzała. A oczy, mądre, poważne oczy, które widziały dziesiątki jesieni i wiosen.
+    - 'Otworzył dziób i wydał jeden, dokładny dźwięk: kle-klo.'
+    - 'Kajo zrozumiał, że to oznacza: chodź.'
+    - Bartek zabrał Kaja na spacer.
+    - Nie szli w pola. Szli wzdłuż ścieżki polnej, gdzie rosły lipy, a wiatr robił szum. Bartek poruszał się powoli, pozwalając aby Kajo go dogonił.
+    - Pokazał mu gniazdo.
+    - Gniazdo było ogromne. Wielkie jak łóżko małego dziecka. Zbudowane z drewna, trawy, papierowych śmieci, wszystko, co bocian znalazł i przyniósł. Nierówne, koślawe, ale mocne.
+    - Bartek wydał dźwięk. Taki ciepły, zadowolony. To było jego gniazdo. To było jego miejsce, zawsze ma to samo miejsce na świecie.
+    - Pokazał Kajowi pole, na którym łowił ryby. Mały staw tuż za wsią. Gdzie ryby błyskały w słońcu.
+    - Pokazał mu brzozę, na której spał poprzedniej nocy. I drugą brzozę, gdzie spał rok wcześniej. I trzecią brzozę, gdzie spał dziesięć lat wcześniej.
+    - Zawsze te same brzozy. Zawsze to samo pole. Zawsze ten sam dom.
+    - Kajo słuchał kroku Bartka. Patrzył na to, co Bartek pokazywał. I zaczął rozumieć coś, co Hugo nie potrafił wyjaśnić.
+    - Słońce zachodziło nad polami. Niebo stawało się fioletowe. Potem, różowe. Potem, takie złote, że wyglądało, jakby ktoś wylał miód na cały horyzont.
+    - Kajo i Bartek siedzieli na łące. Wysoka trawa sięgała im powyżej głów. Wiatr szumiał między łodygami, taki spokojny, powtarzalny szum, jak oddech oceanu.
+    - I wtedy, na trawie, zaczęły się zapalać światełka.
+    - Małe, żółte światełka.
+    - Świętojańskie robaczki.
+    - Robaczki latały nisko nad łąką, jak unoszące się malutkie lampiony. Niewiele ich było. Może sto. Może pięćset. Ale wystarczało, by cała łąka wydawała się żyć.
+    - Kajo patrzył.
+    - Świecące rybki w morzu. Świetliki w dżungli. Gwiazdy nad sawanną. Świecące drzewa w Australii. Papierowe lampiony w Japonii. Świecąca rzeka w Amazonii. Zorza polarna na Arktyce. Światła w oknach domu Cosimo. I teraz, świętojańskie robaczki na polskiej łące.
+    - Wszędzie światło.
+    - Wszędzie dom dla światła.
+    - Kajo poczuł coś dziwnego w brzuszku. Ciepły sznurek. Sznurek, który ciągnął go, nie na północ, nie na zachód, nie na wschód, ale w dół. Do domu.
+    - To była tęsknota.
+    - To była tęsknota za lodową wyspą. Za babcią Różą. Za pingwinami, które skakały do wody. Za śniegiem, który był chłodny. Za morzem, które było jego domem.
+    - Ale to była też dziwna tęsknota. Bo tęsknota za domem oznaczała, że Kajo ma dom.
+    - Tęsknota za czymś oznaczała, że to coś było warte posiadania.
+    - Bartek siedział obok. Na jednej nodze, oczywiście. I patrzył na robaczki. Na wszystkie te małe, żółte światełka. Na wszystkie te powody, by wrócić na to pole. Na wszystkie te powody, by zawsze wracać.
+    - Kajo zrozumiał.
+    - Kajo szedł z powrotem do brzegu, przez pola, które teraz znał już trochę lepiej.
+    - Bartek leciał nad jego głową, wysoko i pewnie, z długimi, czerwonymi nogami wyciągniętymi za sobą.
+    - Na brzegu czekał Hugo. Wielki i spokojny na tle nocnego nieba.
+    - Kajo stanął na jednej nodze na czubku piaskowej wydmy.
+    - I natychmiast zapomniał, jak stać na obu nogach.
+    - Hugo zapytał, jak było.
+    - I Kajo opowiedział. O bocianach, które wracają co roku do tego samego miejsca. O długich, czerwonych nogach i białych piórach. O gnieździe z drewna i papieru. O klekotaniu, które brzmiało jak uderzające drewienka. O trzech próbach stanięcia na jednej nodze, z których każda była gorsza od poprzedniej. I o tym, jak Kajo próbował klekotać i wydał dźwięk, który brzmiał jak skrzypce spadające ze schodów.
+    - To był zabawny bocian, powiedział Kajo. Patrzył, jak się przewracam. I uśmiechał się. Jeśli bocian może się uśmiechać swoim dziobem
+    - Hugo uśmiechnął się.
+    - Mądrzejszy wracasz, powiedział.
+    - Niż wyjechałem, dokończył Kajo. Hugo? Chcę wrócić do domu.
+    - Hugo milczał przez chwilę.
+    - Wiem, powiedział cicho. Ale najpierw, mamy jeszcze jedną przygodę. I ta będzie najważniejsza.
+    - I popłynęli na południe. W stronę domu. A za nimi, nad polskimi polami, bocian stał na dachu na jednej nodze i klekotał. I robaczki świeciły na łące. I było ciepło. I było dobrze.
+    - A teraz, zanim pójdziesz spać, Kajo chciałby ci opowiedzieć kilka ciekawostek o swoim nowym przyjacielu Bartku.
+    - Czy wiesz, że bocian biały stuka dziobem, aby się pozdrawiać? Zwie się to klekotaniem. Bocian otwiera i zamyka dziób, kle-klo-kle-klo, bardzo szybko. To jest jego sposób na mówienie!
+    - Czy wiesz, że bocian wraca każdego roku do tego samego gniazda? Naprawdę! Bocian, który zbudował gniazdo, wraca co rok do tego samego miejsca, czasem przez pięćdziesiąt lat! Niektóre gniazda bocianów są tak duże i ciężkie, że ważą tyle, co małe dziecko.
+    - Czy wiesz, że bocian może latać bardzo wysoko? Bocian potrafi latać na wysokości dwóch kilometrów nad ziemią, tak wysoko, że z ziemi jest niewidoczny! Lecą do Afryki na zimę i wracają do Polski na wiosnę. To jest podróż przez pół świata!
+    - Czy wiesz, że w Polsce żyje więcej bocianów białych niż w jakimkolwiek innym kraju na świecie? Polska jest domem bocianów! Polska jest magicznym krajem, gdzie bocian to znak szczęścia.
+    - I jeszcze jedno. Czy wiesz, że bocian stoi na jednej nodze, ponieważ to oszczędza ciepło? Kiedy bocian schowa jedną nogę w piórach, jego ciało nie musi pracować tak ciężko, aby utrzymać ciepło. To jest bycie mądrym i leniwym naraz! Coś, czego Bartek chciałby nauczyć Kaja.
+    - To był dziewiąty odcinek przygód Pingwinka Kaja. Kajo spotkał bociana Bartka i nauczył się, że tęsknota za domem to piękne uczucie, bo to oznacza, że masz dom, do którego warto wrócić.
+    - Ale podróż trwa dalej. Jeszcze raz. Ostatni raz.
+    - W następnym odcinku Kajo wróci tam, skąd wszystko się zaczęło. Na lodową wyspę. Do mamy i taty. Do babci Róży i dziadka Stefana. Ale tym razem, nie wróci sam.
+    - Tym razem zabierze ze sobą coś, co jest ważniejsze niż wszystkie skarby świata.
+    - Ale o tym następnym razem.
+    - Do usłyszenia, mały odkrywco.
+    10:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, ostatnia przygoda.
+    - Droga do domu.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Kajo ma dziewięciu przyjaciół. Huga, wieloryba, który mieszka wszędzie. Eda, słonia z dżungli, który nigdy nie zapomina. Zuzę, żyrafę z sawanny, która widzi dalej niż ktokolwiek. Kiki, koalę z Australii, która nauczyła go cierpliwości. Miko, małpkę z Japonii; to on nauczył go uprzejmości. Pepe, papugę z Amazonii; to on uczył się słuchać. Borysa, niedźwiedzia z Arktyki, z którym dzielił się rybami. Cosimo, kota z Włoch, który pokazał mu, że jedzenie to miłość. I Bartka, bociana z Polski, który nauczył go, że tęsknota jest piękna.
+    - Dziewięciu przyjaciół. Na całym świecie. Od bieguna do bieguna.
+    - A dzisiaj Hugo płynął na południe.
+    - Dokąd płyniemy? zapytał Kajo.
+    - Do domu, powiedział Hugo.
+    - Kajo zamrugał.
+    - Do domu?
+    - Na twoją lodową wyspę, powiedział Hugo. Tam, gdzie mama, tata, babcia Róża i dziadek Stefan.
+    - Kajo poczuł coś dziwnego. Radość i smutek naraz. Radość, bo wracał do domu. Smutek, bo podróż się kończyła.
+    - Hugo, powiedział Kajo cicho, czy to koniec?
+    - Hugo uśmiechnął się swoim wielkim, powolnym uśmiechem.
+    - To nie jest koniec, powiedział. To jest początek. Ale po drodze czeka cię jeszcze jedna niespodzianka.
+    - Jaka? zapytał Kajo.
+    - Poczekaj, a zobaczysz, powiedział Hugo.
+    - I Kajo czekał. Bo Kiki nauczyła go, że cierpliwość to supermoc.
+    - Płynęli na południe. Morze zmieniało kolory. Z turkusowego na ciemnoniebieskie. Z ciemnoniebieskiego na granatowe. Słońce zaszło. Niebo zrobiło się czarne i pełne gwiazd.
+    - Kajo był zmęczony. Ułożył się na ciepłym grzbiecie Huga. I zasnął.
+    - W środku nocy Kajo się obudził.
+    - Coś było nie tak. Albo raczej, coś było cudownie tak.
+    - Bo morze świeciło.
+    - Kajo podniósł głowę. Przetarł oczy skrzydełkiem. Ale to nie był sen.
+    - Całe morze dookoła świeciło na niebiesko. Każda fala. Każda kropla. Woda mieniła się jak rozsypane gwiazdy. Tam, gdzie Hugo poruszał płetwą, morze rozbłyskiwało jasnym, błękitnym światłem. Jakby ktoś wlał gwiazdy prosto do oceanu.
+    - Hugo! szepnął Kajo. Hugo, obudź się! Morze się pali! Znaczy... świeci!
+    - Wiem, powiedział Hugo spokojnie. To maleńkie stworzonka w wodzie. Tak małe, że nie widać ich w dzień. Ale w nocy, kiedy woda się rusza, świecą.
+    - Kajo dotknął wody skrzydełkiem. I tam, gdzie dotknął, rozlał się krąg niebieskiego światła.
+    - Świecę! krzyknął Kajo. Hugo, dotykam i świecę!
+    - Kajo machał skrzydełkami po wodzie. I za każdym razem morze odpowiadało światłem. Niebieskim, jasnym, żywym.
+    - Nagle Kajo usłyszał plusk. Wielki plusk.
+    - A potem drugi. I trzeci.
+    - Z ciemności wynurzyły się wieloryby. Jeden. Drugi. Trzeci. Coraz więcej. Wielkie, spokojne wieloryby, przyjaciele Huga. A każdy z nich, płynąc, mieszał wodę. I morze świeciło coraz mocniej. Coraz jaśniej. Aż cały ocean stał się błękitnym światłem.
+    - A na grzbiecie każdego wieloryba ktoś siedział.
+    - Kajo wytężył wzrok. I w niebieskim blasku rozpoznał znajome sylwetki.
+    - Znajome sylwetki.
+    - Nie... szepnął Kajo. Niemożliwe.
+    - Pierwszy podpłynął wieloryb z wielkim, szarym pasażerem.
+    - Ed?! krzyknął Kajo.
+    - Pamiętałem drogę, powiedział Ed, machając trąbą. Słonie nigdy nie zapominają. Nawet drogi przez pół oceanu.
+    - Obok wynurzył się drugi wieloryb. A na nim, coś bardzo wysokiego. Coś z bardzo długą szyją, która chwiała się na boki.
+    - Zuza! zawołał Kajo. Jak ty się tam w ogóle utrzymujesz?!
+    - 'Z najwyższym trudem, powiedziała Zuza, kołysząc się. Powiem ci szczerze: utrzymać się na wielorybie to dla żyrafy nie lada wyzwanie. Ja jestem stworzona do patrzenia z góry. Nie do pływania z góry. Ale za nic w świecie tego nie przegapię.'
+    - Na trzecim wielorybie siedziała Kiki. Spokojnie. Z zamkniętymi oczami.
+    - Kiki, śpisz?! zapytał Kajo.
+    - Nie, powiedziała Kiki, nie otwierając oczu. Czekam. Tak jak cię nauczyłam. To samo, tylko mokrzej.
+    - Na czwartym wielorybie skakał Miko. Wieloryb co chwilę wypuszczał z głowy fontannę wody, a Miko wskakiwał do niej i wyskakiwał, piszcząc z radości.
+    - Miko! zaśmiał się Kajo.
+    - Miko tylko się ukłonił. Nisko. I prawie wpadł do wody. Ale złapał równowagę w ostatniej chwili.
+    - Na piątym wielorybie siedział Pepe. Kolorowy jak tęcza, choć w niebieskim świetle wyglądał trochę dziwnie.
+    - Pepe! zawołał Kajo. Powiesz coś?
+    - Pepe otworzył dziób. Zamknął. Otworzył znowu.
+    - 'Jedno zdanie, powiedział. Tylko jedno. Bo nauczyłeś mnie słuchać. Więc będę cicho. Powiem tylko: cześć, Kajo. I to wszystko. Koniec. Ani słowa więcej. Pepe wziął oddech. No dobra, może dwa zdania. Bo musisz wiedzieć, że leciałem nad tym wielorybem przez pół oceanu i widziałem latające ryby, i meduzę wielką jak parasol, i myślałem, że zwariuję z tęsknoty, ale się pilnowałem, naprawdę się pilnowałem, prawie wcale nie gadałem...'
+    - Pepe, powiedział Kajo łagodnie.
+    - '...już kończę! pisnął Pepe. Po prostu bardzo, bardzo się cieszę, że cię widzę.'
+    - I zamknął dziób. Na całe trzy sekundy. To był jego rekord.
+    - Na szóstym wielorybie leżał Cosimo. Wyciągnięty. Jakby leżał na własnej kanapie, a nie na grzbiecie wieloryba na środku oceanu.
+    - Cosimo! powiedział Kajo. Nie boisz się wody?
+    - Koty nie lubią wody, powiedział Cosimo, ziewając. Ale dla przyjaciela kot zrobi wyjątek. Raz. I już nigdy więcej.
+    - A z góry, z czarnego, gwiaździstego nieba, sfrunął Bartek. Wielki biały bocian z czerwonymi nogami. Wylądował na grzbiecie Huga obok Kaja.
+    - Ja nie potrzebowałem wieloryba, powiedział Bartek dumnie. Ja mam skrzydła. To było tylko trochę dalej niż do Afryki.
+    - A na ostatnim, największym wielorybie płynął Borys. Wielki, biały niedźwiedź. W niebieskim świetle wyglądał jak duch.
+    - Cześć, mały pingwinku, zagrzmiał Borys. Słyszałem, że płyniesz do domu. Na lód. Bardzo chciałem zobaczyć ten twój lód.
+    - Kajo stał na grzbiecie Huga. Otoczony świecącym morzem. Otoczony przyjaciółmi. Z całego świata. Na środku oceanu, w środku nocy.
+    - I nie mógł wykrztusić ani słowa.
+    - Ale... jak? wyjąkał w końcu.
+    - Bo przyjaciele przychodzą, powiedział Hugo. Kiedy dzieje się coś ważnego, przychodzą. Nawet z drugiego końca świata. Moje zaprzyjaźnione wieloryby popłynęły po twoich przyjaciół. Bo o to chodzi w przyjaźni. Jeden pomaga drugiemu.
+    - I wtedy zaczęła się najpiękniejsza noc w życiu Kaja.
+    - Wieloryby pływały w kółko. Powoli, spokojnie. A każdy ruch wody zapalał nowe światło. Morze świeciło tak jasno, że było widno jak w dzień, tylko że na niebiesko.
+    - Borys nurkował i wynurzał się, a za każdym razem woda wybuchała błękitnym blaskiem. Bartek latał nisko nad wodą i zanurzał w niej końce swoich czerwonych nóg, rysując długie, świecące linie. Miko bił łapką w wodę i śmiał się, bo każde uderzenie iskrzyło. Nawet Cosimo wyciągnął jedną łapkę i dotknął morza, i mruknął z zachwytu, kiedy zaświeciło.
+    - Kajo patrzył na to wszystko i czuł, że serce mu rośnie.
+    - Bo to był cały jego świat. W jednym miejscu. Pod jednym niebem. Na jednym świecącym morzu.
+    - Świecące rybki w morzu, kiedy zaczynał z Hugiem. Świetliki w dżungli z Edem. Gwiazdy nad sawanną z Zuzą. Świecące drzewa w Australii z Kiki. Lampiony w Japonii z Miko. Świecąca rzeka w Amazonii z Pepe. Zorza polarna z Borysem. Światła w oknach z Cosimo. Robaczki świętojańskie na łące z Bartkiem.
+    - A teraz, wszystkie naraz. Całe morze. Cały świat. Świecący.
+    - Wszystko świeci, pomyślał Kajo. Zawsze świeciło. Tylko teraz świecimy razem.
+    - Hugo patrzył na Kaja swoim wielkim okiem. Na małego pingwinka, który stał na jego grzbiecie, otoczony świecącym morzem i wszystkimi przyjaciółmi świata.
+    - Mądrzejszy wracasz, powiedział Hugo cicho.
+    - Niż wyjechałem, dokończył Kajo. Dużo, dużo mądrzejszy.
+    - W wielkim oku Huga pojawiło się coś błyszczącego. Wieloryby nie płaczą. Ale gdyby płakały, wyglądałoby to właśnie tak.
+    - Bawili się i pływali, aż niebo na wschodzie zaczęło jaśnieć.
+    - A potem przyszedł czas pożegnania.
+    - Bo zwierzęta, które lubią ciepło, nie mogły płynąć dalej na południe. Tam było za zimno.
+    - 'Ed objął Kaja trąbą. Zuza pochyliła długą szyję i dotknęła dziobka Kaja nosem. Kiki przytuliła się, bo Kiki przytula się do wszystkiego. Miko ukłonił się. Pepe powiedział jedno zdanie: "Do zobaczenia, Kajo." Cosimo otarł się o jego skrzydełko i zamruczał. Bartek klekotnął i wzbił się w niebo.'
+    - Jeden po drugim, wieloryby zawróciły. Na północ. Na zachód. W ciepłe strony świata.
+    - Ale jeden został.
+    - Ja płynę z tobą, powiedział Borys. Odprowadzę cię do domu.
+    - Naprawdę? zapytał Kajo.
+    - Naprawdę, powiedział Borys. Bo jestem ciekawy. Mam swój lód na północy. A ty masz swój lód na południu. I bardzo chcę zobaczyć, czy to ten sam lód. Czy może inny.
+    - I tak Hugo, Kajo i Borys popłynęli na południe. Razem.
+    - Morze robiło się coraz zimniejsze. W wodzie pływały kawałki lodu. Powietrze pachniało solą.
+    - I nagle, na horyzoncie, Kajo zobaczył białą kropkę.
+    - Moja wyspa! krzyknął Kajo. Widzę ją!
+    - Kropka rosła. Rosła i rosła. Biała. Błyszcząca. Jak diament na morzu.
+    - Kajo zamachał skrzydełkami tak szybko, jak nigdy w życiu.
+    - I zobaczył pingwiny. Czarno-białe pingwiny na brzegu. A na samym przodzie, mama.
+    - MAMO! krzyknął Kajo z daleka.
+    - Mama podskoczyła. Pobiegła na brzeg. Zobaczyła Huga. I wielkiego, białego niedźwiedzia obok niego.
+    - I stanęła z otwartym dziobem.
+    - Kajo wskoczył do morza, dopłynął do brzegu i wyskoczył na lód. Mama objęła go skrzydłami. Mocno. Bardzo mocno.
+    - Kajo, powiedziała mama, nigdzie więcej nie płyń. Przynajmniej nie dzisiaj.
+    - Dobrze, mamo, powiedział Kajo. Ale jutro ci wszystko opowiem.
+    - Babcia Róża popatrzyła na Borysa. Zmrużyła oczy.
+    - Ten biały jest bardzo duży, powiedziała. Czy on je pingwiny?
+    - Nie jem pingwinów, powiedział Borys szybko.
+    - To dobrze, powiedziała babcia Róża. Bo mamy tylko ryby.
+    - Borys rozejrzał się po wyspie. Po lodzie. Po śniegu. Dotknął łapą zimnej tafli. I uśmiechnął się.
+    - To ten sam lód, powiedział cicho. A jednak inny. Twój jest cieplejszy. Dla ciebie. Bo jest twoim domem.
+    - Borys został na wyspie do wieczora. A potem, gdy słońce zaczęło zachodzić, wrócił na grzbiet wieloryba, żeby płynąć do swojego lodu na północy.
+    - I wtedy, niebo nad wyspą zrobiło się różowe. Potem pomarańczowe. Potem fioletowe. A lód dookoła zaczął świecić. Różowo. Złoto. Fioletowo. Jak wielki, lodowy klejnot.
+    - A pod wodą rybki zaczęły świecić. Niebiesko i zielono. Te same rybki, które Kajo zobaczył z Hugiem na samym początku.
+    - Cały świat świecił. Zawsze świecił. Trzeba było tylko patrzeć.
+    - Wieczorem Kajo leżał na swojej ulubionej skale. Obok siedziała mama.
+    - Mamo, powiedział Kajo, byłem w Indiach, w Afryce, w Australii, w Japonii, w Amazonii, na biegunie północnym, we Włoszech i w Polsce.
+    - To dużo, powiedziała mama.
+    - I mam dziewięciu przyjaciół, powiedział Kajo. Z całego świata.
+    - Dziewięciu, powiedziała mama. To więcej niż twój tata.
+    - Wiesz co, mamo? powiedział Kajo. Byłem wszędzie. Widziałem wszystko. Ale najpiękniejsze miejsce na świecie jest tutaj. Na naszej wyspie. Obok ciebie.
+    - Mama przytuliła Kaja.
+    - Wiedziałam, szepnęła.
+    - Gwiazdy pojawiły się na niebie. Jasne, lodowe gwiazdy, jakie widać tylko na biegunie.
+    - I gdzieś tam, daleko, każdy z przyjaciół patrzył na te same gwiazdy. Ed pod afrykańskim niebem. Zuza ze swojej sawanny. Kiki z eukaliptusa. Miko z ogrodu. Pepe znad rzeki. Borys z kry. Cosimo z dachu. Bartek z gniazda. A Hugo, Hugo płynął gdzieś po świecącym morzu.
+    - Cały świat był połączony. Gwiazdami. Morzem. I przyjaźnią.
+    - Kocham cię, mamo, powiedział Kajo.
+    - Kocham cię, mały odkrywco, powiedziała mama.
+    - Kajo zamknął oczy i uśmiechnął się. Miał cały świat w sercu.
+    - A teraz, na koniec przygody, Kajo chciałby ci opowiedzieć kilka ciekawostek. Tym razem o świecącym morzu, i o przyjaźni.
+    - 'Czy wiesz, że morze naprawdę potrafi świecić? To prawda! W wodzie żyją maleńkie stworzonka, tak małe, że nie widać ich gołym okiem. Należą do planktonu. Kiedy woda się porusza, niektóre z nich świecą na niebiesko. Naukowcy nazywają to bioluminescencją. A dzieci nazywają to po prostu: morze gwiazd.'
+    - Czy wiesz, że wieloryby naprawdę mają przyjaciół? Wieloryby pływają w grupach, pomagają sobie nawzajem i rozpoznają się po głosie. Każdy wieloryb brzmi trochę inaczej. A humbaki potrafią nawet śpiewać, długie, piękne pieśni, które niosą się przez cały ocean. Czasem inne wieloryby słyszą je z bardzo, bardzo daleka.
+    - Czy wiesz, że pingwiny machają skrzydełkami, kiedy są szczęśliwe? Kiedy pingwinek widzi kogoś, kogo kocha, macha swoimi małymi skrzydełkami i piszczy z radości. Zupełnie jak Kajo, kiedy zobaczył mamę.
+    - I jeszcze jedno. Najważniejsze. Czy wiesz, że przyjaźń sprawia, że jesteśmy szczęśliwsi i zdrowsi? Naukowcy odkryli, że ci, którzy mają przyjaciół, śmieją się więcej i łatwiej radzą sobie z trudnościami. Więc pamiętaj, tak jak Kajo, żeby mieć przyjaciół. I żeby samemu być dobrym przyjacielem.
+    - To był dziesiąty i ostatni odcinek pierwszego sezonu przygód Pingwinka Kaja.
+    - Kajo wrócił do domu. Ze światem w sercu i dziewięcioma przyjaciółmi na całym świecie.
+    - Ale czy to naprawdę koniec?
+    - Kajo patrzy na horyzont. I uśmiecha się. Bo tam, za horyzontem, jest jeszcze tyle miejsc do odkrycia. Tyle zwierząt do poznania. Tyle przygód do przeżycia.
+    - Może kiedyś...
+    - Ale na razie, do zobaczenia.
+    - Do następnej przygody, mały odkrywco!
+    christmas:
+    - Pingwinek Kajo. Mały pingwinek. Wielki świat. A dzisiaj, świąteczna przygoda na lodowej wyspie.
+    - Kajo i zaginiony Mikołaj.
+    - Pamiętacie Kaja? Kajo to mały pingwinek z lodowej wyspy, daleko na południu świata. Ma czarny frak, biały brzuszek i dwa małe skrzydełka, którymi macha, kiedy jest szczęśliwy.
+    - Ale tej nocy nikt na wyspie nie machał skrzydełkami, bo nad lód nadciągnęła burza. Wiatr najpierw zawiał cichutko, a potem zawył tak, że zadrżał nawet śnieg na lodowych górach.
+    - WIIIUUUU!
+    - Z nieba sypnął śnieg tak gęsty, że Kajo nie widział własnego dzioba.
+    - Wszyscy do domków! zawołała mama.
+    - Pingwiny schowały się w lodowych jaskiniach i przytuliły się do siebie ciasno, jeden przy drugim, bo tak właśnie robią, kiedy świat staje się zimny. W środku zrobiło się ciepło jak pod puchatą kołdrą. Burza wyła całą noc, a nad ranem, tak samo nagle, jak przyszła, poszła sobie dalej.
+    - Rano wyspa wyglądała zupełnie inaczej, bo wszystko przykrył gładki, biały śnieg, który skrzył się w słońcu jak cukier puder. Aż tu nagle jedna z zasp zaczęła się ruszać.
+    - PUF!
+    - Ze śniegu wystrzelił dziób, a zaraz po nim następne, aż cała wyspa zaczęła się odkopywać. Dziadek Stefan wyszedł z soplem na czubku dzioba i rozejrzał się dookoła.
+    - Ładnie nam tu posprzątało, powiedział.
+    - Niebo było niebieskie jak nigdy, więc pingwiny ruszyły gęsiego na brzeg, z tatą na przedzie i Kajem tuż za nim. I właśnie wtedy Kajo zobaczył na horyzoncie mały punkt, który chwiał się na boki i co chwilę się potykał. Miał cztery nogi i coś jakby gałęzie na głowie.
+    - To drzewo, orzekł tata. Chodzące drzewo.
+    - Drzewa nie chodzą, westchnęła babcia Róża.
+    - Ale to nie było drzewo, tylko renifer, a to, co wyglądało jak gałęzie, było jego porożem. Renifer stanął przed pingwinami na drżących nogach i przywitał się cichym, zmęczonym głosem.
+    - Dzień dobry. Nazywam się Radek i jestem reniferem Mikołaja. Lecieliśmy w nocy z prezentami, kiedy złapała nas burza. Sanie przechyliły się w powietrzu, Mikołaj wypadł, a my spadliśmy prosto w zaspę.
+    - Radek spuścił głowę tak nisko, że poroże dotknęło śniegu.
+    - Bez Mikołaja renifery nie potrafią latać. Sanie są zasypane, a dzisiaj jest Wigilia i wieczorem dzieci na całym świecie czekają na prezenty.
+    - Zrobiło się bardzo cicho. Kajo podszedł do renifera pierwszy i położył mu skrzydełko na nodze.
+    - Pomożemy ci, powiedział.
+    - I wszystkie pingwiny pokiwały głowami. Nikt nawet nie zapytał dlaczego.
+    - Sanie leżały w wielkiej zaspie za górką, a ze śniegu wystawała tylko czerwona płoza i róg worka z prezentami. Obok stały pozostałe renifery, zmęczone i smutne, bo próbowały już wszystkiego.
+    - Pingwiny ustawiły się za reniferami, jeden za drugim, aż powstał zaprzęg długi na całą wyspę.
+    - Na trzy! zawołał tata. Raz, dwa, trzy!
+    - Pingwiny pociągnęły z całych sił, ale lód był śliski i nóżki buksowały w miejscu, zupełnie jak na schodach, które jadą w drugą stronę. Sanie nawet nie drgnęły.
+    - Trzymajcie liny w dziobach! krzyknęła babcia Róża.
+    - Pingwiny chwyciły liny w dzioby najmocniej, jak umiały.
+    - Raz, dwa… TRZY! I wszystkie naraz otworzyły dzioby.
+    - Liny wystrzeliły, a pingwiny poleciały do tyłu, przewracając się jeden na drugiego jak kostki domina, aż na samym spodzie wylądował dziadek Stefan.
+    - Dobrze, że mamy dużo śniegu, powiedział spod całej kupki.
+    - Wtedy Kajo się zamyślił, bo w ciągnięciu pingwiny nie są najlepsze, ale jedną rzecz robią lepiej niż ktokolwiek na świecie.
+    - Wszyscy na brzuchy! zawołał.
+    - Pingwiny położyły się płasko na brzuchach, złapały liny w dzioby, a renifery zaczęły odliczać, stukając kopytami o lód. Tup. Tup. Tup. Pingwiny odepchnęły się nóżkami, renifery szarpnęły do przodu i…
+    - SZUUUUP!
+    - Sanie wyskoczyły z zaspy jak korek z butelki i pomknęły z górki prosto pod domki, a za nimi cała wyspa pingwinów na brzuchach, jeden długi, czarno-biały pociąg, który zatrzymał się dopiero pod drzwiami dziadka.
+    - Proszę bardzo, powiedział dziadek Stefan. Dostawa pod same drzwi.
+    - Płoza była pęknięta, ale dziadek Stefan był na wyspie złotą rączką i potrafił naprawić wszystko.
+    - Naprawimy, powiedział i spojrzał na tatę, który już zakasywał skrzydełka.
+    - A my tymczasem znajdziemy Mikołaja, dodał Kajo.
+    - Radek pierwszy raz tego dnia się uśmiechnął.
+    - Kajo i Radek pobiegli nad brzeg. Słońce było już coraz niżej, a do wieczora zostawało naprawdę mało czasu. Naraz woda tuż przed nimi wybrzuszyła się, a spod fontanny wynurzył się wielki, szary grzbiet.
+    - PFFFUUUU!
+    - Hugo! ucieszył się Kajo.
+    - Słyszałem, że ktoś zgubił Mikołaja, powiedział Hugo. Wskakujcie, opłyniemy wyspę.
+    - Radek wszedł na grzbiet Huga bardzo ostrożnie i zamknął oczy, bo nigdy jeszcze nie płynął na wielorybie.
+    - Najpierw spotkali foki na krze.
+    - Widziałyście Mikołaja? zapytał Kajo.
+    - Nie, odpowiedziały foki. Cały dzień tylko leżymy.
+    - Na wodzie pojawił się cień, a nad ich głowami zatoczył koło albatros.
+    - Mikołaja nie widziałem, zawołał z góry. Ale widziałem dzisiaj bardzo dziwnego morsa. Na Wyspie Morsów.
+    - I odleciał, zanim ktokolwiek zdążył dopytać, co w tym morsie było takiego dziwnego.
+    - Hugo, powiedział Kajo, płyniemy na Wyspę Morsów!
+    - Na Wyspie Morsów leżały morsy, grube, brązowe i wąsate, jeden przy drugim jak wielkie poduszki, i wszystkie leniwie pomrukiwały.
+    - MRRRUUU. MRRRUUU.
+    - Kajo wodził wzrokiem po plaży. Brązowy mors, brązowy mors, brązowy mors… i nagle coś czerwonego. Między morsami leżał ktoś w czerwonym płaszczu, z wielkim brzuchem wystawionym do góry jak najwygodniejsza kanapa świata. Miał białą brodę i białe wąsy, prawie takie same jak morsy, drapał się łapą za uchem i pomrukiwał razem z nimi.
+    - To on, szepnął Radek. To Mikołaj.
+    - Mikołaj miał na czole wielkiego guza, a czapki nigdzie nie było widać.
+    - Mikołaju! Znaleźliśmy cię! zawołał Radek.
+    - Mikołaj otworzył jedno oko.
+    - Mrru? Jakiego znowu Mikołaja? Przecież ja jestem morsem.
+    - Morsy nie noszą czerwonych płaszczy, zauważył Kajo.
+    - A ja noszę, bo jestem eleganckim morsem.
+    - Morsy nie noszą butów, dodał Radek.
+    - Ja noszę. Marzną mi płetwy.
+    - Dzisiaj jest Wigilia, Mikołaju, spróbował Hugo. Dzieci na całym świecie na ciebie czekają.
+    - 'Mikołaj tylko się przeciągnął i mruknął:'
+    - Mrru.
+    - W tym momencie morsy zaczęły jeden po drugim zsuwać się do wody, a Mikołaj razem z nimi, przeturlał się na brzuch i pojechał po lodzie, coraz szybciej.
+    - SZUUUUU… PLUUUSK!
+    - Był to największy plusk, jaki Kajo w życiu widział.
+    - Imponujące, mruknął Hugo.
+    - Pod wodą morsy wyciągały z dna małże i wysysały je ze skorupek, a Mikołaj złapał jednego i siorbnął razem z nimi. SIORB! Ale woda była lodowata, zimna, jak tylko woda przy biegunie potrafi być, i Mikołaj wystrzelił z niej jak rakieta.
+    - BRRRRR! Ale zimno! ryknął. Co ja tu robię? I co ja jem? Fuj! Przecież ja jadam pierniki!
+    - Popatrzył na swój czerwony płaszcz, na buty, na renifera.
+    - Radek…?
+    - I nagle złapał się za brzuch i roześmiał się tak, że zatrzęsła się cała wyspa.
+    - HO, HO, HO! Przecież ja jestem Mikołajem!
+    - Radek podskoczył z radości, a morsy popatrzyły po sobie i wzruszyły ramionami. To znaczy wąsami, bo ramion morsy nie mają.
+    - Wracali na grzbiecie Huga, który płynął tym razem trochę wolniej, bo Mikołaj był naprawdę dużym pasażerem. Na brzegu czekała już cała wyspa, a obok stały sanie, całe, z naprawioną płozą i nowym siedzeniem.
+    - Tata od razu podszedł do Mikołaja.
+    - Mam dla pana żart. Co mówi pingwin, który ciągnie sanie?
+    - Cisza.
+    - Nic! Bo trzyma linę w dziobie!
+    - Nikt się nie zaśmiał, a babcia Róża przewróciła oczami. Za to Mikołaj niespodziewanie ryknął śmiechem na całe gardło.
+    - HO, HO, HO! Dobre!
+    - Potem Mikołaj otworzył worek, z którego dla każdego na wyspie wypadł prezent. Dziadek Stefan dostał złoty młotek.
+    - Dla złotej rączki, mrugnął Mikołaj.
+    - A Kajo dostał wielką mapę świata, z morzami i lądami.
+    - Żebyś zaznaczał, gdzie już byłeś, powiedział Mikołaj, i gdzie jeszcze popłyniesz.
+    - Renifery ustawiły się w zaprzęgu, z Radkiem na samym przedzie, a Mikołaj wsiadł do sań i nasunął na głowę nową czapkę.
+    - Dziękuję wam, powiedział. Bez was leżałbym tu jako mors aż do Wielkanocy.
+    - Sanie drgnęły, uniosły się nad lodem i poleciały, a dziadek Stefan o mało nie pękł z dumy.
+    - Latają! Moje sanie latają!
+    - Lecimy teraz do Australii! zawołał Mikołaj z góry. Bo stąd mam tam najbliżej!
+    - To pozdrów koalę Kiki! odkrzyknął Kajo.
+    - HO, HO, HO! Pozdrowię! Ale po cichutku, żeby jej nie obudzić!
+    - Słońce powoli zachodziło, a lód dookoła zrobił się najpierw różowy, potem złoty, i sanie robiły się coraz mniejsze, aż zostało z nich jedno jasne światełko wysoko na niebie.
+    - Pierwsza gwiazdka, szepnęła mama.
+    - Kajo nie był pewien, czy to gwiazdka, czy może sanie Mikołaja, ale jedno i drugie świeciło tak samo pięknie.
+    - A przy brzegu Hugo patrzył na gwiazdkę ze swoim wielkim, spokojnym uśmiechem.
+    - To była świąteczna przygoda Pingwinka Kaja. Kajo i reszta Pingwinków przekonali się, że wspólne działanie może pomóc w wyjściu nawet z największych kłopotów.
+    - Wesołych Świąt!
+    - Do następnej przygody, mały odkrywco!
   hi:
     1:
     - कायो पेंगुइन, नन्हा पेंगुइन, बड़ी दुनिया!
@@ -953,5 +1698,112 @@ texts:
     - क्या तुम जानते हो कि मकाक एक-दूसरे से सीख सकते हैं? जापान के कोशिमा द्वीप पर एक नन्ही बंदरिया ने शकरकंद को पानी में धोना शुरू किया, ताकि उन पर से रेत हट जाए। बाक़ी बंदरों ने उसे देखा, और वैसा ही करने लगे। समय के साथ उनके बच्चों और उनके बच्चों ने भी यह सीख लिया। कितने समझदार!
     - और एक आख़िरी बात। क्या तुम जानते हो कि मकाक सचमुच एक-दूसरे को सँवारते हैं? यह सिर्फ़ फ़र साफ़ करना नहीं है, इससे उन्हें एक-दूसरे के क़रीब और शांत महसूस होता है। दोस्त बंदर अक्सर एक-दूसरे को इसी तरह साफ़ करते हैं।
     - यह था कायो पेंगुइन के रोमांच का पाँचवाँ भाग। कायो बंदर मीको से मिला और उसने सीखा कि तमीज़ सिर्फ़ नियमों की बात नहीं है, यह दूसरों के लिए कुछ अच्छा करने की बात है, इसलिए कि तुम करना चाहते हो, इसलिए नहीं कि तुम्हें करना पड़ता है। और यह भी कि बीस बंदरों के हाथ डरावने होते हैं। पर गर्मजोशी से भरे। पर सफ़र जारी है। अगले भाग में, कायो एक बड़े हरे जंगल में जाएगा जहाँ पेड़ इतने ऊँचे उगते हैं कि आसमान ही नहीं दिखता। वह किसी रंग-बिरंगे, शोर मचाने वाले और बहुत बातूनी से मिलेगा। किसी ऐसे से जो इतना बोलता है कि सुनना ही भूल जाता है। पर वह कहानी अगली बार।
+    - अगले रोमांच तक, नन्हे खोजी!
+    - समाप्त।
+    christmas:
+    - कायो पेंगुइन, नन्हा पेंगुइन, बड़ी दुनिया!
+    - और आज, बर्फ़ीले द्वीप पर क्रिसमस का एक रोमांच।
+    - कायो और लापता सांता।
+    - क्या तुम्हें कायो याद है? कायो एक नन्हा पेंगुइन है जो एक बर्फ़ीले द्वीप पर रहता है, बहुत, बहुत दूर, दुनिया के सबसे निचले छोर पर। उसका कोट काला है, पेट सफ़ेद है, और उसके दो छोटे पंख हैं, जिन्हें वह खुश होने पर फड़फड़ाता है।
+    - पर उस रात द्वीप पर कोई भी अपने पंख नहीं फड़फड़ा रहा था, क्योंकि बर्फ़ के ऊपर एक तूफ़ान आ पहुँचा था। पहले हवा धीरे-धीरे चली, और फिर इतनी ज़ोर से चीख़ी कि बर्फ़ के पहाड़ों पर पड़ी बर्फ़ भी काँप उठी।
+    - हूऊऊऊऊऊ!
+    - आसमान से इतनी घनी बर्फ़ गिरने लगी कि कायो को अपनी ही चोंच नहीं दिख रही थी।
+    - '"सब अंदर चलो!" माँ ने पुकारा।'
+    - पेंगुइन अपनी बर्फ़ की गुफाओं में छिप गए और एक-दूसरे से सटकर बैठ गए, बिलकुल पास-पास, क्योंकि जब दुनिया ठंडी हो जाती है तो पेंगुइन यही करते हैं। जल्दी ही उन्हें ऐसी गर्माहट मिली मानो वे किसी नरम-मुलायम रज़ाई में दुबके हों। तूफ़ान सारी रात चीख़ता रहा, और सुबह होते-होते, जैसे अचानक आया था, वैसे ही अचानक आगे निकल गया।
+    - सुबह द्वीप बिलकुल अलग दिख रहा था, क्योंकि सब कुछ चिकनी, सफ़ेद बर्फ़ से ढका था, जो धूप में पिसी हुई चीनी की तरह चमक रही थी। और तभी, अचानक, बर्फ़ का एक ढेर हिलने लगा।
+    - पुफ़!
+    - बर्फ़ में से एक चोंच बाहर निकली, फिर दूसरी, फिर तीसरी, और देखते ही देखते पूरा द्वीप खुद को बर्फ़ से खोदकर बाहर निकालने लगा। दादा स्तेफ़न बाहर निकले तो उनकी चोंच की नोक पर बर्फ़ की एक नुकीली डंडी लटकी थी, और उन्होंने चारों ओर नज़र दौड़ाई।
+    - '"वाह, यहाँ तो बढ़िया सफ़ाई हो गई," उन्होंने कहा।'
+    - आसमान इतना नीला पहले कभी नहीं था, तो पेंगुइन एक क़तार बनाकर किनारे की ओर चल पड़े, सबसे आगे पापा, और उनके ठीक पीछे कायो। और ठीक तभी कायो को क्षितिज पर एक छोटा-सा बिंदु दिखा, जो इधर-उधर डगमगा रहा था और बार-बार ठोकर खा रहा था। उसकी चार टाँगें थीं और सिर पर टहनियों जैसा कुछ था।
+    - '"यह एक पेड़ है," पापा ने ऐलान किया। "चलता हुआ पेड़।"'
+    - '"पेड़ चलते नहीं हैं," दादी रोज़ा ने आह भरी।'
+    - पर वह पेड़ नहीं था। वह एक रेनडियर था, और जो चीज़ें टहनियों जैसी दिख रही थीं, वे उसके सींग थे। रेनडियर काँपती टाँगों पर पेंगुइनों के सामने आकर रुका और धीमी, थकी हुई आवाज़ में उसने नमस्ते की।
+    - '"नमस्ते। मेरा नाम रादेक है, और मैं सांता का एक रेनडियर हूँ। हम रात में तोहफ़े लेकर उड़ रहे थे कि तूफ़ान ने हमें घेर लिया। स्लेज हवा में एक तरफ़ झुक गई, सांता नीचे गिर गए, और हम सीधे बर्फ़ के एक ढेर में आ गिरे।"'
+    - रादेक ने अपना सिर इतना नीचे झुका लिया कि उसके सींग बर्फ़ को छूने लगे।
+    - '"सांता के बिना रेनडियर उड़ नहीं सकते। स्लेज बर्फ़ में दबी है। कल क्रिसमस है, और आज रात दुनिया भर के बच्चे अपने तोहफ़ों का इंतज़ार करेंगे।"'
+    - चारों ओर गहरी चुप्पी छा गई। सबसे पहले कायो रेनडियर के पास गया और उसने अपना एक पंख उसकी टाँग पर रख दिया।
+    - '"हम तुम्हारी मदद करेंगे," उसने कहा।'
+    - और सारे पेंगुइनों ने सिर हिलाकर हामी भरी। किसी ने यह तक नहीं पूछा कि क्यों।
+    - स्लेज टीले के पीछे बर्फ़ के एक बहुत बड़े ढेर में पड़ी थी, और बर्फ़ से बस उसके नीचे लगी एक लाल पट्टी और तोहफ़ों की बोरी का एक कोना बाहर झाँक रहे थे। पास ही बाक़ी रेनडियर खड़े थे, थके हुए और उदास, क्योंकि वे सब कुछ आज़मा चुके थे।
+    - पेंगुइन रेनडियरों के पीछे खड़े हो गए, एक के पीछे एक, यहाँ तक कि पूरे द्वीप जितनी लंबी क़तार बन गई।
+    - '"तीन पर!" पापा ने पुकारा। "एक, दो, तीन!"'
+    - पेंगुइनों ने पूरा ज़ोर लगाकर खींचा, पर बर्फ़ फिसलन भरी थी और उनके नन्हे पैर एक ही जगह फिसलते रहे, बिलकुल वैसे जैसे उन सीढ़ियों पर जो उलटी दिशा में चलती रहती हैं। स्लेज टस से मस नहीं हुई।
+    - '"रस्सियाँ चोंच में पकड़ो!" दादी रोज़ा चिल्लाईं।'
+    - पेंगुइनों ने रस्सियों को चोंच में जितना कसकर हो सका, उतना कसकर पकड़ लिया।
+    - '"एक, दो…" पापा ने गिना। "तीन!" पेंगुइन चिल्लाए। सारी चोंचें एक साथ खुल गईं।'
+    - रस्सियाँ छूटकर उड़ गईं, और पेंगुइन पीछे की ओर जा गिरे, डोमिनो की गोटियों की तरह एक के ऊपर एक लुढ़कते हुए, और सबसे नीचे रह गए दादा स्तेफ़न।
+    - '"अच्छा है कि हमारे पास इतनी सारी बर्फ़ है," उन्होंने पूरे ढेर के नीचे से कहा।'
+    - तब कायो सोच में पड़ गया, क्योंकि खींचने में पेंगुइन सबसे अच्छे नहीं होते, पर एक काम वे दुनिया में सबसे बढ़िया करते हैं।
+    - '"सब पेट के बल लेट जाओ!" उसने पुकारा।'
+    - पेंगुइन पेट के बल सीधे लेट गए और उन्होंने रस्सियाँ चोंच में ले लीं, और रेनडियर बर्फ़ पर खुर ठोककर गिनती करने लगे। टक। टक। टक। पेंगुइनों ने अपने नन्हे पैरों से धक्का दिया, रेनडियरों ने ज़ोर से आगे खींचा, और…
+    - सर्रर्रर्रर्र!
+    - स्लेज बर्फ़ के ढेर से ऐसे निकली जैसे बोतल से कॉर्क, और टीले से नीचे सीधे पेंगुइनों के घरों तक फिसलती चली गई, और उसके पीछे-पीछे पेट के बल फिसलते पेंगुइनों का पूरा द्वीप, एक लंबी, काली-सफ़ेद रेलगाड़ी, जो दादा के दरवाज़े पर जाकर ही रुकी।
+    - '"लीजिए," दादा स्तेफ़न ने कहा। "सामान सीधे दरवाज़े तक पहुँच गया।"'
+    - स्लेज के नीचे लगी एक पट्टी में दरार आ गई थी, पर दादा स्तेफ़न द्वीप के मिस्त्री थे, और वे कुछ भी ठीक कर सकते थे।
+    - '"हम इसे ठीक कर देंगे," उन्होंने कहा और पापा की ओर देखा, जो अपने पंख ऐसे समेट रहे थे जैसे कोई काम से पहले आस्तीनें चढ़ाता है।'
+    - '"और तब तक हम सांता को ढूँढ लाएँगे," कायो ने जोड़ा।'
+    - उस दिन पहली बार रादेक मुस्कुराया।
+    - कायो और रादेक दौड़कर किनारे पहुँचे। सूरज नीचे और नीचे उतर रहा था, और शाम होने में बहुत कम समय बचा था। अचानक उनके ठीक सामने पानी ऊपर उठा, और फुहार के एक बादल में से एक बड़ी, सलेटी पीठ बाहर निकली।
+    - पफ़्फ़्फ़्फ़्फ़ूऊऊऊ!
+    - '"हूगो!" कायो खुशी से चिल्लाया।'
+    - '"मैंने सुना कि किसी ने सांता को खो दिया है," हूगो ने कहा। "चढ़ जाओ। हम द्वीप का पूरा चक्कर लगाएँगे।"'
+    - रादेक बहुत सँभलकर हूगो की पीठ पर चढ़ा और उसने अपनी आँखें मूँद लीं, क्योंकि वह पहले कभी व्हेल की सवारी पर नहीं गया था।
+    - सबसे पहले उन्हें तैरती बर्फ़ के एक बड़े टुकड़े पर कुछ सील मिलीं।
+    - '"क्या तुमने सांता को देखा है?" कायो ने पूछा।'
+    - '"नहीं," सीलों ने कहा। "हम तो सारा दिन बस यहीं लेटी रही हैं।"'
+    - पानी पर एक परछाईं सरकी, और उनके सिरों के ऊपर एक अल्बाट्रॉस ने चक्कर लगाया।
+    - '"सांता को तो मैंने नहीं देखा," उसने ऊपर से पुकारा। "पर आज मैंने एक बहुत अजीब वालरस ज़रूर देखा। वालरस द्वीप पर।"'
+    - और वह उड़ गया, इससे पहले कि कोई पूछ पाता कि उस वालरस में ऐसा क्या अजीब था।
+    - '"हूगो," कायो ने कहा, "हम वालरस द्वीप चल रहे हैं!"'
+    - वालरस द्वीप पर वालरस लेटे थे, मोटे, भूरे और मूँछों वाले, बड़े-बड़े तकियों की तरह एक-दूसरे से सटे हुए, और सब के सब अलसाए हुए घुरघुरा रहे थे।
+    - घुर्रर्रर्र। घुर्रर्रर्र।
+    - कायो ने किनारे पर नज़र दौड़ाई। भूरा वालरस, भूरा वालरस, भूरा वालरस… और अचानक, कुछ लाल। वालरसों के बीच लाल कोट पहने कोई लेटा था, और उसका बड़ा-सा पेट ऊपर को ऐसे उठा था जैसे दुनिया का सबसे आरामदेह सोफ़ा। उसकी दाढ़ी सफ़ेद थी, और उसकी सफ़ेद मूँछें लगभग वालरसों की मूँछों जैसी दिखती थीं। वह एक पंजे से अपने कान के पीछे खुजला रहा था और उनके साथ-साथ घुरघुरा रहा था।
+    - '"यही हैं," रादेक फुसफुसाया। "यही सांता हैं।"'
+    - सांता के माथे पर एक बड़ा-सा गूमड़ था, और उसकी टोपी कहीं दिखाई नहीं दे रही थी।
+    - '"सांता! हमने आपको ढूँढ लिया!" रादेक ने पुकारा।'
+    - सांता ने एक आँख खोली।
+    - '"घुर्र? सांता? कौन सांता? मैं तो वालरस हूँ।"'
+    - '"वालरस लाल कोट नहीं पहनते," कायो ने टोका।'
+    - '"मैं पहनता हूँ, क्योंकि मैं एक सजीला वालरस हूँ।"'
+    - '"वालरस जूते नहीं पहनते," रादेक ने जोड़ा।'
+    - '"मैं पहनता हूँ। मेरे पंजों को ठंड लगती है।"'
+    - '"कल क्रिसमस है, सांता," हूगो ने समझाने की कोशिश की। "दुनिया भर के बच्चे आपका इंतज़ार कर रहे हैं।"'
+    - 'सांता ने बस अँगड़ाई ली और घुरघुराया:'
+    - '"घुर्र।"'
+    - ठीक उसी पल वालरस एक-एक करके पानी में सरकने लगे, और सांता भी उनके साथ, वह लुढ़ककर पेट के बल हो गया और बर्फ़ पर फिसलता चला गया, तेज़, और तेज़।
+    - सर्रर्रर्र… छपाक!
+    - यह इतना बड़ा छपाका था जितना कायो ने अपनी पूरी ज़िंदगी में नहीं देखा था।
+    - '"कमाल है," हूगो बुदबुदाया।'
+    - पानी के नीचे वालरस समुद्र की तली से सीपियाँ निकाल रहे थे और उनका नरम हिस्सा चूसकर खा रहे थे, और सांता ने भी एक सीपी पकड़ी और उनके साथ सुड़क ली। सुड़ूऊऊप! पर पानी बर्फ़ जैसा ठंडा था, उतना ठंडा जितना सिर्फ़ ध्रुव के पास का पानी हो सकता है, और सांता उसमें से रॉकेट की तरह बाहर उछला।
+    - '"बर्रर्रर्र! कितनी ठंड है!" वह दहाड़ा। "मैं यहाँ क्या कर रहा हूँ? और मैं यह क्या खा रहा हूँ? छी! मैं तो जिंजरब्रेड खाता हूँ!"'
+    - उसने अपने लाल कोट को देखा, अपने जूतों को, रेनडियर को।
+    - '"रादेक…?"'
+    - और अचानक उसने अपना पेट पकड़ा और इतनी ज़ोर से हँसा कि पूरा द्वीप हिल गया।
+    - '"हो, हो, हो! अरे, मैं तो सांता क्लॉज़ हूँ!"'
+    - रादेक खुशी से उछल पड़ा, और वालरसों ने एक-दूसरे की ओर देखा और कंधे उचका दिए। मतलब, मूँछें उचका दीं, क्योंकि कंधे उचकाने का उनका मन नहीं था।
+    - वे हूगो की पीठ पर लौटे, जो इस बार थोड़ा धीरे तैर रहा था, क्योंकि सांता सचमुच एक बड़ा मुसाफ़िर था। किनारे पर पूरा द्वीप पहले से इंतज़ार कर रहा था, और पास ही स्लेज खड़ी थी, एकदम सही-सलामत। नीचे की पट्टी ठीक हो गई थी और बैठने के लिए नई सीट भी थी।
+    - पापा सीधे सांता के पास गए।
+    - '"सांता जी, मेरे पास आपके लिए एक चुटकुला है। स्लेज खींचने वाला पेंगुइन क्या कहता है?"'
+    - सन्नाटा।
+    - '"कुछ नहीं! क्योंकि उसकी चोंच में रस्सी है!"'
+    - कोई नहीं हँसा, और दादी रोज़ा ने आँखें घुमाईं। पर सांता, सबको हैरान करते हुए, ठहाका मारकर हँस पड़ा।
+    - '"हो, हो, हो! बढ़िया है!"'
+    - फिर सांता ने अपनी बोरी खोली, और उसमें से द्वीप पर हर किसी के लिए एक तोहफ़ा निकल पड़ा। दादा स्तेफ़न को सोने का हथौड़ा मिला।
+    - '"हमारे मिस्त्री के लिए," सांता ने आँख मारकर कहा।'
+    - और कायो को दुनिया का एक बहुत बड़ा नक़्शा मिला, जिसमें सारे समुद्र और सारी ज़मीनें थीं।
+    - '"ताकि तुम निशान लगा सको कि तुम कहाँ-कहाँ जा चुके हो," सांता ने कहा, "और आगे कहाँ जाओगे।"'
+    - रेनडियर स्लेज के आगे जुत गए, सबसे आगे रादेक, और सांता स्लेज पर चढ़ा और उसने सिर पर एक नई टोपी खींच ली।
+    - '"शुक्रिया," उसने कहा। "तुम सब न होते, तो मैं ईस्टर तक यहीं वालरस बनकर पड़ा रहता।"'
+    - स्लेज में एक झटका लगा, वह बर्फ़ से ऊपर उठी और उड़ चली, और दादा स्तेफ़न गर्व से फूले नहीं समाए।
+    - '"उड़ रही है! मेरी स्लेज उड़ रही है!"'
+    - '"अब हम ऑस्ट्रेलिया जा रहे हैं!" सांता ने ऊपर से पुकारा। "वही हमारा सबसे पास का पड़ाव है!"'
+    - '"तो कोआला किकी को मेरा नमस्ते कहिएगा!" कायो ने चिल्लाकर जवाब दिया।'
+    - '"हो, हो, हो! ज़रूर कहूँगा! पर बहुत धीरे से, ताकि वह जाग न जाए!"'
+    - सूरज धीरे-धीरे डूब रहा था, और चारों ओर की बर्फ़ पहले गुलाबी हुई, फिर सुनहरी, और स्लेज छोटी और छोटी होती गई, यहाँ तक कि उसकी जगह आसमान में बहुत ऊपर बस एक चमकीली नन्ही रोशनी रह गई।
+    - '"पहला तारा," माँ फुसफुसाईं।'
+    - कायो को पक्का नहीं पता था कि वह तारा है या सांता की स्लेज, पर जो भी हो, वह रोशनी उतनी ही ख़ूबसूरती से चमक रही थी।
+    - और किनारे के पास, हूगो अपनी बड़ी, शांत मुस्कान के साथ उस तारे को देखता रहा।
+    - यह था कायो पेंगुइन का क्रिसमस वाला रोमांच। कायो और बाक़ी पेंगुइनों ने सीखा कि बड़ी से बड़ी मुश्किल भी मिलकर सुलझाना आसान हो जाता है।
+    - क्रिसमस मुबारक!
     - अगले रोमांच तक, नन्हे खोजी!
     - समाप्त।
