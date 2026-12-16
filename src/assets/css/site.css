@@ -15,6 +15,7 @@
   --blue-soft: #dce8f8;
   --stroke: #3378d8;
   --orange: #e8943c;      /* dziób Kaja */
+  --focus: #a94e08;       /* obrys fokusu na jasnym tle: 5,56:1 na bieli (od 16.12, wcześniej --orange 2,40:1) */
   --orange-ink: #1f2e45;
   --night: #24344d;       /* stopka */
   --night-ink: #e8ecf0;
@@ -28,13 +29,13 @@
   :root:not([data-theme="light"]) {
     --bg: #101a28; --surface: #182435; --surface-2: #203048; --ink: #e8edf3; --ink-soft: #b4c0cf;
     --line: #2b3b55; --blue: #7fb2f6; --blue-ink: #0f1a2a; --blue-soft: #1f3557; --stroke: #3378d8;
-    --orange: #f0a452; --orange-ink: #141c28; --night: #0b131f; --night-ink: #dfe6ee; color-scheme: dark;
+    --orange: #f0a452; --orange-ink: #141c28; --night: #0b131f; --night-ink: #dfe6ee; --focus: #f0a452; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #101a28; --surface: #182435; --surface-2: #203048; --ink: #e8edf3; --ink-soft: #b4c0cf;
   --line: #2b3b55; --blue: #7fb2f6; --blue-ink: #0f1a2a; --blue-soft: #1f3557; --stroke: #3378d8;
-  --orange: #f0a452; --orange-ink: #141c28; --night: #0b131f; --night-ink: #dfe6ee; color-scheme: dark;
+  --orange: #f0a452; --orange-ink: #141c28; --night: #0b131f; --night-ink: #dfe6ee; --focus: #f0a452; color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -50,7 +51,7 @@ body {
 :lang(hi) { line-height: 1.75; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--blue); text-underline-offset: 0.18em; }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 1.12; text-wrap: balance; margin: 0; }
 h2 { font-size: clamp(1.75rem, 1.2rem + 2.4vw, 2.5rem); color: var(--ink); }
 h2:lang(hi), h3:lang(hi) { line-height: 1.35; }
@@ -116,7 +117,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   background-position: -140px -40px, 330px -60px, 210px -15px, 0 0, 9px 11px;
 }
 /* Od 15.12 pasek w jednej linii (plan zmian, P0): tytuł bajki, czas i strzałka. Nadtytuł tylko na szerszych ekranach.
-   Dłuższy tytuł (de) może zawinąć się do drugiej linii. */
+   Dłuższy tytuł (de) na wąskim ekranie zastępuje bannerShort (16.12). */
 .season__in { display: flex; justify-content: center; align-items: center; min-height: 48px; padding-block: 6px; }
 /* Pod napisem gładka czerwień paska z miękką krawędzią: płatki znikają za tekstem (kontrast bieli ok. 6,4:1). */
 .season__text {
@@ -127,15 +128,22 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .season__eyebrow { display: none; }
 .season__title { font-family: var(--font-display); font-weight: 800; font-size: 1.0625rem; }
 .season__time { white-space: nowrap; font-weight: 600; }
+/* Krótszy tytuł (bannerShort, od 16.12 tylko de) na wąskim ekranie; pełny zostaje dla czytników ekranu. */
+.season__short { display: none; }
+@media (max-width: 719px) {
+  .season__full { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .season__short { display: inline; }
+}
 .season:hover .season__title { text-decoration: underline; text-underline-offset: 0.18em; }
 .season:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; border-radius: 0; }
+@media (max-width: 359px) { .season__title { font-size: 0.9375rem; } .season__time { font-size: 0.875rem; } }
 @media (min-width: 600px) { .season__eyebrow { display: inline; } .season__eyebrow::after { content: ":"; } .season__title { font-size: 1.1875rem; } }
 
 /* Otwarcie. Od 15.12 zawsze granatowy pas (kolor zorzy z ilustracji), w jasnym i ciemnym motywie strony:
    zmienne ciemnego motywu tylko wewnątrz pasa. Na telefonie: kadr, tytuł, hasło, zdanie, przycisk fragmentu w pierwszym ekranie. */
 .hero {
   --bg: #101a28; --surface: #182435; --surface-2: #203048; --ink: #e8edf3; --ink-soft: #b4c0cf;
-  --line: #2b3b55; --blue: #7fb2f6; --blue-ink: #0f1a2a; --blue-soft: #1f3557; --orange: #f0a452; --orange-ink: #141c28;
+  --line: #2b3b55; --blue: #7fb2f6; --blue-ink: #0f1a2a; --blue-soft: #1f3557; --orange: #f0a452; --orange-ink: #141c28; --focus: #f0a452;
   background: var(--bg); color: var(--ink); color-scheme: dark; padding-block: 16px 28px;
 }
 .hero__grid { display: grid; gap: 16px; align-items: center; }
@@ -274,7 +282,7 @@ section { padding-block: 40px; }
 }
 .ep__langs[open] summary::after { transform: rotate(-135deg) translateY(-3px); }
 @media (prefers-reduced-motion: reduce) { .ep__langs summary::after { transition: none; } }
-.ep__langs summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 8px; }
+.ep__langs summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 8px; }
 .ep__langs-h { grid-column: 1; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
 .ep__langs-h:lang(hi) { text-transform: none; letter-spacing: 0; font-size: 0.9rem; }
 .ep__langs-list { grid-column: 1; font-weight: 700; color: var(--blue); font-size: 0.9375rem; }
@@ -351,7 +359,7 @@ section { padding-block: 40px; }
 }
 
 /* Stopka */
-.foot { background: var(--night); color: var(--night-ink); padding-block: 36px 28px; margin-top: 24px; }
+.foot { --focus: #f0a452; background: var(--night); color: var(--night-ink); padding-block: 36px 28px; margin-top: 24px; }
 .foot a { color: var(--night-ink); }
 .foot__grid { display: grid; gap: 22px; }
 .foot ul { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; }
@@ -385,7 +393,7 @@ section { padding-block: 40px; }
 .chooser__btn svg { width: 18px; height: 18px; }
 .chooser__btn::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
 .chooser__btn:focus-visible { outline: none; }
-.chooser__btn:focus-visible::after { outline: 3px solid var(--orange); outline-offset: 3px; }
+.chooser__btn:focus-visible::after { outline: 3px solid var(--focus); outline-offset: 3px; }
 @media (min-width: 760px) { .chooser__list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Strona świąteczna */
@@ -456,7 +464,7 @@ section { padding-block: 40px; }
 .clip__files { font-weight: 600; }
 /* Podpis nad przyciskami języków: to język nagrania, nie strony (P1). */
 .clip__pick { font-size: 0.9375rem; color: var(--ink-soft); }
-.clip__pick .clip__label { margin-right: 6px; }
+.clip__pick .clip__label { margin-right: 2px; }
 
 /* Tekst fragmentu. Podświetlone słowo bez przejść CSS (z przejściem wyglądało na spóźnione). */
 .clip__text { display: grid; gap: 8px; }
@@ -528,7 +536,7 @@ section { padding-block: 40px; }
 }
 .full-text details[open] summary::after { transform: rotate(-135deg) translateY(-3px); }
 @media (prefers-reduced-motion: reduce) { .full-text summary::after { transition: none; } }
-.full-text summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 8px; }
+.full-text summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 8px; }
 .full-text details > p { margin-top: 0.9em; overflow-wrap: break-word; }
 .full-text details > p:lang(hi) { line-height: 1.9; }
 .episode__langs { margin-top: 40px; }

@@ -54,7 +54,7 @@ eleventyExcludeFromCollections: true
 {%- set xep = christmas.episodes[0][lang] %}
 {#- Od 15.12 pasek w jednej linii: nadtytuł (od 600 px), tytuł bajki, czas i strzałka. Nazwa dostępna = tekst na ekranie, bez aria-label. #}
 <a class="season" href="{{ xp.slug }}/{{ site.indexFile }}" data-from="{{ xp.bannerFrom }}" data-until="{{ xp.bannerUntil }}"><span class="wrap season__in">
-  <span class="season__text"><span class="season__eyebrow">{{ xp.bannerEyebrow }}</span> <span class="season__title">{{ xp.bannerTitle }}</span>{% if xep %} <span class="season__time">· {{ xep.duration | minutes }} {{ t.minutes }}<span aria-hidden="true">&nbsp;→</span></span>{% endif %}</span>
+  <span class="season__text"><span class="season__eyebrow">{{ xp.bannerEyebrow }}</span> <span class="season__title">{% if xp.bannerShort %}<span class="season__full">{{ xp.bannerTitle }}</span><span class="season__short" aria-hidden="true">{{ xp.bannerShort }}</span>{% else %}{{ xp.bannerTitle }}{% endif %}</span>{% if xep %} <span class="season__time">· {{ xep.duration | minutes }} {{ t.minutes }}<span aria-hidden="true">&nbsp;→</span></span>{% endif %}</span>
 </span></a>
 <script>/* Pasek sezonowy: poza datami z data-from/data-until znika, zanim przeglądarka przewinie do kotwicy. */
 (function (b) { var d = new Date(), t = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);

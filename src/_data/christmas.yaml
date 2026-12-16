@@ -7,6 +7,8 @@
 #   bannerUntil  ostatni dzień paska, włącznie. Od następnego dnia przeglądarka sama go ukrywa,
 #                bez nowego wdrożenia. Przy pierwszym wdrożeniu po tej dacie pasek nie trafia do HTML.
 #   banner       pełny tekst paska (czytają go czytniki ekranu); na ekranie: bannerEyebrow, bannerTitle, bannerCta
+#   bannerShort  opcjonalny krótszy tytuł na wąskie ekrany, gdy bannerTitle z czasem nie mieści się w jednej linii
+#                (czytniki ekranu dalej czytają bannerTitle). Od 16.12 tylko de, propozycja Codexa.
 #   bannerImages dwa kafelki 2:1 (640x320) po bokach paska, ozdobne
 #   image        obraz podglądu linków 1200x630
 #   aliases      inne pisownie adresu, które strona 404 przenosi na właściwy adres
@@ -78,6 +80,7 @@ pages:
     banner: "Zu Weihnachten: Kajo und der vermisste Weihnachtsmann. Anhören"
     bannerEyebrow: "Zu Weihnachten"
     bannerTitle: "Kajo und der vermisste Weihnachtsmann"
+    bannerShort: "Kajos Weihnachtsgeschichte"
     bannerCta: "Anhören →"
     bannerImages:
       - "/img/swieta26-pasek-a.webp"

@@ -58,7 +58,7 @@ footerListen: "कायो पेंगुइन यहाँ भी"
 footerLangs: "दूसरी भाषाएँ"
 
 # ओपनिंग, मेन्यू और कार्ड (P0 और P1, 15.12.2026)। {s} = अंश की लंबाई सेकंड में।
-# Do sprawdzenia przez Codexa przed wgraniem (nowe napisy HI, Claude 15.12).
+# Nowe napisy HI (Claude 15.12), sprawdzone przez Codexa 16.12: 12 bez zmian, sampleNote i sampleError według jego propozycji.
 navLabel: "मेन्यू"
 navEpisodes: "एपिसोड"
 navCompare: "भाषाओं की तुलना"
@@ -66,9 +66,9 @@ navSchools: "स्कूलों के लिए"
 sampleBtn: "एक छोटा अंश सुनें"
 samplePause: "रोकें"
 sampleReplay: "शुरू से"
-sampleNote: "कायो की मुलाक़ात व्हेल हूगो से होती है। एपिसोड 1 का एक दृश्य, {s} सेकंड।"
+sampleNote: "कायो की मुलाक़ात व्हेल हूगो से होती है। एपिसोड 1 से {s} सेकंड का अंश।"
 sampleCompare: "दूसरी भाषा में सुनकर तुलना करें"
-sampleError: "अंश लोड नहीं हो सका। पूरा एपिसोड नीचे सुन सकते हैं।"
+sampleError: "अंश लोड नहीं हो सका। पूरा एपिसोड सुनने के लिए नीचे दिए गए किसी लिंक पर जाएँ।"
 moreEpisodes: "एपिसोड देखें"
 fullEpisode: "पूरा एपिसोड"
 otherLangsShort: "दूसरी भाषाएँ"

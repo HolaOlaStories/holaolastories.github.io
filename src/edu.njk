@@ -75,7 +75,7 @@ eleventyExcludeFromCollections: true
             <p class="clip__meta"><span class="pill">{{ t.episode }} {{ fr.episode }}</span>{% if fr.long %}<span class="pill pill--soft">{{ page.long }}</span>{% endif %}</p>
           </div>
           <div class="clip__controls">
-            {% if page.recLang %}<p class="clip__pick"><span class="clip__label">{{ page.recLang }}</span>{{ page.recHint }}</p>{% endif %}
+            {% if page.recLang %}<p class="clip__pick"><span class="clip__label">{{ page.recLang }}</span> {{ page.recHint }}</p>{% endif %}
             <div class="clip__langs">
               {% for l in edu.audioLangs %}
               <div class="clip__lang"><button type="button" class="clip__btn" data-l="{{ l }}" lang="{{ l }}" aria-pressed="false">{{ edu.audioLangNames[l] }}</button>{% if edu.voiceLabels %}<span class="clip__voice">{{ page.voiceHuman if edu.audioVoice[l] == "human" else page.voiceClone }}</span>{% endif %}</div>
